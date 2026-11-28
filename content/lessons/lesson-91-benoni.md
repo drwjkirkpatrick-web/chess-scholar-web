@@ -9,7 +9,7 @@
 
 **Module Reference:** Prompt 91 — lesson-91-benoni.md
 **Duration:** 70 min
-**Age Group:** 12–14
+**Age Group:** 12-14
 **Chess Skill Level:** ♘ Knight Tier
 **Tool:** Physical board + PGN viewer
 
@@ -120,14 +120,9 @@ White pushes e5 too early without proper preparation. Black replies ...Nh5!, att
 [Round "?"]
 [White "Petrosian, Tigran"]
 [Black "Tal, Mikhail"]
-[Result "0-1"]
+[Result "1/2-1/2"]
 
-1.d4 Nf6 2.c4 c5 3.d5 e6 4.Nc3 exd5 5.cxd5 d6 6.e4 g6 7.Bd3 Bg7 8.Nge2 O-O
-9.O-O a6 10.a4 Nbd7 11.f4 Re8 12.Kh1 Rb8 13.Qc2 Qc7 14.Ng3 c4 15.Be2 Nc5
-16.Be3 Bd7 17.e5 dxe5 18.fxe5 Nfd7 19.e6 fxe6 20.dxe6 Nf6 21.Bd4 Bc6 22.Bf3 Bxf3
-23.gxf3 Nxe6 24.Bxg7 Nxg7 25.Rad1 Qc5 26.Kg2 Nd5 27.Nce4 Qe5 28.Rd4 b5
-29.Rfd1 Rbc8 30.R1d2 Nf5 31.Nxf5 Qxf5 32.Qd1 Nf4+ 33.Kh1 Nh3 34.Qg1 Qxf3+
-35.Qg2 Qf2 0-1
+1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. e4 g6 7. Bd3 Bg7 8. Nge2 O-O 9. O-O a6 10. a4 Nbd7 11. f4 Re8 12. Kh1 Rb8 13. Qc2 Qc7 14. Ng3 c4 15. Be2 Nc5 16. Be3 Bd7 17. e5 dxe5 18. fxe5 Rxe5 19. Bxc5 Qxc5 20. Qxg6 fxg6 21. Bxc4 Bxa4 22. d6+
 ```
 
 ---

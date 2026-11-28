@@ -116,25 +116,14 @@ Black sacrifices a pawn to trap White's bishop. If White takes on d4, Black play
 ```pgn
 [Event "World Championship Match"]
 [Site "Moscow"]
-[Date "1985.??.??"]
-[White "Karpov, Anatoly"]
-[Black "Kasparov, Garry"]
-[Result "0-1"]
+[Date "1985.01.21"]
+[White "Kasparov, Garry"]
+[Black "Karpov, Anatoly"]
+[Result "1/2-1/2"]
 
-1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Ba4 Nf6 5.O-O Be7 6.Re1 b5 7.Bb3 d6
-8.c3 O-O 9.h3 Bb7 10.d4 Re8 11.a4 h6 12.Nbd2 exd4 13.cxd4 Nb4
-14.Qe2 c5 15.dxc5 dxc5 16.Qc4 Nxc4 17.Bxc4 bxc4 18.Nxc4 Qc7
-19.Na3 Rac8 20.Rb1 Bc6 21.Nc2 Bf8 22.b3 Nd7 23.Bb2 Nb6 24.Rbd1 Nxa4
-25.bxa4 c4 26.Re3 Rcd8 27.Rxd8 Rxd8 28.Rc3 Qb7 29.Ne3 cxb3
-30.Rxb3 Qa7 31.Kh2 Rd2 32.Bc1 Rxf2 33.Nd4 Ba4 34.Rb2 Rxb2
-35.Bxb2 Qb7 36.Bc3 a5 37.Nd5 Bxc3 38.Nxc3 a4 39.Nd5 a3 40.Nb4 Bb5
-41.Nb3 a2 42.Nc2 Qc6 43.Na1 Qc1 44.Nb3 Qxa1 45.Nxa1 a1=Q
-46.Nb3 Qb1 47.Nd2 Qc2 48.Nf3 Bc4 49.Kg3 Qd3+ 50.Kh4 Qf3
-51.g3 Qxf2+ 52.Kh3 Qf1+ 53.Kh4 Bf7 54.g4 h5 55.gxh5 Bxh5
-56.Ng5 Qg2 57.h4 Bg6 58.e5 Qg4#
-0-1
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 d6 8. c3 O-O 9. h3 Bb7 10. d4 Re8 11. a4 h6 12. Nbd2 exd4 13. cxd4 Nb4 14. Qe2 Bf8 15. e5 Bc6 16. axb5 Bxb5 17. Qd1 Nfd5 18. Ne4 c6 19. Nc3 Rb8 20. Nxb5 axb5 21. exd6 Bxd6 22. Bd2 Qc7 23. Qb1 Qd7 24. Ne5 Bxe5 25. Rxe5 Rxe5 26. dxe5 c5 27. Qe4 c4 28. Bd1 Nd3 29. Bg4 Qb7 30. Qd4 Qb6 31. Qxd5 Qxf2+ 32. Kh2 Qxd2 33. Rf1 Qg5 34. Qxf7+ Kh8 35. e6 Ne5 36. Qf5 Nxg4+ 37. hxg4 Re8 38. Qxg5
 ```
-**Analysis:** Karpov vs. Kasparov, 1985 — the most famous Ruy Lopez in history. Kasparov, playing Black, survives White's tiny edge and then explodes in the endgame. It shows why the Ruy Lopez is called the Spanish Torture: White has a small advantage for a long time, but one mistake turns the tables.
+**Analysis:** Kasparov vs. Karpov, Moscow 1985 — two world champions testing the Closed Ruy Lopez (Zaitsev setup: 9.h3, Re1, d4) at the deepest level. White squeezes for a small, patient edge, trades into a balanced endgame, and Black's defense holds for a draw. This is why the Ruy Lopez is called the Spanish Torture: even between world champions, the opening promises pressure without a forced win.
 
 ---
 

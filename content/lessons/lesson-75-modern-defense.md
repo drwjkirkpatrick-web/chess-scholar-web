@@ -9,7 +9,7 @@
 
 **Module Reference:** Prompt 75 — lesson-75-modern-defense.md
 **Duration:** 70 min
-**Age Group:** 12–14
+**Age Group:** 12-14
 **Chess Skill Level:** ♗ Bishop Tier
 **Tool:** Physical board + PGN viewer
 
@@ -122,18 +122,9 @@ In this line, Black gets greedy and takes on e4. White sacrifices the bishop on 
 [Date "1972.??.??"]
 [White "Larsen, Bent"]
 [Black "Evans, Larry"]
-[Result "1-0"]
+[Result "1/2-1/2"]
 
-1.e4 g6 2.d4 Bg7 3.Nc3 d6 4.Be3 Nf6 5.Qd2 c6 6.f3 b5 7.Bh6 Bxh6
-8.Qxh6 Qa5 9.O-O-O Nbd7 10.Kb1 Nb6 11.Nh3 b4 12.Ne2 Be6 13.Nf4 Bxa2+
-14.Kxa2 Qa4+ 15.Kb1 Nfd7 16.Nd3 c5 17.dxc5 dxc5 18.Qg7 Rf8 19.Ne5 Qa2+
-20.Kc1 Nxe5 21.Qxh7 Nbd7 22.Qxe7 Nf6 23.Qb7 Rd8 24.Rxd8+ Kxd8
-25.Qb8+ Kd7 26.Qxa7+ Kd6 27.Qb6+ Ke7 28.Qb7+ Kf8 29.e5 Nfd7
-30.Qd5 Nf6 31.Qc6 Nbd7 32.e6 fxe6 33.Qxe6 Qa1+ 34.Kd2 Qxb2
-35.Qd6+ Kf7 36.Re1 Qa2 37.Qe6+ Kf8 38.Re2 Qa5 39.Qd6+ Kf7 40.Qe6+ Kf8
-41.Qd6+ Kf7 42.g4 Qa2 43.g5 Qd5+ 44.Qxd5 Nxd5 45.Re5 N7f6 46.Rxc5 Ne8
-47.Ne5+ Kg7 48.Rc7+ Kh8 49.Nd7 Nd6 50.Rc6 Nde7 51.Rc8+ Kg7 52.Ne5+ Kh7
-53.Rc7 Kg8 54.Rxe7 1-0
+1. e4 g6 2. d4 Bg7 3. Nc3 d6 4. Be3 Nf6 5. Qd2 c6 6. f3 b5 7. Bh6 Bxh6 8. Qxh6 Qa5 9. O-O-O Nbd7 10. Kb1 Nb6 11. Nh3 b4 12. Ne2 Be6 13. Nhf4 Bxa2+ 14. Kc1 Nxe4 15. Qf8+ Kxf8 16. Ne6+ fxe6 17. fxe4 Rb8
 ```
 
 ---

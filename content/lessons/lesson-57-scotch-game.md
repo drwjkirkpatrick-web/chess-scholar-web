@@ -119,9 +119,7 @@ Black brings the queen out early to attack the knight and e4 pawn. But after 5.N
 [Black "Karpov, Anatoly"]
 [Result "1-0"]
 
-1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Nxd4 Nf6 5.Nc3 Bb4 6.Nxc6 bxc6 7.Bd3 d5
-8.exd5 cxd5 9.O-O O-O 10.Bg5 c6 11.Qf3 Be7 12.Rae1 Re8 13.Ne2 h6
-14.Bxf6 Bxf6 15.Qg3 Bxb2 16.Qxc7 Qxc7
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nc3 Bb4 6. Nxc6 bxc6 7. Bd3 d5 8. exd5 cxd5 9. O-O O-O 10. Bg5 c6 11. Qf3 Be7 12. Rae1 Re8 13. Ne2 h6 14. Bxf6 Bxf6 15. Qg3 Bxb2 16. Qc7 Qxc7
 ```
 **Analysis:** Kasparov used the Scotch against Karpov in their 1990 world championship match. The opening leads to active piece play and a slight initiative for White. Kasparov's choice proved that the Scotch was not just a surprise weapon — it was a serious battlefield for world titles.
 

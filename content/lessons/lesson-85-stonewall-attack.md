@@ -8,7 +8,7 @@
 
 **Module Reference:** Prompt 85 — lesson-85-stonewall-attack.md  
 **Duration:** 60 min  
-**Age Group:** 10–12  
+**Age Group:** 10-12  
 **Chess Skill Level:** ♗ Bishop Tier  
 **Tool:** Physical board + PGN viewer
 
@@ -132,11 +132,7 @@ Black plays ...Ne4, hitting the weak e3 pawn. If White plays 10.Qe1, Black can p
 [Result "1-0"]
 [Opening "Stonewall Attack"]
 
-1.d4 d5 2.e3 Nf6 3.Bd3 c5 4.c3 Nc6 5.f4 Bg4 6.Nf3 e6 7.Nbd2 Bd6 8.O-O O-O
-9.Qe1 cxd4 10.cxd4 Nb4 11.Bb1 Qc7 12.Qh4 h6 13.Ne5 Be7 14.Nxg4 Nxg4 15.Qxg4
-Nf6 16.Qh4 Ne4 17.Nxe4 dxe4 18.Bxh6 gxh6 19.Qxh6 f5 20.Bxe4 Rf6 21.Qh7+ Kf7
-22.g4 Qd8 23.g5 Rh6 24.g6+ Rxg6+ 25.Bxg6+ Kxg6 26.Qxg7+ Kh5 27.Qh7+ Kg4
-28.Qg6+ Kh3 29.Qg3# 1-0
+1. d4 d5 2. e3 Nf6 3. Bd3 c5 4. c3 Nc6 5. f4 Bg4 6. Nf3 e6 7. Nbd2 Bd6 8. O-O O-O 9. Qe1 cxd4 10. cxd4 Nb4 11. Bb1 Qc7 12. Qh4 h6 13. Ne5 Be7 14. Nxg4 Nxg4 15. Qxg4 Qxf4 16. Qxf4 Nxa2 17. Qxf7+ Rxf7 18. Rxf7 Kxf7 19. Rxa2 Rb8 20. Rxa7 Rc8 21. Rxb7
 ```
 
 *Colle himself demonstrates the classic Stonewall attack: build the triangle, transfer the queen to the kingside, and sacrifice on h6 to open lines. The king hunt from h5 to h3 is a model of Stonewall attacking play.*

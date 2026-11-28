@@ -119,14 +119,7 @@ Black uses the knight to disrupt White's coordination. This line shows that the 
 [Black "Cochrane, John"]
 [Result "1-0"]
 
-1.e4 e5 2.Nf3 Nc6 3.c3 Nf6 4.d4 exd4 5.e5 Ne4 6.Qe2 d5 7.exd6 Nxd6
-8.cxd4 Be7 9.Nc3 O-O 10.Be3 Re8 11.O-O-O Bf8 12.Qd3 Nb4 13.Qb1 Bf5
-14.Bd3 Bxd3 15.Rxd3 Qc8 16.a3 Nc6 17.d5 Ne5 18.Rd4 Nxf3 19.gxf3 Qf5
-20.Qxf5 Nxf5 21.Rf4 Nd6 22.Rxf7 Kh8 23.Rxc7 Rac8 24.Rxb7 Nc4
-25.Bd4 Rcd8 26.b3 Nxa3 27.Rxa7 Nb5 28.Bc5 Rxd5 29.Nxd5 Nxa7
-30.Bxa7 Bxc5 31.Nc7 Re2 32.Ne6 Bd6 33.Rd1 Bxh2 34.Rd7 h5 35.Rf7 Kh7
-36.Nf8+ Kh6 37.Rh7#
-1-0
+1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 exd4 5. e5 Ne4 6. Qe2 d5 7. exd6 Bxd6 8. cxd4 Be7 9. Nc3 O-O 10. Be3 Re8 11. O-O-O Bf8 12. Qd3 Nb4 13. Qb1 Nd6 14. Bd3 Bf5 15. Bxf5 Qc8 16. a3 Nc6 17. d5 Ne5 18. Rd4 Nxf3 19. gxf3 Qxf5 20. Qxf5 Nxf5 21. Rf4 Nd6 22. Rxf7 Kh8 23. Rxc7 Rac8 24. Rxb7 Nc4 25. Bd4 Rcd8 26. b3 Nxa3 27. Rxa7 Nb5 28. Bc5 Rxd5 29. Nxd5 Nxa7 30. Bxa7 Bc5 31. Nc7 Re2 32. Ne6 Bd6 33. Rd1 Bxh2 34. Rd7 h5 35. Rf7 Kh7 36. Nf8+ Kh6 37. Rf6+
 ```
 **Analysis:** Staunton's game shows the Ponziani's potential for dynamic play. White builds a center, opens lines, and converts the advantage in the endgame. It is a reminder that "unpopular" does not mean "bad."
 

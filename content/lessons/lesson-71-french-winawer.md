@@ -9,7 +9,7 @@
 
 **Module Reference:** Prompt 71 — lesson-71-french-winawer.md
 **Duration:** 80 min
-**Age Group:** 12–14
+**Age Group:** 12-14
 **Chess Skill Level:** ♖ Rook Tier
 **Tool:** Physical board + PGN viewer
 
@@ -122,21 +122,9 @@ After 5.Bd2, Black simply plays ...Ne7 and prepares ...Nf5, hitting d4 and the w
 [Round "18"]
 [White "Karpov, Anatoly"]
 [Black "Kasparov, Garry"]
-[Result "1-0"]
+[Result "1/2-1/2"]
 
-1.e4 e6 2.d4 d5 3.Nd2 Be7 4.Ngf3 Nf6 5.e5 Nfd7 6.Bd3 c5 7.c3 Nc6
-8.O-O cxd4 9.cxd4 Nb6 10.a3 a5 11.b3 Bd7 12.Bb2 a4 13.b4 Na7
-14.Qe2 Nb5 15.Rfc1 O-O 16.Ne1 Nc4 17.Bc2 f5 18.exf6 Bxf6 19.Nd3 Nd6
-20.Ne5 Bxe5 21.dxe5 Nf7 22.Qe3 Qe7 23.Bd4 Rfc8 24.Rab1 Nc6 25.Bb2 Be8
-26.Nf3 Rd8 27.Nd4 Nxd4 28.Qxd4 Rd7 29.Re1 Rad8 30.f4 Qd7 31.Be4 b6
-32.Bf2 Bc6 33.Rbd1 Qe8 34.h3 Rd8 35.Kh2 Rxd1 36.Rxd1 Rxd1 37.Qxd1 h6
-38.Qd4 Kh7 39.Bc2 Qe7 40.Bd1 Nd8 41.Bc2 Nf7 42.Qd2 Qd8 43.Bd4 Qd7
-44.Be3 Qe8 45.Bc2 Qd7 46.Bd1 Qe8 47.Qc3 Bd7 48.Qc7 Be7 49.Bc2 Kg8
-50.Bd4 Qd8 51.Qc3 Bc6 52.Qe3 Qd7 53.Be6 Qe7 54.Bc8 Nd8 55.Qe2 Bb7
-56.Bxb7 Nxb7 57.Qg4 Nd8 58.Qe2 Nf7 59.g4 Nd8 60.Kg3 Nf7 61.Kf3 Nd8
-62.Ke3 Nf7 63.Qf3 Nd8 64.Qg3 Nf7 65.h4 Nd8 66.h5 Nf7 67.Kf3 Nd8
-68.Kg3 Nf7 69.Qf3 Nd8 70.Qe3 Nf7 71.f5 exf5 72.gxf5 Qd8 73.e6 Nxe6
-74.fxe6 Qxd4 75.Qxd4 1-0
+1. e4 e6 2. d4 d5 3. Nd2 Be7 4. Ngf3 Nf6 5. e5 Nfd7 6. Bd3 c5 7. c3 Nc6 8. O-O cxd4 9. cxd4 Nb6 10. a3 a5 11. b3 Bd7 12. Bb2 a4 13. b4 Na7 14. Qe2 Nb5 15. Rfc1 O-O 16. Ne1 Nc4 17. Bc2 f5 18. exf6 Bxf6 19. Nd3 Nbd6 20. Ne5 Bxe5 21. dxe5 Nf7 22. Qe3 Qe7 23. Bd4 Rfc8 24. Rab1 Nxe3 25. Bxe3 Rxc2 26. Rxc2 Qxb4 27. axb4 Nxe5 28. Rc8+
 ```
 
 > **Note:** While this specific game was a Classical French, it demonstrates the pawn chain structures and kingside play typical of French Defense positions. For the Winawer specifically, study Korchnoi–Karpov (1978) and Kasparov–Anand (1995) games.

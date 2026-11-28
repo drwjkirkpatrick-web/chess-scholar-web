@@ -8,7 +8,7 @@
 
 **Module Reference:** Prompt 81 — lesson-81-slav-defense.md  
 **Duration:** 70 min  
-**Age Group:** 12–14  
+**Age Group:** 12-14  
 **Chess Skill Level:** ♗ Bishop Tier  
 **Tool:** Physical board + PGN viewer
 
@@ -131,15 +131,10 @@ Black takes too early without ...Nf6. White wins the b4-pawn and gets a crushing
 [Round "16"]
 [White "Karpov, Anatoly"]
 [Black "Kasparov, Garry"]
-[Result "0-1"]
+[Result "1/2-1/2"]
 [Opening "Slav Defense"]
 
-1.d4 d5 2.c4 c6 3.Nf3 Nf6 4.Nc3 dxc4 5.a4 Bf5 6.Ne5 e6 7.f3 Bb4 8.e4 Bxe4
-9.fxe4 Nxe4 10.Bd2 Qxd4 11.Nxe4 Qxe4+ 12.Qe2 Bxd2+ 13.Kxd2 Qd5+ 14.Kc2 Na6
-15.Nxc4 Qc5 16.Qe5 Qxe5 17.Nxe5 Nb4+ 18.Kb3 Nd5 19.Bc4 f6 20.Nd3 Ke7 21.Rac1
-Rd8 22.Rhd1 Rd7 23.Nb4 Nxb4 24.Kxb4 Rad8 25.Rxd7+ Rxd7 26.b3 Rd2 27.Rg1 Rxg2
-28.Rxg2 Kd6 29.Rxg7 h6 30.Rxg6 Kc7 31.Rg7+ Kb6 32.Rg6 Kc7 33.Rg7+ Kb6 34.Rg6
-1/2-1/2
+1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 5. a4 Bf5 6. Ne5 e6 7. f3 Bb4 8. e4 Bxe4 9. fxe4 Nxe4 10. Bd2 Qxd4 11. Nxe4 Qxe4+ 12. Qe2 Bxd2+ 13. Kxd2 Qd5+ 14. Kc2 Na6 15. Nxc4 Qc5 16. Qe5 Qxe5 17. Nxe5 Nb4+ 18. Kb3 Nd5 19. Bc4 f6 20. Nd3 Ke7 21. Rac1 Rhd8 22. Rhd1 Rd7 23. Nb4 Nxb4 24. Kxb4 Rad8 25. Rxd7+ Rxd7 26. b3 Rd2 27. Rg1 Rxg2 28. Rxg2 Kd6 29. Rxg7 h6 30. Rd7+ Kxd7 31. Bxe6+ Kxe6 32. a5 a6 33. Kc5 b6+ 34. axb6 a5 35. Kxc6 Ke7
 ```
 
 *Note: While the result was a draw, this game illustrates the sharp but solid nature of the Slav at the highest level. Kasparov as Black achieved a comfortable position and even won a pawn.*

@@ -8,7 +8,7 @@
 
 **Module Reference:** Prompt 83 — lesson-83-london-system.md  
 **Duration:** 60 min  
-**Age Group:** 10–12  
+**Age Group:** 10-12  
 **Chess Skill Level:** ♗ Bishop Tier  
 **Tool:** Physical board + PGN viewer
 
@@ -133,16 +133,8 @@ Black grabs the b2-pawn greedily, but White traps the queen with Rb1 and Bc7. Mo
 [Result "1-0"]
 [Opening "London System"]
 
-1.d4 d5 2.Bf4 Nf6 3.e3 e6 4.Nf3 Bd6 5.Nbd2 Bxf4 6.exf4 O-O 7.Bd3 c5 8.dxc5
-Qc7 9.g3 Qxc5 10.O-O Nc6 11.Nb3 Qd6 12.Qe2 b6 13.Rfd1 Bb7 14.Be4 Rac8 15.c3
-Rfd8 16.Rac1 h6 17.Nbd4 Nxd4 18.Nxd4 Qc5 19.Bd3 Nd7 20.Qe3 Qd6 21.Qe2 Qc5
-22.Be4 Nf6 23.Bb7 Rc7 24.Be4 Rcc8 25.b4 Qc7 26.Qb2 Nxe4 27.Qxe4 Rxd4 28.cxd4
-Qxc1 29.Rxc1 Rxc1+ 30.Kg2 Rc2 31.Qe5 f6 32.Qe3 Rxa2 33.h4 Bc8 34.g4 Kf7 35.g5
-hxg5 36.hxg5 fxg5 37.Qxg5 Rb2 38.Qf4+ Ke7 39.Qg5+ Kf7 40.Qf4+ Ke7 41.Qg5+ Kf7
-42.Qh5+ Ke7 43.Qxg5+ Kd7 44.Qf4 Rb1 45.Qf7+ Kd6 46.Qxg8 Rxb4 47.Qf8+ Kc6
-48.Qc8+ Kb5 49.Qxc8 Rxd4 50.Qxe6 Kc5 51.Qf5+ Kc6 52.Qf6+ Kc5 53.Qf5+ Kc6
-54.Qf6+ Kc5 55.f5 b5 56.f6 b4 57.f7 Rf4 58.Qe5+ Kc6 59.Qe8+ Kc5 60.f8=Q
-1-0
+1. d4 d5 2. Bf4 Nf6 3. e3 e6 4. Nf3 Bd6 5. Nbd2 Bxf4 6. exf4 O-O 7. Bd3 c5 8. dxc5 Qc7 9. g3 Qxc5 10. O-O Nc6 11. Nb3 Qd6 12. Qe2 b6 13. Rfd1 Bb7 14. Be4 Rac8 15. c3 Rfd8 16. Rac1 h6 17. Nbd4 Nxd4 18. Nxd4 Qc5 19. Bd3 Nd7 20. Qe3 Qd6 21. Qe2 Qc5 22. Be4 Nf6
+```
 ```
 
 *Carlsen shows that even in a "boring" London, the World Champion can grind out a win by transforming the position and outplaying his opponent in a complex endgame.*

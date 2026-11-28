@@ -137,13 +137,7 @@ Many players fall into the trap of learning a little bit of every opening and ma
 [Black "Fischer, Bobby"]
 [Result "0-1"]
 
-1.c4 e6 2.Nf3 d5 3.d4 Nf6 4.Nc3 Be7 5.Bg5 O-O 6.e3 h6 7.Bh4 b6 8.cxd5 Nxd5
-9.Bxe7 Qxe7 10.Nxd5 exd5 11.Rc1 Be6 12.Qa4 c5 13.Qa3 Rc8 14.Bb5 a6 15.dxc5 bxc5
-16.O-O Ra7 17.Be2 Nd7 18.Nd4 Qf8 19.Nxe6 fxe6 20.e4 d4 21.f4 Qe7 22.e5 Rb8
-23.Bc4 Kh8 24.Qh3 Nf8 25.b3 a5 26.f5 exf5 27.Rxf5 Nh7 28.Rcf1 Qe8 29.Qg3 Rf7
-30.Rxf7 Nxf7 31.Rf6 d3 32.Qf4 d2 33.Rd6 Qe7 34.Rxd2 Rb4 35.Qc1 a4 36.Rf2 axb3
-37.axb3 Rxb3 38.Qc2 Rb4 39.Qd2 Rxc4 40.Qxd7 Qxd7 41.Rxd7 Rc2 42.Rf7 Rc1+
-43.Rf1 Rxf1+ 44.Kxf1 c4 45.Ke2 c3 46.Kd3 c2 47.Kd2 c1=Q+ 0-1
+1. c4 e6 2. Nf3 d5 3. d4 Nf6 4. Nc3 Be7 5. Bg5 O-O 6. e3 h6 7. Bh4 b6 8. cxd5 Nxd5 9. Bxe7 Qxe7 10. Nxd5 exd5 11. Rc1 Be6 12. Qa4 c5 13. Qa3 Rc8 14. Bb5 a6 15. dxc5 bxc5 16. O-O Ra7 17. Be2 Nd7 18. Nd4 Qf8 19. Nxe6 fxe6 20. e4 d4 21. f4 Qe7 22. e5 Rb8 23. Bc4 Kh8 24. Qh3 Nf8 25. b3 a5 26. f5 exf5 27. Rxf5 Nh7 28. Rcf1 Qe8 29. Qg3 Rf7 30. Rxf7
 ```
 
 ---

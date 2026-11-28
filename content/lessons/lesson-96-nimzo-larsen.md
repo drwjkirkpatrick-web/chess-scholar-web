@@ -9,7 +9,7 @@
 
 **Module Reference:** Prompt 96 — lesson-96-nimzo-larsen.md
 **Duration:** 60 min
-**Age Group:** 12–14
+**Age Group:** 12-14
 **Chess Skill Level:** ♗ Bishop Tier
 **Tool:** Physical board + PGN viewer
 
@@ -122,11 +122,7 @@ White plays Na3, which looks like it supports c4 but actually places the knight 
 [Black "Petrosian, Tigran"]
 [Result "1-0"]
 
-1.b3 Nf6 2.Bb2 g6 3.g4 Bg7 4.g5 Nh5 5.Bxg7 Nxg7 6.h4 h6 7.Qc1 c5 8.Nc3 Nc6
-9.Nf3 d5 10.d4 cxd4 11.Nxd4 Nxd4 12.Qd1 Ne6 13.e3 Qa5 14.Qd2 Bd7 15.Bd3 Qc5
-16.Rc1 Qe5 17.Ne2 a6 18.c4 dxc4 19.Bxc4 Nxc4 20.Rxc4 Bc6 21.Qd4 Qxd4 22.Nxd4
-Bd5 23.Rc7 Rb8 24.f3 h5 25.Kf2 e6 26.Rhc1 Ke7 27.R1c5 Kd6 28.R7c6+ Ke7 29.Rc7+
-Kd6 30.Rc6+ Ke7 31.Rc7+ 1-0
+1. b3 Nf6 2. Bb2 g6 3. g4 Bg7 4. g5 Nh5 5. Bxg7 Nxg7 6. h4 h6 7. Qc1 c5 8. Nc3 Nc6 9. Nf3 d5 10. d4 cxd4 11. Nxd4 Nxd4 12. Qd1 Nge6 13. e3 Qa5 14. Qd2 Bd7 15. Bd3 Qc5 16. Rc1 Nxg5 17. hxg5 hxg5 18. Rxh8#
 ```
 
 ---

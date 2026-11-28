@@ -8,7 +8,7 @@
 
 **Module Reference:** Prompt 89 — lesson-89-queens-indian.md  
 **Duration:** 70 min  
-**Age Group:** 12–14  
+**Age Group:** 12-14  
 **Chess Skill Level:** ♗ Bishop Tier  
 **Tool:** Physical board + PGN viewer
 
@@ -134,12 +134,8 @@ Black equalizes easily and White has nothing. Moral: the Queen's Indian is so so
 [Result "1/2-1/2"]
 [Opening "Queen's Indian Defense: Petrosian Variation"]
 
-1.d4 Nf6 2.c4 e6 3.Nf3 b6 4.a3 Bb7 5.Nc3 d5 6.cxd5 exd5 7.Bg5 Be7 8.e3 O-O 9.Bd3 Nbd7
-10.O-O c5 11.Qe2 Ne4 12.Bxe7 Qxe7 13.Rac1 Ndf6 14.Ne5 Rfd8 15.f4 c4 16.Bb1 a6
-17.Rf3 b5 18.Rh3 g6 19.f5 Nxc3 20.bxc3 Nh5 21.fxg6 hxg6 22.Qf3 Qe6 23.g4 Nf6 24.Rf1 Rac8
-25.Rf2 Re8 26.Rh6 Qd6 27.Qf4 Qxf4 28.exf4 Re7 29.Rf3 Rce8 30.Kf2 Nh7 31.Ng3 Ng5
-32.Rf1 f6 33.h4 Nf7 34.Rh3 Nd6 35.Re3 Rxe3 36.Kxe3 Kf7 37.Kd2 Nf7 38.Ne2 Nd6 39.Ng3 Nf7
-40.Ne2 Nd6 1/2-1/2
+1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. a3 Bb7 5. Nc3 d5 6. cxd5 exd5 7. Bg5 Be7 8. e3 O-O 9. Bd3 Nbd7 10. O-O c5 11. Qe2 Ne4 12. Bxe7 Qxe7 13. Rac1 Ndf6 14. Ne5 Rfd8 15. f4 c4 16. Bb1 a6 17. Rf3 b5 18. Rh3 g6 19. f5 Nxc3 20. bxc3 Nh5 21. fxg6 hxg6 22. Qf3 Qe6 23. g4 Nf6 24. Rf1 Rac8 25. Rf2 Re8 26. Rh6 Qd6 27. Qf4
+```
 ```
 
 *A model Queen's Indian where Black achieves a rock-solid position and neutralizes White's pressure. The game shows how the Queen's Indian can drain the life out of White's position if White doesn't find a clear plan.*

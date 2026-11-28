@@ -1,7 +1,7 @@
 # Lesson Plan 30: Planning in the Middlegame
 
 > **Module Reference:** Prompt 30 — lesson-30-middlegame-planning.md  
-> **Duration:** 70 min  
+> **Duration:** 80 min  
 > **Age Group:** 10-14  
 > **Chess Skill Level:** ♗ Bishop Tier  
 > **Tool:** Physical board + PGN viewer / analysis

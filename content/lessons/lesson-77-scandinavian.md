@@ -9,7 +9,7 @@
 
 **Module Reference:** Prompt 77 — lesson-77-scandinavian.md
 **Duration:** 60 min
-**Age Group:** 10–12
+**Age Group:** 10-12
 **Chess Skill Level:** ♘ Knight Tier
 **Tool:** Physical board + PGN viewer
 
@@ -121,18 +121,9 @@ Black plays ...Bg4 too early and loses the bishop pair. White trades pieces favo
 [Date "2003.??.??"]
 [White "Kotronias, Vasilios"]
 [Black "Tiviakov, Sergei"]
-[Result "0-1"]
+[Result "1-0"]
 
-1.e4 d5 2.exd5 Qxd5 3.Nc3 Qa5 4.d4 Nf6 5.Nf3 c6 6.Bc4 Bf5 7.Ne5 e6
-8.g4 Bg6 9.h4 Nbd7 10.Nxg6 hxg6 11.h5 Nb6 12.Bb3 Nbd5 13.Qf3 O-O-O
-14.Bd2 Bb4 15.O-O-O Rhe8 16.Kb1 Qc7 17.Rhe1 a5 18.a3 Bxc3 19.Bxc3 Ne4
-20.Bd2 Nxd2+ 21.Rxd2 Nf4 22.Red1 Rd6 23.c4 Rxd4 24.Rxd4 c5 25.Rd7 c4
-26.Rxc7+ cxb3 27.Rd7 Rd8 28.Rxd8+ Kxd8 29.Qxb7 bxc2+ 30.Kxc2 Ne2
-31.Qb8+ Kd7 32.Qxg7 Nf4 33.Qxf7+ Kc6 34.Qxg6 Nxg6 35.hxg6 a4
-36.f4 Kd6 37.g5 e5 38.fxe5+ Kxe5 39.Kc3 Ke6 40.Kb4 Kf5 41.Kxa4 Kxg5
-42.b4 Kxg6 43.b5 Kf5 44.b6 Ke6 45.b7 Kd7 46.Kb5 Kc7 47.Ka6 Kb8
-48.Kb6 Ka7 49.Kc7 Ka6 50.b8=Q+ Ka5 51.Qb3 Ka6 52.Qa4+ Kb7 53.Kd6 Kc8
-54.Qc6+ Kb8 55.Kd7 Ka7 56.Qb6+ Ka8 57.Kc7 Ka8 58.Qb8# 0-1
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 c6 6. Bc4 Bf5 7. Ne5 e6 8. g4 Bg6 9. h4 Nbd7 10. Nxg6 hxg6 11. h5 Nb6 12. Bb3 Nbd5 13. Qf3 O-O-O 14. Bd2 Bb4 15. O-O-O Rhe8 16. Kb1 Qc7 17. Rhe1 a5 18. a3 Bxc3 19. Bxc3 Ne4 20. Bd2 Nxd2+ 21. Rxd2 Nf4 22. Red1 Rd6 23. c4 Rxd4 24. Rxd4 c5 25. Rd7 Qxd7 26. Rxd7 Kxd7 27. hxg6 fxg6 28. Ba4+ b5 29. Bxb5+ Kc8 30. Bxe8 Kd8 31. Bxg6
 ```
 
 ---

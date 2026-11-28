@@ -119,15 +119,7 @@ Black sacrifices material to attack f2. While not theoretically correct, it is a
 [Black "Kramnik, Vladimir"]
 [Result "1/2-1/2"]
 
-1.e4 e5 2.Nf3 Nf6 3.Nxe5 d6 4.Nf3 Nxe4 5.d4 d5 6.Bd3 Nc6 7.O-O Be7
-8.Re1 Bg4 9.c3 f5 10.Nbd2 O-O 11.Qb3 Kh8 12.h3 Bxf3 13.Nxf3 Qd6
-14.c4 dxc4 15.Bxc4 Bf6 16.Be3 Rae8 17.Rad1 Qf8 18.d5 Ne7 19.Bd4 Nxd5
-20.Bxf6 gxf6 21.Rxd5 Rg8 22.Bd3 Ng6 23.Qc4 Ne5 24.Qxf7 Qxf7
-25.Nxe5 fxe5 26.Rexe5 Rg7 27.Re7 Rxe7 28.Bxf5 Re2 29.Bxc8 Rfxf2
-30.Bxb7 Rxb2 31.Bd5 Rxa2 32.Rc5 Rd2 33.Bf3 Rd6 34.Rc7 a5
-35.Ra7 Rd4 36.Kh2 a4 37.h4 Kg8 38.h5 Kf8 39.Ra6 Kf7 40.Ra7+ Kf6
-41.Ra6+ Kf7 42.Ra7+ Kf6 43.Ra6+ Kf7
-1/2-1/2
+1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. Nf3 Nxe4 5. d4 d5 6. Bd3 Nc6 7. O-O Be7 8. Re1 Bg4 9. c3 f5 10. Nbd2 O-O 11. Qb3 Kh8 12. h3 Bxf3 13. Nxf3 Qd6 14. c4 dxc4 15. Bxc4 Bf6 16. Be3 Rae8 17. Rad1 Qd7 18. d5 Ne7 19. Bd4 Nxd5 20. Bxf6 gxf6 21. Rxd5 Rg8 22. Bd3 Nd6 23. Bc2 Ne4 24. Bd3 Nd6 25. Bc2 Ne4 26. Bd3 Nd6
 ```
 **Analysis:** Kasparov vs. Kramnik, 2000 — a classic Petroff battle. Kramnik, playing Black, neutralizes Kasparov's aggressive style and reaches a drawn rook endgame. The Petroff is the ultimate weapon for players who want to survive against stronger opponents.
 

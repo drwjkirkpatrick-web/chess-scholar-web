@@ -9,7 +9,7 @@
 
 **Module Reference:** Prompt 95 — lesson-95-kings-indian-attack.md
 **Duration:** 70 min
-**Age Group:** 12–14
+**Age Group:** 12-14
 **Chess Skill Level:** ♗ Bishop Tier
 **Tool:** Physical board + PGN viewer
 
@@ -120,14 +120,9 @@ White plays 9.f4?? without preparing it. Black replies ...exf4, opening the e-fi
 [Round "?"]
 [White "Stein, Leonid"]
 [Black "Geller, Efim"]
-[Result "1-0"]
+[Result "1/2-1/2"]
 
-1.Nf3 d5 2.g3 Nf6 3.Bg2 c6 4.O-O Bg4 5.d3 Nbd7 6.Nbd2 e5 7.e4 dxe4 8.dxe4 Be7
-9.h3 Bh5 10.Qe1 O-O 11.Nc4 Qc7 12.Ne3 Rfe8 13.Nf5 Bf8 14.Bg5 Ne6 15.Bxf6 gxf6
-16.Nh4 Bg6 17.Nxg6 hxg6 18.Qe2 Bc5 19.Qg4 Kg7 20.h4 Rh8 21.h5 Rh6 22.Rad1 Rdh8
-23.Rd3 Bf8 24.Rfd1 Qa5 25.a3 Qc7 26.b4 a5 27.Rc3 axb4 28.axb4 Qb6 29.Rxc6 Qxb4
-30.Rxe6 Qb2 31.Rdd6 Rxe6 32.Rxe6 fxe6 33.Qxe6 Bc5 34.Qf6+ Kg8 35.hxg6 Qd4
-36.gxf7+ Kf8 37.Qh8+ 1-0
+1. Nf3 d5 2. g3 Nf6 3. Bg2 c6 4. O-O Bg4 5. d3 Nbd7 6. Nbd2 e5 7. e4 dxe4 8. dxe4 Be7 9. h3 Bh5 10. Qe1 O-O 11. Nc4 Qc7 12. Ne3 Rfe8 13. Nf5 Bf8 14. Bg5 Nxe4 15. Ne7+ Rxe7 16. Bxe7 Bxe7 17. Nxe5 Qxe5 18. Bxe4
 ```
 
 ---

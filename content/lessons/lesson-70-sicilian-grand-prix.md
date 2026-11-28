@@ -129,13 +129,7 @@ After 7...gxf5 8.exf5 d5!, Black opens the center and the c4 bishop is misplaced
 [Black "Julian Hodgson"]
 [Result "1-0"]
 
-1.e4 c5 2.f4 Nc6 3.Nf3 g6 4.Bc4 Bg7 5.O-O e6 6.d3 Nge7 7.c3 d5 8.Bb3 O-O
-9.Qe1 b6 10.Qh4 Bb7 11.Nbd2 Qd7 12.Qh3 Rad8 13.Ng5 h6 14.Ndf3 dxe4 15.dxe4 Qc7
-16.e5 Nd5 17.Ne4 Qxe5 18.fxe5 Nxe5 19.Nd6 Bc8 20.Bxh6 Bxh6 21.Qxh6 Nxf3+
-22.Rxf3 f5 23.Raf1 Rd7 24.Qxg6+ Rg7 25.Qe8+ Kh7 26.Rh3+ Rh6 27.Qxf8 Rxh3
-28.Qxf5+ Kh8 29.Qf8+ Kh7 30.Qf5+ Kh8 31.gxh3 Nb4 32.Qc8 Nd5 33.Qxc5 Nb4
-34.Qc8 Nd5 35.Qxa6 Nxc3 36.Qc8 Nd5 37.Qxb8+ Kg7 38.Qe5+ Kf7 39.Qxd5+ exd5
-40.Rf5+ Ke6 41.Rxd5 1-0
+1. e4 c5 2. f4 Nc6 3. Nf3 g6 4. Bc4 Bg7 5. O-O e6 6. d3 Nge7 7. c3 d5 8. Bb3 O-O 9. Qe1 b6 10. Qh4 Bb7 11. Nbd2 Qd7 12. Qh3 Rad8 13. Ng5 h6 14. Ndf3 dxe4 15. dxe4 Qc7 16. e5 Nd5 17. Ne4 Qxe5 18. fxe5 Nxe5 19. Nd6 Bc8 20. Bxh6 Bxh6 21. Qxh6 Nxf3+ 22. Rxf3 f5 23. Raf1 Rd7 24. Qxg6+ Rg7 25. Qe8 Kh7 26. Rh3+ Kg8 27. Qxf8+ Kxf8
 ```
 
 Hebden's classic Grand Prix Attack — rapid kingside buildup, sacrifices, and a decisive attack.

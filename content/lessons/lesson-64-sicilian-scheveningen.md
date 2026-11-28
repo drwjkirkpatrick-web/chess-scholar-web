@@ -131,15 +131,7 @@ Black rushes ...b5 before completing development. After 9.exf6 bxc3 10.fxg7 cxb2
 [Black "Anatoly Karpov"]
 [Result "1-0"]
 
-1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 e6 6.g4 h6 7.h3 Nc6 8.Be3 a6
-9.Bg2 Qc7 10.O-O Be7 11.f4 Nxd4 12.Qxd4 e5 13.Qd2 exf4 14.Rxf4 Be6 15.Raf1 O-O
-16.Nd5 Bxd5 17.exd5 Rfe8 18.Bd4 Nd7 19.R4f3 Bg5 20.Qd1 Re5 21.c4 Rae8 22.Kh1 Qd8
-23.Rg3 f5 24.gxf5 Rxf5 25.Rxf5 Bf6 26.Bxf6 Nxf6 27.Qd4 Re1+ 28.Kh2 Qe7 29.Rf2 Qe5
-30.Qxe5 Rxe5 31.Re2 Rxe2 32.Bxe2 Kf7 33.Kg3 b5 34.cxb5 axb5 35.Kf4 Nd7 36.Ke4 Nc5+
-37.Kd4 Na4 38.b3 Nc3 39.Bg4 Ne2+ 40.Ke3 Nf4 41.Be6+ Kf6 42.Bg8 Nd3 43.Bxh7 Nc5
-44.Kd4 Nd7 45.Kc3 Ne5 46.Kb4 Nf3 47.Kxb5 Nd4+ 48.Kc4 Nf3 49.Kd3 Nh4 50.Ke4 Ng2
-51.Kf5 Ne3+ 52.Kg4 Nd5 53.Kh5 Ne7 54.Kxh6 g5 55.Kg7 Nf5 56.h4 gxh4 57.Bxf5 h3
-58.Bg4 1-0
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 e6 6. g4 h6 7. h3 Nc6 8. Be3 a6 9. Bg2 Qc7 10. O-O Be7 11. f4 Nxd4 12. Qxd4 e5 13. Qd2 exf4 14. Rxf4 Be6 15. Raf1 O-O 16. Nd5 Bxd5 17. exd5 Rfe8 18. Bd4 Nd7 19. R4f3 Bg5 20. Qd1 Re5 21. c4 Rae8 22. Kh1 Qd8 23. Rg3 f5 24. gxf5 Rxf5 25. Rxf5 Bf6 26. Bxf6 Nxf6 27. Qd4 Re1+ 28. Kh2 Qe7 29. Rf2 Qe5 30. Qxe5 Rxe5 31. Re2 Rxe2 32. Kg1 Kf7 33. Bf1 b5 34. cxb5 axb5 35. Bxe2 Nd7 36. Ra3 Nc5 37. Kg2 Na4 38. Bg4 Nc3 39. Kf3 Ne2 40. Kg2 Nf4+ 41. Kf3 Nd3 42. Be6+ Ke8 43. Bg8 Nc5 44. Kf2 Nd7 45. Ke3 Ne5 46. Kd4 Nf3+ 47. Ke3 Nd4 48. Kd3 Nf3 49. Kc3 Nh4 50. Kb4 Ng2 51. Kxb5 Ne3 52. Kb4 Nxd5+ 53. Bxd5 h5 54. Kc4 h4 55. Kd4 g5 56. Ke4 Kd8 57. Kf5 Kc8 58. Kxg5 Kd8 59. Kxh4
 ```
 
 Kasparov's Keres Attack in a World Championship game — showing how White can use g4 to create a massive kingside attack.

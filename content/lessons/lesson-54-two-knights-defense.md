@@ -125,9 +125,7 @@ Black's "knight on d4" is a trap. If White plays 5.Nxf7??, Black wins with 5...Q
 [Black "Reinisch, Voitech"]
 [Result "0-1"]
 
-1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Bc5 5.Nxf7 Bxf2+ 6.Kf1 Qe7
-7.Nxh8 d5 8.exd5 Nd4 9.h4 Bg4 10.Qxg4 Nxg4 11.Bxf7+ Kd8
-12.Nf7+ Ke8 13.Nd6+ Kd8 14.Nf7+ Ke8 15.Nd6+ Kd8 16.Nf7+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 Bc5 5. Nxf7 Bxf2+ 6. Kf1 Qe7 7. Nxh8 d5 8. exd5 Nd4 9. h4 Bg4 10. Qxg4 Nxg4 11. Bb5+ Kd8 12. Nf7+ Kc8 13. Nd6+ Kd8 14. Nf7+ Kc8 15. Nd6+ Kd8 16. Nf7+
 ```
 **Analysis:** This is the original Traxler game. Black sacrifices a rook on f8 and the knight on f6 to expose White's king. The resulting attack is so powerful that White cannot escape perpetual checks.
 

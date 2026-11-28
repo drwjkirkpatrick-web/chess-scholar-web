@@ -9,7 +9,7 @@
 
 **Module Reference:** Prompt 80 — lesson-80-queens-gambit-accepted.md
 **Duration:** 70 min
-**Age Group:** 12–14
+**Age Group:** 12-14
 **Chess Skill Level:** ♗ Bishop Tier
 **Tool:** Physical board + PGN viewer
 
@@ -125,14 +125,7 @@ Black tries to hold the pawn with ...c4 but overextends. White's pieces swarm ar
 [Black "Kasparov, Garry"]
 [Result "1/2-1/2"]
 
-1.Nf3 Nf6 2.c4 e6 3.Nc3 d5 4.d4 Be7 5.Bg5 O-O 6.e3 h6 7.Bh4 b6
-8.Be2 Bb7 9.Bxf6 Bxf6 10.cxd5 exd5 11.O-O Nd7 12.b4 c5 13.bxc5 bxc5
-14.Rb1 Qc7 15.Qb3 Rfd8 16.Rfc1 Rab8 17.Qa3 a5 18.Bb5 Bc6 19.Bxc6 Qxc6
-20.Qxa5 Rxb1 21.Rxb1 cxd4 22.exd4 Qd6 23.h3 h5 24.Qb5 Nf8 25.Qc5 Qxc5
-26.dxc5 Ne6 27.Nb5 Rc8 28.Nbd4 Nxc5 29.Nf5 Ra8 30.Nxe7+ Kf8 31.Nxd5 Rxa2
-32.Nb6 Nd3 33.Rf1 Ra6 34.Nd5 Rc6 35.g4 hxg4 36.hxg4 Rc5 37.Ne3 Ke7
-38.Kg2 Ne5 39.Ra1 Nc6 40.Ra7+ Kf6 41.Nd5+ Ke6 42.Ne3 Kf6 43.Nd5+ Ke6
-44.Ne3 Kf6 45.Nd5+ 1/2-1/2
+1. Nf3 Nf6 2. c4 e6 3. Nc3 d5 4. d4 Be7 5. Bg5 O-O 6. e3 h6 7. Bh4 b6 8. Be2 Bb7 9. Bxf6 Bxf6 10. cxd5 exd5 11. O-O Nd7 12. b4 c5 13. bxc5 bxc5 14. Rb1 Qc7 15. Qb3 Rfd8 16. Rfc1 Rab8 17. Qa3 a5 18. Bb5 Bc6 19. Bxc6 Qxc6 20. Qxa5 Rxb1 21. Rxb1 cxd4 22. exd4 Qd6 23. h3 h5 24. Qb5 Nf8 25. Qc5 Qxc5 26. dxc5 Ne6 27. Nb5 Rc8 28. Nbd4 Nxc5 29. Nf5 Ra8 30. Ne7+ Bxe7 31. Rb8+ Rxb8 32. Nd4 Rc8 33. Nb5 Rd8
 ```
 
 ---

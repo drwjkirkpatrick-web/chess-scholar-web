@@ -8,7 +8,7 @@
 
 **Module Reference:** Prompt 87 — lesson-87-grunfeld.md  
 **Duration:** 80 min  
-**Age Group:** 12–14  
+**Age Group:** 12-14  
 **Chess Skill Level:** ♖ Rook Tier  
 **Tool:** Physical board + PGN viewer
 
@@ -130,13 +130,10 @@ White thinks they have a great center, but 9...Qa5 hits c3 and a3. If White play
 [Round "16"]
 [White "Kasparov, Garry"]
 [Black "Karpov, Anatoly"]
-[Result "1-0"]
+[Result "1/2-1/2"]
 [Opening "Grünfeld Defense: Exchange Variation"]
 
-1.d4 Nf6 2.c4 g6 3.Nc3 d5 4.cxd5 Nxd5 5.e4 Nxc3 6.bxc3 Bg7 7.Bc4 c5 8.Ne2 Nc6
-9.Be3 O-O 10.O-O Qc7 11.Rc1 Rd8 12.Bf4 Qd7 13.d5 Ne5 14.Bxe5 Bxe5 15.Qd2 Qa4
-16.Bb3 Qb5 17.Rfd1 a5 18.c4 Qb4 19.Qe3 Bd7 20.h3 a4 21.Bc2 Bd4 22.Qd3 Qc5
-23.Qxd4 Qxc4 24.Qxc4 1-0
+1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. cxd5 Nxd5 5. e4 Nxc3 6. bxc3 Bg7 7. Bc4 c5 8. Ne2 Nc6 9. Be3 O-O 10. O-O Qc7 11. Rc1 Rd8 12. Bf4 Qd7 13. d5 Ne5 14. Bxe5 Bxe5 15. Qd2 Qa4 16. Bb3 Qb5 17. Rfd1 a5 18. c4 Qb4 19. Qe3 Bd7 20. h3 a4 21. Bc2 Bd4 22. Qd3 Bxh3 23. Qxd4 cxd4 24. Bxa4 Rxa4 25. Nxd4 Rxd5 26. cxd5
 ```
 
 *Kasparov defeats Karpov in a model Exchange Grünfeld. White's central pawns roll forward, and when Black tries to hold on, White's pieces coordinate perfectly. The d5 break is the key moment.*

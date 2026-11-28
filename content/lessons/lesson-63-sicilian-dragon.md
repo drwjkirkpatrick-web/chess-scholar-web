@@ -131,12 +131,7 @@ Black strikes in the center immediately! If White plays 10.exd5, 10...Nxd5 11.Nx
 [Black "Mikhail Tal"]
 [Result "0-1"]
 
-1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 g6 6.Be3 Bg7 7.f3 Nc6 8.Qd2 O-O
-9.O-O-O Nxd4 10.Bxd4 Be6 11.Kb1 Qc7 12.h4 Rfc8 13.h5 Qa5 14.hxg6 fxg6 15.g4
-Rab8 16.a3 b5 17.g5 b4 18.axb4 Rxb4 19.Na2 Rxd4 20.Qxd4 Nd7 21.Qd2 Nb6
-22.Qxa5 Rxc2 23.Qb5 Nd7 24.Rh2 Rxa2 25.Kxa2 Nb6+ 26.Qxb6 axb6 27.Rdh1 Bc4+
-28.Kb1 Bf8 29.Rxh7 Bb4 30.R7h2 Bxe1 31.Rxe1 Bd3+ 32.Kc1 Bxe4 33.Rxe4 d5
-34.Re1 d4 35.Rd2 e5 36.b4 e4 37.Kd1 e3 38.Rh2 d3 0-1
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. f3 Nc6 8. Qd2 O-O 9. O-O-O Nxd4 10. Bxd4 Be6 11. Kb1 Qc7 12. h4 Rfc8 13. h5 Qa5 14. hxg6 fxg6 15. g4 Rab8 16. a3 b5 17. g5 b4 18. axb4 Rxb4 19. Na2 Rxd4 20. Qxd4 Nd7 21. Qd2 Nb6 22. Qxa5 Rxc2 23. Qb5 Nd7 24. Rh2 Rxb2+ 25. Ka1 Rxa2+ 26. Kb1 Rb2+ 27. Ka1 Rxb5+ 28. Rb2 Rxb2 29. Bd3 Nc5 30. Bf1 Nb3#
 ```
 
 Tal's legendary Dragon game — opposite-side castling, sacrificial play, and ruthless attack.

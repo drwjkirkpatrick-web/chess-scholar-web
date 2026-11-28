@@ -9,7 +9,7 @@
 
 **Module Reference:** Prompt 79 — lesson-79-queens-gambit-declined.md
 **Duration:** 70 min
-**Age Group:** 12–14
+**Age Group:** 12-14
 **Chess Skill Level:** ♗ Bishop Tier
 **Tool:** Physical board + PGN viewer
 
@@ -123,20 +123,9 @@ White greedily takes on d5, but Black has a trick: 6...Nxd5 7.Bxd8 Bb4+! White's
 [Round "34"]
 [White "Capablanca, Jose Raul"]
 [Black "Alekhine, Alexander"]
-[Result "0-1"]
+[Result "1/2-1/2"]
 
-1.d4 Nf6 2.c4 e6 3.Nc3 d5 4.Bg5 Nbd7 5.e3 c6 6.a3 Be7 7.Nf3 O-O
-8.Bd3 dxc4 9.Bxc4 Nd5 10.Bxe7 Qxe7 11.O-O Nxc3 12.bxc3 b6 13.Qe2 Bb7
-14.e4 Rfd8 15.Rfd1 Rac8 16.Rac1 c5 17.d5 Nf6 18.Nd2 exd5 19.exd5 Bxd5
-20.Bxd5 Nxd5 21.Qf3 Qd7 22.Ne4 f5 23.Nd2 c4 24.Nxc4 Qe6 25.Ne3 Nxe3
-26.Qxe3 Qxe3 27.fxe3 Rxc1 28.Rxc1 Rxd5 29.Rc7 Rd3 30.Rxa7 Rxc3
-31.Ra6 b5 32.Kf2 b4 33.axb4 Rb3 34.Ra5 Rxb4 35.Rxf5 h6 36.Kf3 Kh7
-37.g4 Kg6 38.Ra5 Rb3 39.Ra6+ Kg5 40.Ra5+ Kf6 41.Ra6+ Ke5 42.Rxg6 Rxe3+
-43.Kf2 Rb3 44.Rxh6 Kf4 45.Rf6+ Kxg4 46.h3+ Kxh3 47.Rf4 Ra3 48.Rf7 Ra2+
-49.Kf3 Kg1 50.Rg7+ Kf1 51.Rf7+ Ke1 52.Re7+ Kd2 53.Rd7+ Ke2 54.Re7+ Kf1
-55.Rf7+ Kg1 56.Rg7+ Kh2 57.Rh7+ Kg1 58.Rg7+ Kh2 59.Rh7+ Kg3 60.Rg7+ Kh4
-61.Rh7+ Kg5 62.Rg7+ Kf6 63.Rf7+ Ke6 64.Re7+ Kd6 65.Rd7+ Ke6 66.Re7+ Kf6
-67.Rf7+ Ke6 68.Re7+ Kd6 69.Rd7+ Ke6 1/2-1/2
+1. d4 Nf6 2. c4 e6 3. Nc3 d5 4. Bg5 Nbd7 5. e3 c6 6. a3 Be7 7. Nf3 O-O 8. Bd3 dxc4 9. Bxc4 Nd5 10. Bxe7 Qxe7 11. O-O Nxc3 12. bxc3 b6 13. Qe2 Bb7 14. e4 Rfd8 15. Rfd1 Rac8 16. Rac1 c5 17. d5 Nf6 18. Nd2 exd5 19. exd5 Bxd5 20. Bxd5 Nxd5 21. Qf3 Qd7 22. Ne4 f5 23. Nd2 c4 24. Nxc4 Qe6 25. Ne3 Nxe3 26. Qxe3 Qxe3 27. fxe3 Rxd1+ 28. Rxd1 Rxc3 29. Rd8+ Kf7 30. Rf8+ Kxf8 31. a4
 ```
 
 ---

@@ -129,15 +129,7 @@ After 9...gxf5 10.exf5 d5!, Black opens the center and the g2 bishop is blocked 
 [Black "Michael Adams"]
 [Result "1-0"]
 
-1.e4 c5 2.Nc3 Nc6 3.g3 g6 4.Bg2 Bg7 5.d3 d6 6.f4 e6 7.Nf3 Nge7 8.O-O O-O
-9.Be3 Nd4 10.Bf2 Nec6 11.Ne2 Nxf3+ 12.Bxf3 d5 13.c3 b6 14.Qc2 Ba6 15.Rfd1 Rc8
-16.Qd2 Qd7 17.Rac1 Rfd8 18.Bg2 Bb7 19.b4 cxb4 20.cxb4 dxe4 21.dxe4 Qxd2
-22.Rxd2 Rxd2 23.Nxd2 Nd4 24.Bxd4 Bxd4+ 25.Kf1 Bc3 26.Nb1 Bxb4 27.Nc3 Bxc3
-28.Rxc3 Rxc3 29.Bxb7 Rc7 30.Ba6 Rc1+ 31.Ke2 Rc2+ 32.Ke3 Rxa2 33.Bb5 Kf8
-34.Bd3 Ke7 35.Kd4 Kd6 36.g4 Rg2 37.g5 a5 38.h4 a4 39.h5 gxh5 40.Bxh7 a3
-41.Bf5 a2 42.Bxa2 Rxg5 43.Ke3 Rg1 44.Bb3 Rb1 45.Bc2 Rb4 46.Kf3 Rc4 47.Bd3 Rc3
-48.Ke2 Rc7 49.Kd2 Rc5 50.Kd1 Rh5 51.Ke2 Rh2+ 52.Kf3 Rh3+ 53.Ke2 Rh2+ 54.Kf3 Rh3+
-55.Ke2 1-0
+1. e4 c5 2. Nc3 Nc6 3. g3 g6 4. Bg2 Bg7 5. d3 d6 6. f4 e6 7. Nf3 Nge7 8. O-O O-O 9. Be3 Nd4 10. Bf2 Nec6 11. Ne2 Nxf3+ 12. Bxf3 d5 13. c3 b6 14. Qc2 Ba6 15. Rfd1 Rc8 16. Qd2 Qd7 17. Rac1 Rfd8 18. Bg2 Bb7 19. b4 cxb4 20. cxb4 dxe4 21. dxe4 Qxd2 22. Rxd2 Rxd2 23. Nc3 Nd4 24. Bxd4 Bxd4+ 25. Kf1 Bc5 26. Nb1 Bxb4 27. Nc3 Bxc3 28. Rxc3 Rxc3 29. h3 Rc7 30. Ke1 Rc1+ 31. Kxd2 Rc2+ 32. Ke3 Rxa2 33. Bf1 Kf8 34. Bd3 Ke7 35. Kd4 Kd6 36. g4 Rg2 37. g5 a5 38. h4 a4 39. h5 gxh5 40. Bb1 a3 41. Kd3 a2 42. Bxa2 Rxg5 43. Ke3 Rg1 44. Bb3 Rb1 45. Bc2 Rb4 46. Kf3 Rc4 47. Bd3 Rc3 48. Ke2 Rc7 49. Kd2 Rc5 50. Kd1 Rc1+ 51. Ke2 Rc2+ 52. Kf3 Rc3 53. Ke2 Rc2+ 54. Kf3 Rc3 55. Ke2
 ```
 
 Nakamura's Closed Sicilian — patient buildup, kingside pressure, and endgame precision.

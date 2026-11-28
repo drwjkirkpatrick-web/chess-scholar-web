@@ -9,7 +9,7 @@
 
 **Module Reference:** Prompt 78 — lesson-78-rare-defenses.md
 **Duration:** 60 min
-**Age Group:** 10–12
+**Age Group:** 10-12
 **Chess Skill Level:** ♘ Knight Tier
 **Tool:** Physical board + PGN viewer
 
@@ -152,14 +152,7 @@ White assumes the St. George is bad and plays too aggressively. Black's position
 [Black "Miles, Anthony"]
 [Result "0-1"]
 
-1.e4 a6 2.d4 b5 3.Nf3 Bb7 4.Bd3 e6 5.O-O c5 6.c3 cxd4 7.cxd4 Nf6
-8.Re1 d5 9.e5 Nfd7 10.Nbd2 Nc6 11.Nf1 Nb6 12.Ng3 Nc4 13.b3 N4xe5
-14.dxe5 d4 15.Bf4 Bc5 16.Re2 Nd7 17.Rc2 Qb6 18.Bxb5 axb5 19.Rxc5 Nxc5
-20.Qxd4 Nd3 21.Qxb6 Nxb6 22.Be3 Nc4 23.Bc5 Bxf3 24.gxf3 Rxa2 25.Rc1
-Nd2 26.Rc2 Nf3+ 27.Kf1 Nd4 28.Rc3 f5 29.Ke1 Ra1+ 30.Kd2 Rf1 31.Ke3
-Re1+ 32.Kf4 Rc8 33.Bb4 Rxc3 34.Bxc3 Nc2 35.b4 Rc1 36.Bd4 Rc4 37.Kg5
-Rxd4 38.Kf6 Kd7 39.Kxf7 Ne3 40.f4 Nd5 41.Kg6 Rxf4 42.Kxh7 Rf6+ 43.Kg8
-Ne7+ 44.Kh8 Rg6 45.f3 Nf5 46.Kh7 Rg1 47.Kh8 Ke7 48.h4 Kf7 0-1
+1. e4 a6 2. d4 b5 3. Nf3 Bb7 4. Bd3 e6 5. O-O c5 6. c3 cxd4 7. cxd4 Nf6 8. Re1 d5 9. e5 Nfd7 10. Nbd2 Nc6 11. Nf1 Nb6 12. Ng3 Nc4 13. b3 N4xe5 14. dxe5 d4 15. Bf4 Bc5 16. Re2 Nxe5 17. Bxe5 Bxf3 18. Bxg7 Bxe2 19. Bxh8 Bxd1 20. Bxd4 Qxd4 21. Bxb5+ axb5 22. Rxd1
 ```
 
 ---

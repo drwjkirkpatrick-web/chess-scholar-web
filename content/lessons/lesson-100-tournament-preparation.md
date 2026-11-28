@@ -9,7 +9,7 @@
 
 **Module Reference:** Prompt 100 — lesson-100-tournament-preparation.md
 **Duration:** 80 min
-**Age Group:** 14–16
+**Age Group:** 14-16
 **Chess Skill Level:** ♔ King Tier
 **Tool:** Physical board + PGN viewer + analysis engine
 
@@ -157,11 +157,7 @@ It is possible to prepare too much. Some players memorize 20 moves of theory but
 [Black "Kramnik, Vladimir"]
 [Result "1/2-1/2"]
 
-1.e4 e5 2.Nf3 Nc6 3.Bb5 Nf6 4.O-O Nxe4 5.d4 Nd6 6.Bxc6 dxc6 7.dxe5 Nf5 8.Qxd8+ Kxd8
-9.Nc3 Ke8 10.h3 Be7 11.Bg5 Be6 12.Rad1 Bd5 13.Nxd5 cxd5 14.Rxd5 Rd8 15.Rxd8+ Kxd8
-16.Rd1+ Ke8 17.Bxe7 Kxe7 18.Nd4 Nxd4 19.Rxd4 Rd8 20.Rxd8 Kxd8 21.Kf1 Ke7 22.Ke2 Ke6
-23.Ke3 c5 24.c4 a6 25.a4 b6 26.b3 Ke7 27.g3 Ke6 28.Kf4 h6 29.h4 g6 30.Kg4 Ke7
-31.Kf4 Ke6 32.Kg4 Ke7 33.Kf4 Ke6 34.Kg4 1/2-1/2
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O Nxe4 5. d4 Nd6 6. Bxc6 dxc6 7. dxe5 Nf5 8. Qxd8+ Kxd8 9. Nc3 Ke8 10. h3 Be7 11. Bg5 Be6 12. Rad1 Bd5 13. Nxd5 cxd5 14. Rxd5 Rd8 15. Rxd8+ Kxd8 16. Rd1+ Ke8 17. Bxe7 Kxe7 18. Nd4 Nxd4 19. Rxd4 Rd8 20. Rxd8 Kxd8 21. Kf1 Ke7 22. Ke2 Ke6 23. Ke3 c5 24. c4 a6 25. a4 b6 26. b3 Ke7 27. g3 Ke6 28. Kf4 h6 29. h4 g6 30. Kg4 Ke7 31. Kf4 Ke6 32. Kg4 Ke7 33. Kf4 Ke6 34. Kg4
 ```
 
 ---

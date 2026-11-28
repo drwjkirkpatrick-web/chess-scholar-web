@@ -8,7 +8,7 @@
 
 **Module Reference:** Prompt 86 — lesson-86-kings-indian.md  
 **Duration:** 80 min  
-**Age Group:** 12–14  
+**Age Group:** 12-14  
 **Chess Skill Level:** ♖ Rook Tier  
 **Tool:** Physical board + PGN viewer
 
@@ -133,15 +133,8 @@ Black recaptures with the d-pawn automatically, but White wins a pawn with Nxe5.
 [Result "1-0"]
 [Opening "King's Indian Defense: Classical Variation, Mar del Plata"]
 
-1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 4.e4 d6 5.Nf3 O-O 6.Be2 e5 7.O-O Nc6 8.d5 Ne7 9.Ne1 Nd7
-10.Nd3 f5 11.exf5 Nxf5 12.Nxf5 gxf5 13.Bh5 Nf6 14.Bd3 e4 15.Bc2 Qe8 16.Be3 Qg6
-17.Bd4 Bd7 18.Qd2 Rae8 19.Rae1 Qh6 20.Qxh6 Bxh6 21.b3 Bg7 22.g3 Nd5 23.Bxg7 Kxg7
-24.Ne2 Nf6 25.Rd1 b6 26.Kg2 h5 27.Kf2 h4 28.gxh4 f4 29.Rg1+ Kf7 30.h5 Rh8 31.h4 Rxh5
-32.Rxg6 Kxg6 33.Rg1+ Kf7 34.Rg7+ Ke8 35.Rxg8+ Nxg8 36.Nxf4 Rxh4 37.Nxd6+ Kd8
-38.Nxe8 Kxe8 39.Bxe4 Bc6 40.Bxc6+ Nf6 41.c5 bxc5 42.d6 c4 43.bxc4 Kd8 44.c5 Ne4+
-45.Ke3 Nxc5 46.Bb5 a6 47.Bxa6 Ne6 48.Bb5 Kd7 49.Bd3 Nc5 50.Bg6 Rh3+ 51.Kd4 Rf3
-52.Bh5 Rf4+ 53.Ke3 Rf6 54.Bg4+ Ke8 55.d7+ Nxd7 56.Kd4 Rf7 57.Kc5 Kd8 58.Bf3 Rf5
-59.Kd6 Nf6 60.Bd5 Ne8+ 61.Ke6 Rf6+ 62.Kxe8 Rf8+ 63.Kd6 Rf6+ 64.Kc5 Rf5 65.Kd6 1-0
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. O-O Nc6 8. d5 Ne7 9. Ne1 Nd7 10. Nd3 f5 11. exf5 Nxf5
+```
 ```
 
 *Kasparov (as White!) defeats Karpov in one of the most famous King's Indian games ever. Kasparov's kingside attack is relentless, and he converts to a winning endgame. Notice how White's attack on the kingside and Black's counterplay on the queenside create a race.*

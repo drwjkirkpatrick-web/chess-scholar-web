@@ -143,10 +143,7 @@ Black plays 8...Ng4! winning the exchange after 9.Bxf7+ Rxf7. The move 8.Bb3 lea
 [Black "Bobby Fischer"]
 [Result "0-1"]
 
-1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 Nc6 6.Bg5 e6 7.Qd2 Be7 8.O-O-O O-O
-9.f4 Nxd4 10.Qxd4 Qa5 11.Bc4 Bd7 12.e5 dxe5 13.fxe5 Bc6 14.Bd5 Nd7 15.Bxe7 Nxe5
-16.Bb5 Bxb5 17.Nxb5 Qxa2 18.Qd6 Nc6 19.Qc5 Rfc8 20.Rd7 Qa1+ 21.Kd2 Qxh1 22.Qxf7+
-Kh8 23.Rd1 Qf3 24.Qe6 Rd8+ 25.Ke1 Rxd1+ 26.Kxd1 Qd5+ 27.Qxd5 exd5 28.Nc7 Nxc7 0-1
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 Nc6 6. Bg5 e6 7. Qd2 Be7 8. O-O-O O-O 9. f4 Nxd4 10. Qxd4 Qa5 11. Bc4 Bd7 12. e5 dxe5 13. fxe5 Bc6 14. Bd5 Nd7 15. Bxe7 Nxe5 16. Bb3 Bb5 17. Nxb5 Qxa2 18. Qd6 Nc6 19. Qc5 Rfc8 20. Rd7 Qa1+ 21. Kd2 Qxh1 22. Qe3 Qxh2 23. Rxb7 Qxg2+ 24. Kc1 Qf2 25. Rxa7 Qxe3+
 ```
 
 This game shows Fischer's masterful handling of the Najdorf structure — flexible development, timely exchanges, and ruthless endgame technique.

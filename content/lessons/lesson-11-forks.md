@@ -73,7 +73,7 @@ White Knight on d5 forks Black King on e7 and Black Queen on c7:
 
     a   b   c   d   e   f   g   h
 8 |   |   |   |   |   |   |   |   |
-7 |   |   | Q |   | k |   |   |   |
+7 |   |   | q |   | k |   |   |   |
 6 |   |   |   |   |   |   |   |   |
 5 |   |   |   | N |   |   |   |   |
 4 |   |   |   |   |   |   |   |   |

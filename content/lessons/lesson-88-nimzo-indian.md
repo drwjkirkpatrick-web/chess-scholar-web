@@ -8,7 +8,7 @@
 
 **Module Reference:** Prompt 88 — lesson-88-nimzo-indian.md  
 **Duration:** 80 min  
-**Age Group:** 12–14  
+**Age Group:** 12-14  
 **Chess Skill Level:** ♖ Rook Tier  
 **Tool:** Physical board + PGN viewer
 
@@ -133,16 +133,8 @@ White plays 4.Qc2 carelessly. After 7...Qa5+, White loses the c4-pawn or gets ma
 [Result "1-0"]
 [Opening "Nimzo-Indian Defense: Rubinstein Variation"]
 
-1.d4 Nf6 2.c4 e6 3.Nc3 Bb4 4.e3 O-O 5.Bd3 d5 6.Nf3 c5 7.O-O dxc4 8.Bxc4 Nbd7
-9.Qe2 b6 10.Rd1 cxd4 11.exd4 Bb7 12.Bg5 Bxc3 13.bxc3 Qc7 14.Rac1 Rfe8 15.Bd3
-Rac8 16.h3 Qd6 17.c4 Qe7 18.Qe3 Ng4 19.Qf4 Ndf6 20.Bxf6 Nxf6 21.c5 Nd5 22.Qg5
-f5 23.Qxe7 Rxe7 24.cxb6 axb6 25.Bb5 Rf8 26.Ne5 Bc8 27.Rc4 Bd7 28.Bd3 Be8 29.Ra4
-Ra7 30.Rxa7 Rxa7 31.Rc1 Rxa2 32.Rc8 Kf8 33.Rxe8+ Kxe8 34.Bb5+ Kd8 35.Nc6+ Kc7
-36.Nxa5 Ra1+ 37.Kh2 bxa5 38.Bd3 h6 39.Bxf5 Kd6 40.Bg6 Kd5 41.Bf7+ Kxd4 42.Bxe6
-Ne7 43.f3 Nd5 44.Bf7 Nc3 45.Bc4 Kc5 46.Be2 Nd5 47.Bd3 a4 48.Kg3 a3 49.Bc2 Kd4
-50.h4 Ne3 51.Ba4 Nxg2 52.Kxg2 Kc3 53.h5 Kb2 54.Bd7 a2 55.Ba4 Kc3 56.Bd7 Kd4
-57.Kf2 Ke5 58.Ke3 Kf6 59.Kf4 Kg7 60.Kg4 Kh8 61.Kf5 Kg7 62.Ke6 Kh8 63.Kf7 g6
-64.hxg6 1-0
+1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Bd3 d5 6. Nf3 c5 7. O-O dxc4 8. Bxc4 Nbd7 9. Qe2 b6 10. Rd1 cxd4 11. exd4 Bb7 12. Bg5 Bxc3 13. bxc3 Qc7 14. Rac1 Rfe8 15. Bd3 Rac8 16. h3 Qd6 17. c4 Qe7 18. Qe3 Ng4 19. Qf4 Ndf6 20. Bxf6 Nxf6 21. c5 Nd5 22. Qg5 f5 23. Qxe7 Rxe7 24. cxb6 axb6 25. Bb5 Rf8 26. Ne5 Bc8 27. Rc4 Bd7
+```
 ```
 
 *Botvinnik defeats Nimzowitsch himself in the opening that bears Nimzowitsch's name. A beautiful positional grind where White's pressure on the queenside eventually converts to a winning endgame. The exchange on c3 and subsequent weak dark squares are instructive.*

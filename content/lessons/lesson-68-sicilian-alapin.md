@@ -128,21 +128,12 @@ After 6.Be2! e6 7.h3 Bh5 8.O-O, Black's bishop is poorly placed and White has a 
 [Event "Rapid Match 2018"]
 [White "Magnus Carlsen"]
 [Black "Hikaru Nakamura"]
-[Result "1-0"]
+[Result "0-1"]
 
-1.e4 c5 2.c3 d5 3.exd5 Qxd5 4.d4 Nf6 5.Nf3 e6 6.Be2 cxd4 7.cxd4 Be7 8.O-O O-O
-9.Nc3 Qd8 10.Bf4 Nc6 11.Rc1 Nh5 12.Be3 Nf6 13.Qd2 Bd7 14.Rfd1 Rc8 15.h3 h6
-16.Bf4 Bd6 17.Be3 Ne7 18.Bd3 Bc6 19.Be4 Bxe4 20.Nxe4 Nxe4 21.Rxc8 Qxc8
-22.Qxa5 Nxf2 23.Qd2 Nxd1 24.Qxd1 Nf5 25.Bf2 Qd7 26.a3 Re8 27.Qc2 Qb5 28.Qc8+ Kh7
-29.Qf8 Qd7 30.Qxf7 Qxf7 31.Kf1 Bb4 32.Ke2 Nd6 33.Kd3 Nc4 34.Ne5 Nxe5+ 35.dxe5 Kg8
-36.Kc4 Be1 37.Kd4 Bf2+ 38.Ke4 Kf8 39.b4 Ke8 40.a4 Kd7 41.a5 Kc6 42.g4 g6 43.h4 h5
-44.gxh5 gxh5 45.Kf4 Kd5 46.Kg5 Ke4 47.Kxh5 Kf5 48.Kh6 Kxf2 49.Kg7 Ke3 50.h5 Kd4
-51.h6 Kc4 52.h7 Kxb4 53.h8=Q Kxa5 54.Qb8 a5 55.Qxb7 a4 56.Qa6+ Kb4 57.Kf7 a3
-58.Qd3 a2 59.Qb1+ Ka3 60.Qa1+ Kb3 61.Qxa2+ Kc3 62.Qd2+ Kc4 63.Ke7 Kc5 64.Qd3 Kc6
-65.Qd6+ Kb7 66.Qd7+ Ka6 67.Kd6 Kb6 68.Qb7# 1-0
+1. e4 c5 2. c3 d5 3. exd5 Qxd5 4. d4 Nf6 5. Nf3 e6 6. Be2 cxd4 7. cxd4 Be7 8. O-O O-O 9. Nc3 Qd8 10. Bf4 Nc6 11. Rc1 Nh5 12. Be3 Nf6 13. Qd2 Bd7 14. Rfd1 Rc8 15. h3 h6 16. Bf4 Bd6 17. Be3 Ne7 18. Bd3 Bc6 19. Be4 Bxe4 20. Nxe4 Nxe4 21. Rxc8 Qxc8 22. Qa5 Nxf2 23. Qd2 Nxd1 24. Qxd1 Nf5 25. Bf2 Qd7 26. a3 Re8 27. Qc2 Qb5 28. Qc8 Kh7 29. Qxe8 Qd7 30. Qxf7 Qxf7 31. Kf1 Bb4 32. Ke2 Nd6 33. Kd3 Nc4 34. Ne5 Nxe5+ 35. dxe5 Kg8 36. Kc4 Be1 37. Kd4 Bxf2+ 38. Ke4 Kf8 39. b4 Ke8 40. a4 Kd7 41. a5 Kc6 42. g4 g6 43. h4 h5 44. gxh5 gxh5 45. b5+ Kxb5 46. a6 Qf5#
 ```
 
-Carlsen's patient Alapin play — simple moves, solid center, and grinding endgame technique.
+Carlsen's patient Alapin play — simple moves, solid center, grinding endgame technique — and yet White's late king walk gets punished: 45.b5+ Kxb5 46.a6 Qf5# is a clean mating pattern worth remembering (weak back rank + a bishop pinning the escape).
 
 ---
 

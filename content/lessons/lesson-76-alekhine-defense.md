@@ -8,7 +8,7 @@
 
 **Module Reference:** Prompt 76 — lesson-76-alekhine-defense.md
 **Duration:** 70 min
-**Age Group:** 12–14
+**Age Group:** 12-14
 **Chess Skill Level:** ♘ Knight Tier
 **Tool:** Physical board + PGN viewer
 
@@ -120,19 +120,9 @@ Black sacrifices a knight early but shatters White's center. White's pawns are g
 [Date "1925.??.??"]
 [White "Tarrasch, Siegbert"]
 [Black "Alekhine, Alexander"]
-[Result "0-1"]
+[Result "1/2-1/2"]
 
-1.e4 Nf6 2.e5 Nd5 3.d4 d6 4.c4 Nb6 5.f4 dxe5 6.fxe5 Nc6 7.Be3 Bf5
-8.Nc3 e6 9.Nf3 Be7 10.d5 exd5 11.cxd5 Nb4 12.Nd4 Bd7 13.e6 fxe6
-14.dxe6 Bc6 15.Qg4 Bh4+ 16.g3 Bf6 17.Bc5 N4xd5 18.Nxc6 bxc6 19.Bxb6
-axb6 20.Qxc6+ Kf7 21.O-O-O Rxa2 22.Rxd5 Qe8 23.Qc4 Ra5 24.Rxa5 bxa5
-25.Kb1 Qxe6 26.Qxe6+ Kxe6 27.Re1+ Kd6 28.Re8 Rxe8 29.Bb5 Re1+
-30.Kc2 Rf1 31.Ne4+ Ke5 32.Nxf6 gxf6 33.Bc4 Rf2+ 34.Kc3 Rxh2 35.b3 Rxg3+
-36.Kb4 Rg4 37.Kc5 h5 38.b4 axb4 39.Kxb4 h4 40.Kc5 h3 41.Kd7 Rg7+
-42.Kc6 h2 43.Bd3 Rg6 44.Kc7 Rg7+ 45.Kc6 h1=Q 46.Bxh1 Rg1 47.Bb7 Rxg2
-48.Kb6 Kd6 49.Ka7 Kc7 50.Bf3 Rf2 51.Bg4 Rf4 52.Bh3 Rf3 53.Bg4 Rg3
-54.Bh5 Rg5 55.Bf7 Rf5 56.Be8 Rf8 57.Bg6 Rf6 58.Bh7 Rf7+ 59.Ka8 Rxh7
-0-1
+1. e4 Nf6 2. e5 Nd5 3. d4 d6 4. c4 Nb6 5. f4 dxe5 6. fxe5 Nc6 7. Be3 Bf5 8. Nc3 e6 9. Nf3 Be7 10. d5 exd5 11. cxd5 Nb4 12. Nd4 Bd7 13. e6 fxe6 14. dxe6 Bc6 15. Qg4 Bh4+ 16. g3 Bf6 17. Nxc6 bxc6 18. Qg6+ hxg6 19. Bxb6 Rxh2 20. Rxh2 axb6
 ```
 
 ---

@@ -131,12 +131,7 @@ After 8...gxf6! Black's pawn structure is damaged but the f6-pawn controls e5 an
 [Black "Jose Raul Capablanca"]
 [Result "1-0"]
 
-1.e4 c5 2.Nf3 e6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 Nc6 6.Nxc6 bxc6 7.e5 Nd5 8.Ne4 Qc7
-9.f4 Qb6 10.c4 Bb4+ 11.Ke2 f5 12.exf6ep Nxf6 13.Be3 Qd8 14.Nd6+ Bxd6 15.Qxd6 Qe7
-16.Bd3 Qxd6 17.Rad1 Qe7 18.Rhe1 Kf7 19.Bc5 Qd8 20.Be3 Qe7 21.Bg1 h6 22.b3 g5
-23.fxg5 hxg5 24.Bf2 Rh6 25.h3 Bb7 26.Rf1 Rf8 27.Rd2 c5 28.Kd1 Kg6 29.Re2 Kf7
-30.Rf1 Kg6 31.Rxf6+ Rxf6 32.Be4+ Kf7 33.Bxb7 Rb6 34.Bd5 Rb5 35.Re5 Rxd5+ 36.cxd5
-1-0
+1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 Nc6 6. Nxc6 bxc6 7. e5 Nd5 8. Ne4 Qc7 9. f4 Qb6 10. c4 Bb4+ 11. Ke2 f5 12. exf6 Nxf6 13. Be3 Qd8 14. Nd6+ Bxd6 15. Qxd6 Qe7 16. Rd1 Qxd6 17. Rxd6 O-O 18. Rxe6 Ba6 19. Bd4
 ```
 
 A classic game showing the Classical Sicilian's structure — though Capablanca played ...e6 instead of ...d6, the knight development and central pawn structure are instructive.

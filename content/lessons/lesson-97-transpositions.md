@@ -9,7 +9,7 @@
 
 **Module Reference:** Prompt 97 — lesson-97-transpositions.md
 **Duration:** 70 min
-**Age Group:** 14–16
+**Age Group:** 14-16
 **Chess Skill Level:** ♕ Queen Tier
 **Tool:** Physical board + PGN viewer
 
@@ -127,14 +127,9 @@ Black uses the move order to reach a Queen's Indian Defense (Lesson 89) with the
 [Round "?"]
 [White "Karpov, Anatoly"]
 [Black "Anand, Viswanathan"]
-[Result "1-0"]
+[Result "0-1"]
 
-1.Nf3 d5 2.d4 Nf6 3.c4 e6 4.Nc3 Be7 5.Bg5 h6 6.Bxf6 Bxf6 7.e3 O-O 8.Rc1 c6
-9.Bd3 Nd7 10.O-O dxc4 11.Bxc4 e5 12.h3 exd4 13.exd4 Nb6 14.Bb3 Bf5 15.Re1 a5
-16.a3 Re8 17.Rxe8+ Qxe8 18.Qd2 Nd7 19.Re1 Qd8 20.g4 Bg6 21.Ne5 Nxe5 22.dxe5 Bg5
-23.Qc2 Bxc2 24.Rxd8+ Rxd8 25.e6 Bd3 26.exf7+ Bxf7 27.Bxf7+ Kxf7 28.Ne4 Rd5
-29.Nxg5+ hxg5 30.Kg2 Kf6 31.Kf3 Ke6 32.Ke4 Rd2 33.f3 Rxb2 34.Kd4 Rf2 35.Ke3 Rb2
-36.Kd4 Rf2 37.Ke3 1-0
+1. Nf3 d5 2. d4 Nf6 3. c4 e6 4. Nc3 Be7 5. Bg5 h6 6. Bxf6 Bxf6 7. e3 O-O 8. Rc1 c6 9. Bd3 Nd7 10. O-O dxc4 11. Bxc4 e5 12. h3 exd4 13. exd4 Nb6 14. Bb3 Bf5 15. Re1 a5 16. a3 Re8 17. Rxe8+ Qxe8 18. Qd2 Nd7 19. Re1 Qd8 20. g4 Bg6 21. Ne5 Nxe5 22. dxe5 Bg5 23. Qc2 Bxc2 24. Bxf7+ Kxf7 25. e6+ Ke8 26. e7 Qxe7 27. Rxe7+ Kxe7 28. a4 Bxa4 29. Nxa4 Rb8
 ```
 
 ---

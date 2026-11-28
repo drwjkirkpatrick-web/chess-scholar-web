@@ -1,4 +1,4 @@
-# Lesson Plan 27: Weaknesses — Doubled, Isolated, Backward Pawns
+# Lesson Plan 27: Weaknesses: Doubled, Isolated, Backward Pawns
 
 > **Module Reference:** Prompt 27 — lesson-27-weaknesses.md  
 > **Duration:** 70 min  

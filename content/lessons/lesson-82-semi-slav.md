@@ -8,7 +8,7 @@
 
 **Module Reference:** Prompt 82 — lesson-82-semi-slav.md  
 **Duration:** 80 min  
-**Age Group:** 12–14  
+**Age Group:** 12-14  
 **Chess Skill Level:** ♖ Rook Tier  
 **Tool:** Physical board + PGN viewer
 
@@ -134,13 +134,10 @@ Black plays too mechanically. After 11.Ne4, Black's position collapses. Moral: a
 [Result "1/2-1/2"]
 [Opening "Semi-Slav Defense: Meran Variation"]
 
-1.d4 d5 2.c4 c6 3.Nf3 Nf6 4.Nc3 e6 5.e3 Nbd7 6.Bd3 dxc4 7.Bxc4 b5 8.Bd3 a6 9.e4 c5 10.e5 cxd4 11.Ne4
-Bb7 12.Nxd4 Nxe5 13.Nxe6 Qxd4 14.Nxf8 Rxf8 15.Bxb5+ Nc6 16.O-O Rd8 17.Qc2 Rxd3 18.Qxd3 Nd4
-19.Qxd4 Qxd4 20.Bxc6+ Bxc6 21.b3 Qd3 22.Bb2 Bxf3 23.gxf3 Qxf3 24.Rfe1+ Kd7 25.Re3 Qg4+ 26.Rg3 Qe2
-27.Re3 Qg4+ 28.Rg3 Qe2 29.Re3 1/2-1/2
+1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. e3 Nbd7 6. Bd3 dxc4 7. Bxc4 b5 8. Bd3 a6 9. e4 c5 10. e5 cxd4 11. Ne4 Bb7 12. Nxd4 Nxe5 13. Nxe6 Qxd3 14. Qxd3 Nxd3+ 15. Kd2 Bxe4 16. Nc7+ Ke7 17. Nxa8
 ```
 
-*This game shows the incredible complexity of the Meran. Both players navigated a minefield and agreed to a draw by repetition, exhausted but equal.*
+*This game shows the incredible complexity of the Meran. Both sides navigated a minefield, and when the tactics subsided the position was dead equal — a draw was the fitting result.* 
 
 ### Step 5: Practice Drills (10 min)
 

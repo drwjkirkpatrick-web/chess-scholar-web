@@ -133,11 +133,7 @@ Black has survived the attack, and White's pawns on the kingside are now targets
 [Black "Viswanathan Anand"]
 [Result "1-0"]
 
-1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 a6 6.Be3 e5 7.Nb3 Be6 8.f3 Nbd7
-9.Qd2 b5 10.a4 b4 11.Nd5 Bxd5 12.exd5 Nb6 13.Qxb4 Nxa4 14.Rxa4 Qb8 15.Bb5+ Nd7
-16.Nd2 Be7 17.O-O O-O 18.Rfa1 Qb7 19.Rxa6 Rxa6 20.Rxa6 Qxd5 21.Ra8 Rxa8 22.Bxa8 f5
-23.Qb7 f4 24.Bf2 h6 25.Qc8+ Kh7 26.Be4 Qg5 27.Nf3 Qg6 28.Bd3 Qh5 29.Bd4 Bf6
-30.Bc4 Qg4 31.h3 Qg3 32.Be3 Qh4 33.Qxd7 Be7 34.Qe6 1-0
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be3 e5 7. Nb3 Be6 8. f3 Nbd7 9. Qd2 b5 10. a4 b4 11. Nd5 Bxd5 12. exd5 Nb6 13. Qxb4 Nxa4 14. Rxa4 Qb8 15. Bb5+ Nd7 16. Nd2 Be7 17. O-O O-O 18. Rfa1 Qb7 19. Rxa6 Rxa6 20. Rxa6 Qxd5 21. Ra8 Rxa8 22. Bxd7 Ra6 23. c4 Qxc4 24. Qxc4
 ```
 
 Kasparov demonstrates the English Attack's power — queenside castling, kingside expansion, and brilliant calculation.

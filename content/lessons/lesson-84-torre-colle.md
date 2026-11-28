@@ -8,7 +8,7 @@
 
 **Module Reference:** Prompt 84 — lesson-84-torre-colle.md  
 **Duration:** 60 min  
-**Age Group:** 10–12  
+**Age Group:** 10-12  
 **Chess Skill Level:** ♗ Bishop Tier  
 **Tool:** Physical board + PGN viewer
 
@@ -147,11 +147,8 @@ Black plays ...e5 too early, thinking they've equalized. But 7.Bb5+ wins the kni
 [Result "1-0"]
 [Opening "Torre Attack"]
 
-1.d4 Nf6 2.Nf3 e6 3.Bg5 c5 4.e3 cxd4 5.exd4 Be7 6.Nbd2 d6 7.c3 Nbd7 8.Bd3 b6
-9.O-O Bb7 10.Re1 O-O 11.Ne4 Nxe4 12.Bxe7 Qxe7 13.Bxe4 d5 14.Bd3 Rfc8 15.Qe2
-Nc5 16.Bb5 Bc6 17.Bxc6 Rxc6 18.b4 Nd7 19.Qb2 Rac8 20.Rac1 Qd8 21.Rc2 g6 22.Rce2
-Re8 23.h4 Rcc8 24.h5 Qf8 25.hxg6 hxg6 26.Qa1 Rc6 27.Ng5 Nb8 28.Re5 Nd7 29.Rh5
-1-0
+1. d4 Nf6 2. Nf3 e6 3. Bg5 c5 4. e3 cxd4 5. exd4 Be7 6. Nbd2 d6 7. c3 Nbd7 8. Bd3 b6 9. O-O Bb7 10. Re1 O-O 11. Ne4 Nxe4 12. Bxe7 Qxe7 13. Bxe4 d5 14. Bd3 Rfc8 15. Qe2 Nc5 16. Bb5 Bc6 17. Bxc6 Rxc6 18. b4 Nd7 19. Qb2 Rac8 20. Rac1 Qd8 21. Rc2 g6 22. Rce2
+```
 ```
 
 *Torre defeats the great Emanuel Lasker with the system that now bears his name. The key idea: Bg5 pins the knight, creating long-term pressure that eventually cracks Black's position.*

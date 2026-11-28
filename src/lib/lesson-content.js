@@ -22,16 +22,31 @@ const RANK_ROW_RE = /^[ \t]*([1-8])[ \t]*\|[ \t]*(.+?)[ \t]*$/;
 const PIECE_CHARS = new Set('kqrbnpKQRBNP'.split(''));
 
 function parsePgn(text) {
-  try {
-    const chess = new Chess();
-    // chess.js 1.x loadPgn returns undefined (it throws on failure),
-    // so rely on the parsed history instead of a return value.
-    chess.loadPgn(text);
-    const history = chess.history();
-    return history.length > 0 ? history : null;
-  } catch {
-    return null;
+  const tryLoad = (t) => {
+    try {
+      const chess = new Chess();
+      // chess.js 1.x loadPgn returns undefined (it throws on failure),
+      // so rely on the parsed history instead of a return value.
+      chess.loadPgn(t);
+      const history = chess.history();
+      return history.length > 0 ? history : null;
+    } catch {
+      return null;
+    }
+  };
+  // normalize zero-castling (0-0 -> O-O) — common notation variant, text stays as authored
+  const normalized = text.replace(/\b0-0-0\b/g, 'O-O-O').replace(/\b0-0\b/g, 'O-O');
+  let history = tryLoad(normalized);
+  if (history) return { history, caption: null };
+  // a leading non-move title line ("Italian Game — Main Line") can break the parse:
+  // retry without it, and use it as the board caption
+  const firstBreak = normalized.indexOf('\n');
+  if (firstBreak > 0) {
+    const title = normalized.slice(0, firstBreak).trim();
+    history = tryLoad(normalized.slice(firstBreak));
+    if (history && title && !/^1\./.test(title)) return { history, caption: title.slice(0, 120) };
   }
+  return history ? { history, caption: null } : null;
 }
 
 function tryFenLine(body) {
@@ -132,6 +147,112 @@ function parseDiagram(body) {
   }
 }
 
+/** map {square: pieceChar} -> FEN placement field (run-length encoded) */
+function mapToPlacement(board) {
+  const files = 'abcdefgh';
+  const rows = [];
+  for (let r = 8; r >= 1; r -= 1) {
+    let row = '';
+    let empty = 0;
+    for (let f = 0; f < 8; f += 1) {
+      const p = board[`${files[f]}${r}`];
+      if (p) {
+        if (empty) {
+          row += String(empty);
+          empty = 0;
+        }
+        row += p;
+      } else {
+        empty += 1;
+      }
+    }
+    if (empty) row += String(empty);
+    rows.push(row);
+  }
+  return rows.join('/');
+}
+
+const DESC_PIECE_WORD = {
+  king: 'K', queen: 'Q', rook: 'R', bishop: 'B', knight: 'N', pawn: 'P',
+};
+
+/**
+ * Position descriptions in plain prose fences, e.g.:
+ *   "White Pawn on e2. Black Pawns on d3 and f3."
+ *   "White pieces on their starting squares: Ra1, Nb1, Bc1, Qd1, Ke1, Bf1, Ng1, Rh1"
+ *   "Starting position:\nWhite Pawns: a2 b2 c2 d2 e2 f2 g2 h2\nBlack Pawns: a7 ..."
+ * Carries the last mentioned color forward ("... , pawns f7, g7, h7").
+ * Sentences are atomic: a conflicting sentence is skipped (these fences often
+ * narrate several candidate positions with analysis mixed in).
+ * Returns { placement, caption } for a free-setup board, or null.
+ */
+function parsePositionDescription(body) {
+  if (/^\s*\d+\./.test(body)) return null; // that's a move list
+  const board = {};
+  let lastColor = null;
+  const sentences = body.split(/[.\n]/);
+  for (const raw of sentences) {
+    const s = raw.trim();
+    if (!s) continue;
+    if (/^\d+\./.test(s)) continue; // move-notation analysis line
+    const cm = s.match(/\b(white|black)\b/i);
+    if (cm) lastColor = cm[1].toLowerCase() === 'white' ? 'w' : 'b';
+    if (!lastColor) continue;
+    // compact tokens: Ra1, Nb1, Qd1 ... (piece letter + square)
+    let rest = s;
+    const compacts = [...s.matchAll(/([KQRBN])([a-h][1-8])\b/g)];
+    rest = rest.replace(/([KQRBN])([a-h][1-8])\b/g, ' ');
+    // loose squares for word-form piece mentions: "Pawns on d3 and f3"
+    const wm = s.match(/(kings?|queens?|rooks?|bishops?|knights?|pawns?)/i);
+    const loose = [...rest.matchAll(/\b([a-h][1-8])\b/g)].map((x) => x[1]);
+    const pieceWord = wm ? DESC_PIECE_WORD[wm[1].toLowerCase().replace(/s$/, '')] : null;
+
+    // all-or-nothing per sentence: conflicting sentences are analysis, not the setup
+    const additions = [];
+    let conflict = false;
+    for (const c of compacts) {
+      const piece = lastColor === 'w' ? c[1] : c[1].toLowerCase();
+      if (board[c[2]] && board[c[2]] !== piece) conflict = true;
+      additions.push([c[2], piece]);
+    }
+    if (pieceWord) {
+      for (const sq of loose) {
+        const piece = lastColor === 'w' ? pieceWord : pieceWord.toLowerCase();
+        if (board[sq] && board[sq] !== piece) conflict = true;
+        additions.push([sq, piece]);
+      }
+    }
+    if (!conflict) {
+      for (const [sq, piece] of additions) board[sq] = piece;
+    }
+  }
+  const count = Object.keys(board).length;
+  if (count < 2) return null;
+  const caption = body.trim().replace(/\s+/g, ' ');
+  return {
+    placement: mapToPlacement(board),
+    caption: caption.length > 220 ? `${caption.slice(0, 217)}...` : caption,
+  };
+}
+
+/** Full 6-field FENs in inline code spans (prose teaching examples). */
+const INLINE_FEN_RE =
+  /`((?:[1-8kqrbnpKQRBNP]{1,8}\/){7}[1-8kqrbnpKQRBNP]{1,8} [wb] [KQkq-]+ [a-h36-]+ \d+ \d+)`/g;
+
+function extractInlineFens(text) {
+  const fens = [];
+  for (const m of text.matchAll(INLINE_FEN_RE)) {
+    if (fens.includes(m[1])) continue;
+    try {
+      new Chess(m[1]);
+      fens.push(m[1]);
+    } catch {
+      /* not a legal position — leave as text only */
+    }
+  }
+  return fens;
+}
+
 export function getLessonContent(slug) {
   if (!/^lesson-\d{2,3}-[a-z0-9-]+$/.test(slug || '')) return null;
   const file = path.join(CONTENT_DIR, `${slug}.md`);
@@ -165,6 +286,11 @@ export function getLessonContent(slug) {
   const flushMd = () => {
     if (mdBuffer.trim()) {
       segments.push({ type: 'html', html: marked.parse(mdBuffer) });
+      // inline-code FEN examples in the prose get boards right after the text
+      for (const fen of extractInlineFens(mdBuffer)) {
+        segments.push({ type: 'board', fen, caption: 'This position in the lesson', id: boardIdx });
+        boardIdx += 1;
+      }
     }
     mdBuffer = '';
   };
@@ -182,7 +308,8 @@ export function getLessonContent(slug) {
     let keepText = false;
 
     if (lang === 'pgn') {
-      if (parsePgn(body)) board = { pgn: body };
+      const res = parsePgn(body);
+      if (res) board = { pgn: body, caption: res.caption, moveCount: res.history.length };
     } else {
       const rankRows = (body.match(/^[ \t]*[1-8][ \t]*\|/gm) || []).length;
       const fenLine = body.trim() && !body.includes('\n') ? tryFenLine(body) : null;
@@ -196,17 +323,18 @@ export function getLessonContent(slug) {
           keepText = true; // diagram could not be parsed — keep the ASCII art
         }
       } else {
-        const history = parsePgn(body);
-        if (history && history.length >= 4) {
-          board = { pgn: body };
-          keepText = true; // annotated move lists keep their commentary text
+        const desc = parsePositionDescription(body);
+        if (desc) {
+          board = { freePosition: desc.placement, caption: desc.caption };
+          keepText = true; // the description IS the notation — keep it under the board
+        } else {
+          const res = parsePgn(body);
+          if (res && res.history.length >= 4) {
+            board = { pgn: body, caption: res.caption, moveCount: res.history.length };
+            keepText = true; // annotated move lists keep their commentary text
+          }
         }
       }
-    }
-
-    if (board && board.pgn && !board.moveCount) {
-      const hist = parsePgn(board.pgn);
-      board.moveCount = hist ? hist.length : 0;
     }
 
     if (board) {

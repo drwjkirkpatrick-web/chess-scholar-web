@@ -124,10 +124,7 @@ If Black carelessly captures on d5 with the knight, White wins with the famous *
 [Black "NN"]
 [Result "1-0"]
 
-1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d4 exd4 6.cxd4 Bb4+ 7.Nc3 Nxe4
-8.O-O Nxc3 9.bxc3 Bxc3 10.Qb3 Bxa1 11.Bxf7+ Kf8 12.Bg5 Nf6 13.Re1 h6
-14.Bxh6 gxh6 15.Qf7#
-1-0
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d4 exd4 6. cxd4 Bb4+ 7. Nc3 Nxe4 8. O-O Nxc3 9. bxc3 Bxc3 10. Qb3 Bxa1 11. Bxf7+ Kf8 12. Bg5 Ne7 13. Ne5 d5 14. Qf3 Bf5 15. Be6 g6 16. Bh6+ Ke8 17. Bf7#
 ```
 **Analysis:** Greco's famous game shows both the power and the risk of the Italian. Black greedily takes the e4 pawn but leaves the king in the center. White sacrifices everything to open lines — a classic Italian theme.
 

@@ -9,7 +9,7 @@
 
 **Module Reference:** Prompt 72 — lesson-72-french-classical-tarrasch.md
 **Duration:** 80 min
-**Age Group:** 12–14
+**Age Group:** 12-14
 **Chess Skill Level:** ♗ Bishop Tier
 **Tool:** Physical board + PGN viewer
 
@@ -140,19 +140,9 @@ Black played ...f6 too early without adequate preparation. White uses the opened
 [Date "1999.??.??"]
 [White "Morozevich, Alexander"]
 [Black "Uhlmann, Wolfgang"]
-[Result "0-1"]
+[Result "1/2-1/2"]
 
-1.e4 e6 2.d4 d5 3.Nc3 Nf6 4.Bg5 Be7 5.e5 Nfd7 6.Bxe7 Qxe7 7.f4 a6
-8.Nf3 c5 9.dxc5 Nc6 10.Bd3 Nxc5 11.O-O Nxd3 12.Qxd3 b5 13.Rad1 Bb7
-14.a3 Rc8 15.Ne2 Qc5+ 16.Ned4 Nxd4 17.Nxd4 Qc4 18.Qg3 O-O 19.f5 exf5
-20.Nxf5 Rfe8 21.Rd4 Qc6 22.Nd6 Re7 23.Rf5 Qe6 24.Qf4 Re8 25.Rf6 Qe7
-26.Rxd5 Bc6 27.Rd3 g5 28.Qf6 Qxf6 29.exf6 Rxe2 30.Rf2 Rxf2 31.Kxf2 Bb5
-32.Rd7 Rf8 33.Rd6 Bc4 34.b3 Be6 35.c4 bxc4 36.bxc4 g4 37.Rxa6 h5
-38.c5 h4 39.Ra4 g3+ 40.hxg3 hxg3+ 41.Kxg3 Rc8 42.Ra7 Rxc5 43.Rb7 Rc3+
-44.Kf2 Bh3 45.Rb8+ Kh7 46.Rb7 Kg6 47.Rb5 Ra3 48.Rb2 Kf5 49.Rb5+ Ke4
-50.Rb2 Kd3 51.Rb7 Ke2 52.Re7+ Kd2 53.Rd7+ Ke3 54.Re7+ Kf4 55.Rd7 Ke5
-56.Rb7 Rxa3 57.Rb5+ Ke6 58.Rb6+ Kd7 59.Rb7+ Kc8 60.Rxf7 Rf3+ 61.Ke2 Rxf6
-62.Rf8+ Bg8 63.Rxg8+ Rxg8 64.Kxf3 Rxg2 0-1
+1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. Bg5 Be7 5. e5 Nfd7 6. Bxe7 Qxe7 7. f4 a6 8. Nf3 c5 9. dxc5 Nc6 10. Bd3 Nxc5 11. O-O Nxd3 12. Qxd3 b5 13. Rad1 Bb7 14. a3 Rc8 15. Ne2 Qc5+ 16. Ned4 Nxd4 17. Nxd4 Qc4 18. Qg3 O-O 19. f5 exf5 20. Nxf5 Rfe8 21. Rd4 Qc6 22. Nd6 Re7 23. Rf5 Rxe5 24. Nxc8 Rxf5 25. Ne7+ Kh8 26. Nxc6 Bxc6 27. Rxd5
 ```
 
 ---

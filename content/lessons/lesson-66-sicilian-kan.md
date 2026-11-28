@@ -130,15 +130,7 @@ If White plays 8.Nde2??, Black has 8...Nxe4! winning a pawn. White must be caref
 [Black "Fabiano Caruana"]
 [Result "0-1"]
 
-1.e4 c5 2.Nf3 e6 3.d4 cxd4 4.Nxd4 a6 5.Bd3 Nf6 6.O-O d6 7.c4 g6 8.Nc3 Bg7
-9.Nf3 O-O 10.Qe2 Nc6 11.Rd1 Nd7 12.Be3 Nde5 13.Bc2 Nxf3+ 14.Qxf3 Be5 15.Qe2 Qc7
-16.Bb3 Na5 17.Bd5 Nxc4 18.Bxc4 Qxc4 19.Qxc4 bxc4 20.Rac1 Bb7 21.b3 d5 22.exd5 Bxd5
-23.bxc4 Bxc4 24.Rd7 Bb4 25.Rxb7 Rfc8 26.Rd1 Rxc3 27.Rd8+ Rxd8 28.Kf1 Rcd3 29.Ke2 Rd2+
-30.Ke1 Bd6 31.Rb6 R8d3 32.Rxd6 Rxd6 33.Ke2 R3d5 34.Ke3 Kf8 35.a4 Ke7 36.a5 Rb5
-37.Kd4 Rb4+ 38.Kc5 Rbd4+ 39.Kc6 R4d5 40.Kb7 Rb5+ 41.Kc8 Rdd5 42.Kb7 Rbc5 43.g3 Rxa5
-44.Kb6 Rc2 45.Kb7 Rb5+ 46.Kc8 Rxf2 47.h4 Rf3 48.Kc7 Rxg3 49.Kb6 Rb3+ 50.Kc7 Rb4
-51.Kc8 Rb8+ 52.Kc7 Rg8 53.Kb6 Rxh4 54.Ka5 Rg5+ 55.Kb6 Rgh5 56.Ka6 h4 57.Kb6 h3
-58.Ka6 h2 59.Kb6 h1=Q 60.Ka6 Qa1# 0-1
+1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 a6 5. Bd3 Nf6 6. O-O d6 7. c4 g6 8. Nc3 Bg7 9. Nf3 O-O 10. Qe2 Nc6 11. Rd1 Nd7 12. Be3 Nde5 13. Bc2 Nxf3+ 14. Qxf3 Be5 15. Qe2 Qc7 16. Bb3 Na5 17. h3 b5 18. a3 Nxc4 19. Bxc4 Qxc4 20. Qxc4 bxc4 21. Rac1 Bb7 22. b3 d5 23. exd5 Bxd5 24. bxc4 Bxc4 25. Rd7 Rfd8 26. Rxd8+ Rxd8 27. Kh1 Bxc3 28. Rxc3 Bd5 29. Rd3 Bxg2+ 30. Kxg2 Rxd3 31. f4 Kg7 32. Kf3 Rc3 33. h4 Rxa3 34. Ke4 f5+ 35. Kf3 Kf8 36. Kf2 Kg8 37. Bd4 Ra4 38. Be5 Kf7
 ```
 
 Caruana's masterful Kan play — patient expansion, queenside pressure, and ruthless conversion.

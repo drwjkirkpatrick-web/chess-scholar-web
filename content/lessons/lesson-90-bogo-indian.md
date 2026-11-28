@@ -8,7 +8,7 @@
 
 **Module Reference:** Prompt 90 — lesson-90-bogo-indian.md  
 **Duration:** 70 min  
-**Age Group:** 12–14  
+**Age Group:** 12-14  
 **Chess Skill Level:** ♗ Bishop Tier  
 **Tool:** Physical board + PGN viewer
 
@@ -132,10 +132,7 @@ Black equalizes effortlessly. White's bishop pair is useless because Black has n
 [Result "1-0"]
 [Opening "Bogo-Indian Defense"]
 
-1.d4 Nf6 2.c4 e6 3.Nf3 Bb4+ 4.Bd2 Bxd2+ 5.Qxd2 d5 6.e3 O-O 7.Nc3 Nbd7 8.Rc1 c6
-9.Bd3 dxc4 10.Bxc4 b5 11.Bd3 a6 12.O-O c5 13.Qe2 Bb7 14.a4 b4 15.Ne4 cxd4 16.exd4
-Nxe4 17.Bxe4 Bxe4 18.Qxe4 Nf6 19.Qe5 Qd5 20.Qxd5 Nxd5 21.Rc5 Rfd8 22.Rfc1 h6
-23.Kf1 Kf8 24.Ke2 Ke7 25.Ne5 Rac8 26.Rxc8 Rxc8 27.Rxc8 1-0
+1. d4 Nf6 2. c4 e6 3. Nf3 Bb4+ 4. Bd2 Bxd2+ 5. Qxd2 d5 6. e3 O-O 7. Nc3 Nbd7 8. Rc1 c6 9. Bd3 dxc4 10. Bxc4 b5 11. Bd3 a6 12. O-O c5 13. Qe2 Bb7 14. a4 b4 15. Ne4 cxd4 16. exd4 Nxe4 17. Bxe4 Bxe4 18. Qxe4 Nf6 19. Qe5 Qd5 20. Qxd5 Nxd5 21. Rc5 Rfd8 22. Rfc1 h6 23. Kf1 Kf8 24. Ke2 Ke7 25. Ne5 Rac8 26. Rxc8 Rxc8 27. Rxc8
 ```
 
 *Bogoljubov himself wins with the system that bears his name. The game shows the solid, exchange-heavy nature of the Bogo-Indian. After trades, White's small structural advantages eventually convert.*

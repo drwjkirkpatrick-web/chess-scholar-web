@@ -80,7 +80,7 @@ White Bishop on c4 pins Black Knight on f7 to Black King on g8:
 
     a   b   c   d   e   f   g   h
 8 |   |   |   |   |   |   | k |   |
-7 |   |   |   |   |   | p | p | p |
+7 |   |   |   |   |   | n | p | p |
 6 |   |   |   |   |   |   |   |   |
 5 |   |   |   |   |   |   |   |   |
 4 |   |   | B |   |   |   |   |   |

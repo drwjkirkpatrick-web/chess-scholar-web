@@ -78,7 +78,7 @@ Sacrifice material → Enemy captures it → Enemy piece is now on a bad square 
 White Queen on h5, White Rook on e1. Black King on g8, Black Rook on f8, pawns f7, g7, h7.
 
     a   b   c   d   e   f   g   h
-8 |   |   |   |   |   |   | k |   |
+8 |   |   |   |   |   | r | k |   |
 7 |   |   |   |   |   | p | p | p |
 6 |   |   |   |   |   |   |   |   |
 5 |   |   |   |   |   |   |   | Q |

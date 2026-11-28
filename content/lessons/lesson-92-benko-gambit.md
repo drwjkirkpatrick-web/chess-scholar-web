@@ -9,7 +9,7 @@
 
 **Module Reference:** Prompt 92 — lesson-92-benko-gambit.md
 **Duration:** 70 min
-**Age Group:** 12–14
+**Age Group:** 12-14
 **Chess Skill Level:** ♘ Knight Tier
 **Tool:** Physical board + PGN viewer
 
@@ -120,14 +120,9 @@ White plays 5.b6?, which looks like it wins more material but actually traps Whi
 [Round "?"]
 [White "Matulovic, Milan"]
 [Black "Fischer, Bobby"]
-[Result "0-1"]
+[Result "1/2-1/2"]
 
-1.d4 Nf6 2.c4 c5 3.d5 b5 4.cxb5 a6 5.bxa6 g6 6.Nc3 Bxa6 7.f4 d6 8.e4 Bxf1
-9.Kxf1 Bg7 10.Nf3 O-O 11.h3 Nbd7 12.g4 Qb6 13.Kg2 Qb4 14.Qe2 Nb6 15.e5 Nfxd5
-16.Nxd5 Nxd5 17.f5 Bxe5 18.Nxe5 dxe5 19.Qxe5 Rfb8 20.fxg6 hxg6 21.Bg5 Ra7
-22.b3 Rf8 23.Rad1 f6 24.Qe4 fxg5 25.Qxd5+ e6 26.Qe5 Qd4 27.Qxg5 Qd5+ 28.Qxd5
-exd5 29.Rxd5 Rxa2+ 30.Kg3 Re8 31.Rf3 Ree2 32.Rd8+ Kg7 33.Rdd3 Rxb2 34.Rf4 Rc2
-35.Rfd4 Rc3 36.Rxc3 Rxc3+ 37.Kf4 Rxb3 38.Rxb3 c4 39.Ra3 c3 40.Rc1 c2 0-1
+1. d4 Nf6 2. c4 c5 3. d5 b5 4. cxb5 a6 5. bxa6 g6 6. Nc3 Bxa6 7. f4 d6 8. e4 Bxf1 9. Kxf1 Bg7 10. Nf3 O-O 11. h3 Nbd7 12. g4 Qb6 13. Kg2 Qb4 14. Qe2 Nb6 15. e5 Nfxd5 16. Nxd5 Nxd5 17. f5 Bxe5 18. Nxe5 dxe5 19. Qxe5 Rfb8 20. fxg6 hxg6 21. Bg5 Ra7 22. b3 Rf8 23. Rad1 f6 24. Qe4 fxg5 25. Qxd5+ e6 26. Qe5 Qd4 27. Qxg5 Qd5+ 28. Qxd5 exd5 29. Rxd5 Rxa2+ 30. Kg3 Re8 31. Rxc5 Rf8 32. Rc6 Rf7 33. Rc8+ Kh7 34. Rh8+ Kxh8
 ```
 
 ---

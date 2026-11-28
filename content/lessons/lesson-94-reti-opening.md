@@ -9,7 +9,7 @@
 
 **Module Reference:** Prompt 94 — lesson-94-reti-opening.md
 **Duration:** 70 min
-**Age Group:** 12–14
+**Age Group:** 12-14
 **Chess Skill Level:** ♗ Bishop Tier
 **Tool:** Physical board + PGN viewer
 
@@ -120,13 +120,9 @@ White plays 3.e3??, which looks natural but actually weakens the d3-square and a
 [Round "?"]
 [White "Réti, Richard"]
 [Black "Capablanca, Jose Raul"]
-[Result "1-0"]
+[Result "1/2-1/2"]
 
-1.Nf3 d5 2.c4 e6 3.g3 Nf6 4.Bg2 Be7 5.O-O O-O 6.d4 Nbd7 7.Qc2 c5 8.cxd5 Nxd5
-9.Nc3 Nxc3 10.bxc3 Nf6 11.e4 b6 12.e5 Nd5 13.Ne1 Bb7 14.Nd3 Qc7 15.a4 Rfd8
-16.a5 Rdc8 17.Qe2 cxd4 18.cxd4 Rc7 19.axb6 axb6 20.Rxa8+ Bxa8 21.Qa2 Bxg2
-22.Kxg2 Qb7+ 23.f3 b5 24.Qa5 Rc2+ 25.Kh3 Qc8 26.Qa7 Rc7 27.Qa2 h6 28.Nb4 Nxb4
-29.Qxc8+ Rxc8 30.Ra1 Nd5 31.Rxa8 Rxa8 32.Kg4 1-0
+1. Nf3 d5 2. c4 e6 3. g3 Nf6 4. Bg2 Be7 5. O-O O-O 6. d4 Nbd7 7. Qc2 c5 8. cxd5 Nxd5 9. Nc3 Nxc3 10. bxc3 Nf6 11. e4 b6 12. e5 Nd5 13. Ne1 Bb7 14. Nd3 Qc7 15. a4 Rfd8 16. a5 Rdc8 17. Qe2 cxd4 18. cxd4 Qxe5 19. dxe5 Rxc1 20. Nxc1 bxa5 21. Bxd5 Bxd5 22. Rxa5
 ```
 
 ---

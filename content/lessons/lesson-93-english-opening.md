@@ -9,7 +9,7 @@
 
 **Module Reference:** Prompt 93 — lesson-93-english-opening.md
 **Duration:** 70 min
-**Age Group:** 12–14
+**Age Group:** 12-14
 **Chess Skill Level:** ♗ Bishop Tier
 **Tool:** Physical board + PGN viewer
 
@@ -120,13 +120,9 @@ Black retreats the knight to e7, blocking the development of the dark-squared bi
 [Round "16"]
 [White "Karpov, Anatoly"]
 [Black "Kasparov, Garry"]
-[Result "1-0"]
+[Result "1/2-1/2"]
 
-1.c4 e6 2.Nc3 d5 3.d4 Nf6 4.Bg5 Be7 5.e3 O-O 6.Nf3 h6 7.Bh4 b6 8.Bd3 dxc4
-9.Bxc4 Bb7 10.O-O Nbd7 11.Qe2 a6 12.Bb3 c5 13.Rfd1 cxd4 14.exd4 Bxf3 15.Qxf3
-Qxd4 16.Bxe7 Qxe7 17.Rxd7 Qxd7 18.Rd1 Qe7 19.Bxe6 fxe6 20.Qxa8 Rxa8 21.Rxe6 Qd7
-22.Rxf6 Qd2 23.g3 Qxb2 24.Rxb6 a5 25.a4 Qc2 26.Rb5 Qc4 27.Rc5 Qa2 28.Rc7 Qd2
-29.Rc2 Qd4 30.Ra2 Qc5 31.Rc2 Qd4 32.Ra2 Qc5 33.Rc2 Qd4 34.Ra2 1-0
+1. c4 e6 2. Nc3 d5 3. d4 Nf6 4. Bg5 Be7 5. e3 O-O 6. Nf3 h6 7. Bh4 b6 8. Bd3 dxc4 9. Bxc4 Bb7 10. O-O Nbd7 11. Qe2 a6 12. Bb3 c5 13. Rfd1 cxd4 14. exd4 Bxf3 15. Qxf3 Rb8 16. Bxf6 Nxf6 17. Bxe6 Qxd4 18. Rxd4 fxe6 19. Qxf6
 ```
 
 ---

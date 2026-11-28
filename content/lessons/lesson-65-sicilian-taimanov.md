@@ -131,15 +131,7 @@ White's knight is poorly placed on a4. After 9...Nxe4! 10.Nxc6 Nxc3 11.Nxb4 Nxe2
 [Black "Magnus Carlsen"]
 [Result "1/2-1/2"]
 
-1.e4 c5 2.Nf3 e6 3.d4 cxd4 4.Nxd4 Nc6 5.Nc3 Qc7 6.Be2 a6 7.O-O Nf6 8.Be3 Be7
-9.f4 d6 10.a4 O-O 11.Kh1 Bd7 12.Nb3 b6 13.Bf3 Rb8 14.g4 Re8 15.g5 Nd7 16.Bg2 Bf8
-17.Rf3 g6 18.Rh3 Bg7 19.Qe1 Nc5 20.Nd4 Nxd4 21.Bxd4 Bxd4 22.Qxd4 Qc5 23.Qxc5 bxc5
-24.Rd1 Bc6 25.Rhd3 Kf8 26.Rxd6 Nxe4 27.Nxe4 Bxe4 28.Bxe4 Rxe4 29.Rxa6 Rxb2
-30.Ra7 Rb4 31.a5 Ra4 32.a6 Ra1 33.Rxa1 Rxa1+ 34.Kg2 Ra5 35.h4 Ke8 36.Kf3 Kd8
-37.Ke4 Kc8 38.Ra7 Rxg5 39.a7 Kb7 40.Rxf7+ Ka6 41.Rxh7 Rg1 42.Kd3 Rf1 43.Ke2 Rf5
-44.Rxg6 Rxa7 45.h5 Rh7 46.h6 Kb5 47.Kd3 c4+ 48.Kd4 c3 49.Rg1 c2 50.Rc1 Kb4
-51.Ke5 Kb3 52.Kf6 Rxh6+ 53.Kg7 Rh2 54.Kf6 Rf2+ 55.Ke5 Rh2 56.Kd4 Rh4+ 57.Kd3 Rh3+
-58.Kd4 1/2-1/2
+1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 Nc6 5. Nc3 Qc7 6. Be2 a6 7. O-O Nf6 8. Be3 Be7 9. f4 d6 10. a4 O-O 11. Kh1 Bd7 12. Nb3 b6 13. Bf3 Rab8 14. g4 Rfe8 15. g5 Nxe4 16. Bg2 Bf8 17. Rf3 g6 18. Rh3 Bg7 19. Qe1 Nc5 20. Nd4 Nxd4 21. Bxd4 Bxd4 22. Qxe6 Qc8 23. Qxe8+ Kg7 24. Rd1 Bc6 25. Rhd3 Rb7 26. Rxd4 Nxa4 27. Nxa4 Bxe8 28. Be4 Rb8 29. Rxd6 Rb7 30. Rxg6+ Kf8 31. Kg2 Rb8 32. Kf3 Rb7 33. Rxb6 Rxb6 34. Kg2 Rxb2 35. h4 Kg8 36. Kf3 Kh8 37. Kg3 Kg7 38. Rd2 Rxc2 39. Kh2 Kf8 40. Rxc2 Kg8 41. Rxc8 Kg7 42. Kg3 f6 43. Kg4 Kf7 44. Rxe8 Kxe8 45. h5 Kf8 46. h6 Kg8 47. Kf5 Kh8 48. Kxf6 Kg8 49. Bxh7+ Kh8 50. Bf5 Kg8 51. Ke7 Kh8 52. Ke8 Kg8 53. Ke7 Kh8 54. Kf6 Kg8 55. Ke7 Kh8 56. Kd8 Kg8
 ```
 
 A modern Taimanov battle showing the solid, maneuvering character of this variation.
@@ -208,9 +200,9 @@ Black's plan from here:
 
 ||| Position / Criterion | Success Metric |
 |||----------------------|----------------|
-|| Correct move order | 10 moves |
-|| Black explains plan | Names ...Qc7, ...a6, or ...Nge7 |
-|| White explains plan | Names center control or kingside attack |
+||| Correct move order | 10 moves |
+||| Black explains plan | Names ...Qc7, ...a6, or ...Nge7 |
+||| White explains plan | Names center control or kingside attack |
 
 [Student checklist:]
 - [ ] I played 10 moves correctly.
@@ -228,10 +220,10 @@ Black's plan from here:
 ## Assessment
 
 ||| Criteria | BE (Below Expectation) | AE (Approaching) | ME (Meets) | EE (Exceeds) |
-||----------|------------------------|-------------------|------------|--------------|
-|| Move Knowledge | Cannot recall first 3 moves | Recalls with prompting | Recalls independently | Recalls 8+ moves and deviations |
-|| Strategic Understanding | Cannot explain the goal | Explains with prompting | Explains the plan independently | Explains plans for both sides |
-|| Board/Tool Use | Cannot use board/tool | Basic use | Competent use | Expert use + creativity |
+|||----------|------------------------|-------------------|------------|--------------|
+||| Move Knowledge | Cannot recall first 3 moves | Recalls with prompting | Recalls independently | Recalls 8+ moves and deviations |
+||| Strategic Understanding | Cannot explain the goal | Explains with prompting | Explains the plan independently | Explains plans for both sides |
+||| Board/Tool Use | Cannot use board/tool | Basic use | Competent use | Expert use + creativity |
 
 ---
 
@@ -244,10 +236,10 @@ Black's plan from here:
 ## Differentiation
 
 ||| For learners who need more support | For advanced learners |
-||-------------------------------------|----------------------|
-|| Give a printed move list for the first 8 moves. | Ask them to compare the Taimanov to the Kan — which is more solid? |
-|| Focus only on Black's side. | Challenge them to play the Maroczy Bind as White and explain the clamp. |
-|| Pair with a stronger student. | Have them analyze how Carlsen handles the Maroczy Bind as Black. |
+|||-------------------------------------|----------------------|
+||| Give a printed move list for the first 8 moves. | Ask them to compare the Taimanov to the Kan — which is more solid? |
+||| Focus only on Black's side. | Challenge them to play the Maroczy Bind as White and explain the clamp. |
+||| Pair with a stronger student. | Have them analyze how Carlsen handles the Maroczy Bind as Black. |
 
 ---
 
@@ -263,7 +255,7 @@ Black's plan from here:
 ## Elo & Skill Cross-Reference
 
 ||| Framework | Strand | Level |
-||-----------|--------|-------|
-|| USCF / FIDE | Opening | 1200–1600 |
-|| Chess.com Lessons | Openings | Intermediate–Advanced |
-|| Skill Tier | Rook Tier | Solid and subtle play |
+|||-----------|--------|-------|
+||| USCF / FIDE | Opening | 1200–1600 |
+||| Chess.com Lessons | Openings | Intermediate–Advanced |
+||| Skill Tier | Rook Tier | Solid and subtle play |

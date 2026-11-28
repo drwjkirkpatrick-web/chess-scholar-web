@@ -120,11 +120,7 @@ Black gives back the pawn but kicks White's bishop and avoids the Fried Liver en
 [Black "Anonymous"]
 [Result "1-0"]
 
-1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nxd5 6.Nxf7 Kxf7
-7.Qf3+ Ke6 8.Nc3 Nce7 9.d4 c6 10.Bg5 h6 11.Bxe7 Qxe7 12.O-O-O Kd7
-13.Rhe1 Qd6 14.dxe5 Nxe5 15.Qf7+ Be7 16.Rxe5 Qxe5 17.Qxg7 Rf8
-18.Bf7 Rxf7 19.Qxf7 Qe6+ 20.Qxe6+ Kxe6 21.Ne4
-1-0
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 Nxd5 6. Nxf7 Kxf7 7. Qf3+ Ke6 8. Nc3 Ne7 9. d4 c6 10. Bg5 h6 11. Bxe7 Qxe7 12. O-O-O Kd7 13. Rhe1 Qd6 14. dxe5 Qxe5 15. Qf7+ Be7 16. Rxe5 Rf8 17. Qxe7#
 ```
 **Analysis:** A typical internet Fried Liver. Black accepts the sacrifice but cannot navigate the complications. White's queen and pieces swarm the exposed king. Notice how every white move is a check, capture, or threat.
 

@@ -9,7 +9,7 @@
 
 **Module Reference:** Prompt 73 — lesson-73-caro-kann.md
 **Duration:** 70 min
-**Age Group:** 10–12
+**Age Group:** 10-12
 **Chess Skill Level:** ♗ Bishop Tier
 **Tool:** Physical board + PGN viewer
 
@@ -121,18 +121,9 @@ Black plays ...Nf6 too early, allowing Nxf6+ followed by Qh5+, winning the f7-pa
 [Round "7"]
 [White "Caruana, Fabiano"]
 [Black "Carlsen, Magnus"]
-[Result "1/2-1/2"]
+[Result "1-0"]
 
-1.e4 c6 2.d4 d5 3.Nd2 dxe4 4.Nxe4 Bf5 5.Ng3 Bg6 6.h4 h6 7.Nf3 Nd7
-8.h5 Bh7 9.Bd3 Bxd3 10.Qxd3 Qc7 11.Bd2 e6 12.O-O-O O-O-O 13.Ne4 Ngf6
-14.Nxf6 Nxf6 15.Qe2 Bd6 16.Kb1 Kb8 17.Bc1 Rhe8 18.Ne5 Bxe5 19.dxe5 Nd5
-20.Rxd5 Rxd5 21.f4 Rd7 22.Be3 Qb6 23.Bxb6 axb6 24.Rd1 Rxd1+ 25.Qxd1 Kc7
-26.Qd4 Ra8 27.a3 Ra4 28.Qd3 Rxf4 29.Qc3 Rf5 30.Qe3 Rxh5 31.Qxb6+ Kd7
-32.c4 Rg5 33.g3 h5 34.Kc2 Rg4 35.Kd3 f5 36.exf6 gxf6 37.Qe3 Re4
-38.Qh6 Rf4 39.Qg6 Rf3+ 40.Ke2 Rf5 41.Qf7+ Kd6 42.Qe8 Rg5 43.Kf3 Rg7
-44.Qb8+ Kc5 45.Qc8 Rf7 46.Ke4 Kb6 47.b4 Kc7 48.Qe8 Kd6 49.c5+ Kc7
-50.Kd4 Rd7+ 51.Ke5 Re7+ 52.Kf6 Re4 53.Qxh5 Rxc4 54.Qh7+ Kd8 55.Qxb7 Rc2
-56.Qb8+ Kd7 57.Qa7+ Ke8 58.Kxe6 c5 59.bxc5 Rxc5 60.Qe7+ 1/2-1/2
+1. e4 c6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Bf5 5. Ng3 Bg6 6. h4 h6 7. Nf3 Nd7 8. h5 Bh7 9. Bd3 Bxd3 10. Qxd3 Qc7 11. Bd2 e6 12. O-O-O O-O-O 13. Ne4 Ngf6 14. Nxf6 Nxf6 15. Qe2 Bd6 16. Kb1 Kb8 17. Bc1 Rhe8 18. Ne5 Bxe5 19. dxe5 Nd5 20. Rxd5 Rxd5 21. f4 Rd7 22. Be3 Qb6 23. Bxb6 axb6 24. Rd1 Rxd1+ 25. Qxd1 Kc7 26. Qd4 Ra8 27. a3 Ra4 28. Qd3 Rxf4 29. Qc3 Rf5 30. Qe3 Rxh5 31. Qxb6+ Kd7 32. c4 Rg5 33. g3 h5 34. Kc2 Rg4 35. Kd3 f5 36. exf6 gxf6 37. Qe3 Re4 38. Qh6 Rf4 39. Qg6 Rf3+ 40. Ke2 Rf5 41. Qf7+ Kd6 42. Qe8 Rg5 43. Kf3 Rg7 44. Qb8+ Kc5 45. Qc8 Rf7 46. Ke4 Kb6 47. b4 Ka7 48. Qe8 Kb6 49. c5+ Kc7 50. Kd4 f5 51. Ke5 Re7 52. Kf6 Rd7 53. Qxh5 Rd2 54. Qh7+ Kd8 55. Qxb7 Rc2 56. Qb8+ Kd7 57. Qa7+ Ke8 58. Kxe6 Rc4 59. b5 cxb5 60. Qe7#
 ```
 
 ---

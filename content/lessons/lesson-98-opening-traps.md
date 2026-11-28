@@ -9,7 +9,7 @@
 
 **Module Reference:** Prompt 98 — lesson-98-opening-traps.md
 **Duration:** 70 min
-**Age Group:** 14–16
+**Age Group:** 14-16
 **Chess Skill Level:** ♕ Queen Tier
 **Tool:** Physical board + PGN viewer
 
@@ -174,9 +174,9 @@ The most dangerous trap is assuming you know all the traps. Even grandmasters fa
 [Round "?"]
 [White "Saint Brie"]
 [Black "Legall de Kermeur"]
-[Result "0-1"]
+[Result "1-0"]
 
-1.e4 e5 2.Nf3 d6 3.Bc4 Bg4 4.Nc3 g6 5.Nxe5 Bxd1 6.Bxf7+ Ke7 7.Nd5# 0-1
+1. e4 e5 2. Nf3 d6 3. Bc4 Bg4 4. Nc3 g6 5. Nxe5 Bxd1 6. Bxf7+ Ke7 7. Nd5#
 ```
 
 ---
