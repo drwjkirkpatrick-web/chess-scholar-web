@@ -142,7 +142,7 @@ Black played ...f6 too early without adequate preparation. White uses the opened
 [Black "Uhlmann, Wolfgang"]
 [Result "1/2-1/2"]
 
-1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. Bg5 Be7 5. e5 Nfd7 6. Bxe7 Qxe7 7. f4 a6 8. Nf3 c5 9. dxc5 Nc6 10. Bd3 Nxc5 11. O-O Nxd3 12. Qxd3 b5 13. Rad1 Bb7 14. a3 Rc8 15. Ne2 Qc5+ 16. Ned4 Nxd4 17. Nxd4 Qc4 18. Qg3 O-O 19. f5 exf5 20. Nxf5 Rfe8 21. Rd4 Qc6 22. Nd6 Re7 23. Rf5 Rxe5 24. Nxc8 Rxf5 25. Ne7+ Kh8 26. Nxc6 Bxc6 27. Rxd5
+1.  e4 2. e6  3. d4 d5 4.  Nc3 5. Nf6  6. Bg5 Be7 7.  e5 8. Nfd7  9. Bxe7 Qxe7 10.  f4 11. a6  12. Nf3 c5 13.  dxc5 14. Nc6  15. Bd3 Nxc5 16.  O-O 17. Nxd3  18. Qxd3 b5 19.  Rad1 20. Bb7  21. a3 Rc8 22.  Ne2 23. Qc5+  24. Ned4 Nxd4 25.  Nxd4 26. Qc4  27. Qg3 O-O 28.  f5 29. exf5  30. Nxf5 Rfe8 31.  Rd4 32. Qc6  33. Nd6 Re7 34.  Rf5 35. Rxe5  36. Nxc8 Rxf5 37.  Ne7+ 38. Kh8  39. Nxc6 Bxc6 40.  Rxd5
 ```
 
 ---

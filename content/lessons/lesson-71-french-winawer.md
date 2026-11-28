@@ -124,7 +124,7 @@ After 5.Bd2, Black simply plays ...Ne7 and prepares ...Nf5, hitting d4 and the w
 [Black "Kasparov, Garry"]
 [Result "1/2-1/2"]
 
-1. e4 e6 2. d4 d5 3. Nd2 Be7 4. Ngf3 Nf6 5. e5 Nfd7 6. Bd3 c5 7. c3 Nc6 8. O-O cxd4 9. cxd4 Nb6 10. a3 a5 11. b3 Bd7 12. Bb2 a4 13. b4 Na7 14. Qe2 Nb5 15. Rfc1 O-O 16. Ne1 Nc4 17. Bc2 f5 18. exf6 Bxf6 19. Nd3 Nbd6 20. Ne5 Bxe5 21. dxe5 Nf7 22. Qe3 Qe7 23. Bd4 Rfc8 24. Rab1 Nxe3 25. Bxe3 Rxc2 26. Rxc2 Qxb4 27. axb4 Nxe5 28. Rc8+
+1.  e4 2. e6  3. d4 d5 4.  Nd2 5. Be7  6. Ngf3 Nf6 7.  e5 8. Nfd7  9. Bd3 c5 10.  c3 11. Nc6  12. O-O cxd4 13.  cxd4 14. Nb6  15. a3 a5 16.  b3 17. Bd7  18. Bb2 a4 19.  b4 20. Na7  21. Qe2 Nb5 22.  Rfc1 23. O-O  24. Ne1 Nc4 25.  Bc2 26. f5  27. exf6 Bxf6 28.  Nd3 29. Nbd6  30. Ne5 Bxe5 31.  dxe5 32. Nf7  33. Qe3 Qe7 34.  Bd4 35. Rfc8  36. Rab1 Nxe3 37.  Bxe3 38. Rxc2  39. Rxc2 Qxb4 40.  axb4 41. Nxe5  42. Rc8+
 ```
 
 > **Note:** While this specific game was a Classical French, it demonstrates the pawn chain structures and kingside play typical of French Defense positions. For the Winawer specifically, study Korchnoi–Karpov (1978) and Kasparov–Anand (1995) games.

@@ -125,7 +125,7 @@ White pushed too many pawns without developing pieces. Black sacrifices a pawn t
 [Black "Morozevich, Alexander"]
 [Result "1/2-1/2"]
 
-1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. f4 Bg7 5. Nf3 c5 6. dxc5 Qa5 7. Bd3 Qxc5 8. Qe2 O-O 9. Be3 Qc7 10. O-O Nbd7 11. a4 a6 12. Qf2 b6 13. Rae1 Bb7 14. Bc4 e6 15. Bd4 e5 16. fxe5 dxe5 17. Bxa6 Rxa6 18. Bxb6 Bxe4 19. Bxc7 Rxa4 20. Nxa4 Bxf3
+1.  e4 2. d6  3. d4 Nf6 4.  Nc3 5. g6  6. f4 Bg7 7.  Nf3 8. c5  9. dxc5 Qa5 10.  Bd3 11. Qxc5  12. Qe2 O-O 13.  Be3 14. Qc7  15. O-O Nbd7 16.  a4 17. a6  18. Qf2 b6 19.  Rae1 20. Bb7  21. Bc4 e6 22.  Bd4 23. e5  24. fxe5 dxe5 25.  Bxa6 26. Rxa6  27. Bxb6 Bxe4 28.  Bxc7 29. Rxa4  30. Nxa4 Bxf3
 ```
 
 ---
