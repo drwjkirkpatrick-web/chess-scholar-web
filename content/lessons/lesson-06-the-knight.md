@@ -140,60 +140,20 @@ White Knight on c3.
 Black pieces: King on e5, Queen on d5, Rook on e4.
 ```
 
-**Task:** Can the Knight on c3 attack BOTH the King and the Queen in one move? What about the Queen and the Rook? What about the King and the Rook? This is called a "fork" — when one piece attacks two enemy pieces at once. Find all possible fork squares.
+**Task:** The Knight on c3 can move to a2, a4, b1, b5, d1, d5, e2, or e4. From which landing square does it attack TWO Black pieces at once? Find every fork square — or discover that there is none.
 
-**Hint:** A Knight fork on d7 would attack e5 (King) and... does it attack d5 (Queen)? No. What about a Knight on d3? Attacks e5 (King) and... c5? Not helpful. Try e2? Attacks d4 (not occupied) and... f4 (not occupied). Try b5? Attacks d6 (not occupied) and c7 (not occupied).
+**Answer:** There is no fork square from c3 here — check each landing square and see! But look closer: **Nxd5** captures the Queen herself. The King on e5 recaptures, but you have traded a 3-point Knight for a 9-point Queen. Sometimes the best "double attack" is simply the capture.
 
-Actually: Knight on c3 → d5 (attacks e7, c7, b4, f4, e6, c6, b2, f2). From d5, it attacks e7, c7, b4, f4, e6, c6, b2, f2. Does it attack e5 (King)? No. Does it attack d5 (Queen)? The Knight IS on d5 — that means it captures the Queen, not forks.
-
-Let me make this work pedagogically:
+**Challenge Position — a real fork to find:**
 
 ```
-Revised Position:
-White Knight on c3.
-Black King on e4.
-Black Queen on c5.
-Black Rook on e2.
+White Knight on g4.
+Black King on g8, Black Queen on d5.
 ```
 
-From c3, where can the Knight move that attacks two pieces?
-- d5 attacks e7, c7, b6, f6, e4, c4, b4, f4. e4 has the King! c4 is empty. Not a fork.
-- e4? From c3 to e4: two right, one up. From e4, the Knight attacks d6, f6, g5, g3, d2, f2, c3, c5. c5 has the Queen! e4 has the King! Wait — the Knight cannot attack e4 FROM e4 because it is ON e4. That means it captures the King (illegal — cannot capture the King).
+**Task:** Find the ONE square the Knight can move to that attacks BOTH the King and the Queen.
 
-Let me fix this properly:
-
-```
-Final Position:
-White Knight on d4.
-Black King on f5.
-Black Rook on e6.
-```
-
-From d4, Knight moves to e6? That is two right, two up — not an L-shape. Knight to f5? One right, one up — not an L-shape.
-
-Correct fork:
-
-```
-White Knight on c4.
-Black King on e5.
-Black Queen on d6.
-```
-
-Knight from c4 → e5? Two right, one up. From e5, Knight attacks d7, f7, g6, g4, d3, f3, c4, c6. d6 has the Queen! So Knight to e5 attacks both e5 (King — captured!) and d6 (Queen). That is a fork!
-
-Actually, let me simplify for 8-10 year olds:
-
-```
-Challenge Position:
-White Knight on c3.
-Black pieces on d5 and e4.
-```
-
-**Task:** Find a square the Knight can move to that attacks BOTH d5 and e4. 
-
-Solution: Knight to f5 attacks d6, e7, g7, h6, h4, g3, e3, d4. No.
-Knight to b5 attacks d6, c7, a7, a3, c3, d4. d4 is not occupied.
-Knight to d5 attacks e7, c7, b6, f6, e4, c4, b4, f4. e4 is occupied! And d5 is where the Knight is — so it captures the piece on d5. But does it ALSO attack e4? Yes! From d5, the Knight attacks e4. So moving the Knight to d5 captures the piece on d5 AND attacks the piece on e4. That is a fork!
+**Solution:** **Nf6+!** From f6 the Knight checks the King on g8 and attacks the Queen on d5 at the same time. The King cannot capture the Knight (f6 is not next to g8) and must move — and then the Knight takes the Queen. A fork with check is the strongest kind.
 
 ||| Position / Criterion | Success Metric |
 |||------------------------|------------------|
