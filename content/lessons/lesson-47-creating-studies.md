@@ -92,12 +92,12 @@ Example composition process:
 ```
 Theme: Back-rank mate with a Queen sacrifice decoy.
 
-Step 1 — Key idea: Black's King is on g8, back rank guarded by Rook on f8.
+Step 1 — Key idea: Black's King is on g8, and the back rank is guarded by the Rook on f8.
 Step 2 — Key position:
-White: Qd1, Rf1, Bc4, pawns a2,b2,c2,d2,e4,f2,g2,h2
-Black: Kg8, Rf8, Qd8, pawns a7,b7,c7,d7,e7,f7,g7,h7
-Step 3 — Solution: 1.Qxf8+! Kxf8 2.Rxf8#
-Step 4 — Test: Is there another mate? 1.Rxf8+ also wins but is not a decoy. Refine: Move Rook to e1 so 1.Rxf8+ doesn't work immediately.
+White: King on g1, Queen on b4, Rook on e1, Bishop on a4, pawns on f2, g2, h2
+Black: King on g8, Rook on f8, pawns on f7, g7, h7
+Step 3 — Solution: 1.Qxf8+! Kxf8 (the Queen is unprotected, so the King must take — and is decoyed onto the back rank) 2.Re8# (the Rook mates along the 8th rank, protected by the Bishop on a4).
+Step 4 — Test: Is there another key? 1.Re8+ fails at once to Rxe8 — the guard rook takes it. Only the sacrifice removes the guard.
 ```
 
 **Key teaching point:** *A puzzle is like a lock. The composer must design a lock that opens with one key and resists every other key. If it opens with two keys, it's broken — it's "cooked."*
