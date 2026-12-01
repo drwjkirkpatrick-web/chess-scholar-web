@@ -87,9 +87,9 @@ White can place a piece on d2 or c3 or b4 (the diagonal) to block.
 ```
 Position 3 — Capture the attacker:
 White King on e1.
-Black Knight on f2.
-White can capture the Knight with the King (Kxf2) if the Knight is not protected.
-Or another White piece can capture the Knight.
+Black Bishop on d2.
+White can capture the Bishop with the King (Kxd2) if the Bishop is not protected.
+Or another White piece can capture it.
 ```
 
 **Double check:**
@@ -116,35 +116,21 @@ In a double check, you **must move the King** — you cannot block two lines at 
 **Demonstration of a simple checkmate:**
 
 ```
-Position:
-White King on e1.
-White Pawns on e2, f2, g2, h2.
-Black Queen on e2 (giving check).
-Black King on h8 (far away).
+Position — a back-rank mate to recognize:
+White: King on g1, Pawns f2, g2, h2.
+Black: Queen on d1, King on h8.
 ```
 
-Wait — the Queen on e2 cannot check because e2 is occupied by a White Pawn. Let me fix:
+The Queen on d1 checks along the first rank. The King cannot move to f1 or h1 (the Queen attacks the whole rank), and f2, g2, h2 are blocked by its own Pawns. This is CHECKMATE.
+
+**Simplest checkmate to teach beginners — King and Queen vs. lone King:**
 
 ```
-Corrected position — Back-rank mate:
-White King on e1.
-White Pawns on e2, f2, g2.
-Black Queen on e8.
-Black Rook on a1.
+White: King on g6, Queen on b2.
+Black: King on h8.
 ```
 
-The Queen on e8 gives check along the e-file. The King cannot move to d1 (attacked by Rook on a1 along the first rank? No, Rook on a1 attacks the entire first rank, so d1 IS attacked). The King cannot move to d2 or f2 or f1 because those squares are blocked by Pawns or attacked. The King cannot capture the Queen (too far). No piece can block. This is CHECKMATE.
-
-**Simplest checkmate to teach beginners:**
-
-```
-Position — King and Queen vs. lone King:
-White King on e1.
-White Queen on f6.
-Black King on h8.
-```
-
-White plays Qf6-f8#. The Queen attacks h8 (diagonal) and g8/g7/f7/e7/e8 (all around). The Black King on h8 has no safe squares. This is CHECKMATE.
+White plays Qb2-g7# — the Queen lands right next to the Black King, protected by her own King. The Black King cannot capture (g7 is protected) and cannot move (h7 is attacked). This is CHECKMATE.
 
 **Key teaching point:** Checkmate is the GOAL of chess. Every move you make should bring you closer to checkmating the enemy King or farther from being checkmated yourself.
 
@@ -158,25 +144,20 @@ Students work in pairs.
 - If it is check, which of the three escapes works?
 
 ```
-Position 1:
-White King e1, Black Queen e8. White Knight d2. → Check! Knight can block on e2? No, Queen on e8 attacks e2. Knight on d2 cannot block e-file. King can move to d1 or f1? If not blocked, yes. If safe, not checkmate.
-
-Let me make clearer positions:
-
 Position 1 (Check, can escape by moving):
 White King e1. Black Rook e8. No other pieces. → Check. King can move to d1, d2, f1, f2. NOT checkmate.
 
 Position 2 (Check, can block):
-White King e1. Black Bishop a5. White Queen d1. → Check. Queen can block on d2 or c3 or b4. NOT checkmate.
+White King e1, White Queen d1. Black Bishop a5. → Check. The Queen can block on d2 — the only square it can reach on the checking diagonal. NOT checkmate.
 
 Position 3 (Check, can capture):
-White King e1. Black Knight f2. White Bishop g1. → Check. Bishop can capture Nf2 (Bxf2). NOT checkmate.
+White King e1. Black Knight g2. White Bishop g1. → Check (the Knight on g2 attacks e1). The Bishop can capture the Knight with Bxg2. NOT checkmate.
 
 Position 4 (Checkmate):
-White King e1. White Pawns e2, f2, g2. Black Queen e8. Black Rook a1. → Checkmate! King cannot move (d2 attacked by Queen, f1 attacked by Rook, d1 attacked by Rook). No blocking possible. Cannot capture Queen.
+White King g1, White Pawns f2, g2, h2. Black Queen d1, Black King h8. → Checkmate! The Queen attacks the whole first rank, and the King is boxed in by its own Pawns.
 
 Position 5 (Double check):
-White King e1. Black Queen e8. Black Bishop b4. → Double check. King MUST move. If no safe squares, it is checkmate.
+White King e1. Black Queen e8, Black Bishop b4. → Double check! The King MUST move (no single move can block or capture two attackers at once). The King can move to d1, d2, or f2 — so this one is not checkmate.
 ```
 
 [Checklist for students:]
@@ -192,34 +173,25 @@ White King e1. Black Queen e8. Black Bishop b4. → Double check. King MUST move
 
 ```
 White: King on e1, Queen on d1, Rook on h1.
-Black: King on e8, Pawns on e7, f7, g7, h7.
+Black: King on g8, Pawns on f7, g7, h7.
 ```
 
 **Task:** It is White to move. Find a checkmate in one move. (Hint: look for the back rank.)
 
-**Solution:** Qd1-d8# (Queen moves to d8, giving check). The Black King cannot move (e7, f7, g7, f8, d8 are all blocked or attacked). The Queen cannot be captured. No piece can block. CHECKMATE.
+**Solution:** Qd1-d8# (the Queen checks along the 8th rank). The Black King cannot move (f8 and h8 are attacked, and f7, g7, h7 are blocked by its own Pawns). The King cannot capture the Queen — d8 is too far away. CHECKMATE.
 
-**Task 2:** Reset. White to move again, but this time find a DIFFERENT checkmate in one move. Is there more than one? (Rh1-e1#? No, that does not check the King on e8. Qd1-a4#? No. Actually, Qd8# is the only immediate checkmate here.)
+**Task 2:** Check every other Queen and Rook move — is there a second checkmate in one? (No — Qd8# is the only one. The Rook cannot reach the 8th rank in a single move.)
 
-Let me make a position with multiple solutions:
-
-```
-Revised Position:
-White: King on e1, Queen on h5, Rook on e1.
-Black: King on g8, Pawns on f7, g7, h7.
-```
-
-White can play Qh5-h8# (Queen to h8, checkmate). Or Re1-e8#? Rook moves to e8, but the King is on g8 — not on the same file. Not check.
-
-Let me keep it simple:
+**One more — seal the King in with its own Pawns:**
 
 ```
-Final Position:
-White: Queen on f6, King on e1.
+White: King on e1, Queen on f6.
 Black: King on h8, Pawns on g7, h7.
 ```
 
-**Task:** White to move. Checkmate in one. Qf6-f8# or Qf6-h6#? Qf6-h6# attacks h8 (adjacent)? No, h6 to h8 is not adjacent. Qf6-h6# — from h6, the Queen attacks h8 along the h-file, and g7 and g8. The King on h8 is blocked by its own Pawns. Yes! Qh6 is checkmate. Also Qf8# works (Queen on f8 attacks h8 diagonally and g8, e8, etc.). The King on h8 cannot escape.
+**Task:** White to move. Checkmate in one.
+
+**Solution:** Qf6-f8# — the Queen checks along the 8th rank (g8 is empty and covered too). The Black King is sealed in by its own Pawns: g7 and h7 cannot move, and g8 and h8 are both attacked. CHECKMATE.
 
 ||| Position / Criterion | Success Metric |
 |||------------------------|------------------|
