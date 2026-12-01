@@ -60,8 +60,8 @@ Explain: *Today we learn to attack the castled king. The Queen is our weapon —
 
 ```
 Position after Black has castled kingside:
-White: Qd1, Bc4, Nf3, Ng5, Rd1, pawns on d4, e4, f2, g2, h2
-Black: O-O, Bc5, Nc6, pawns on d5, e6, f7, g7, h7
+White: King on g1, Queen on d1, Bishop on d3, Knight on f3, Rook on f1, pawns on d4, e5, f2, g2, h2
+Black: King on g8, Bishop on e7, Knight on c6, Rook on f8, pawns on d5, e6, f7, g7, h7
 
 1. Bxh7+! Kxh7
 2. Ng5+ Kg8 (or Kg6)
@@ -83,10 +83,11 @@ Black: O-O, Bc5, Nc6, pawns on d5, e6, f7, g7, h7
 
 **The Rook Lift (Rook to g3 or h3):**
 ```
-White: Ra1, Qd1, Bc4, Nf3, pawns on e4, d4, f2, g2, h2
-Black: O-O
+White: King on g1, Queen on d1, Bishop on c4, Knight on c3, Rook on a1, Rook on f1, pawns on e4, d4, f2, g2, h2
+Black: King on g8, pawns on d7, f7, g7, h7
 
 1. Rf1-e1 (preparing)
+1...d6
 2. Re3! (rook lift)
 2...d5
 3. Rh3! (threatening Rxh7 and Qh5)
@@ -105,13 +106,13 @@ Black: O-O
 
 **Position:**
 ```
-White: Qd1, Bb3, Nf3, Nc3, Ra1, Rh1, pawns on d4, e4, f2, g2, h2
-Black: O-O, Be7, Nc6, Nd7, Ra8, Rf8, pawns on d5, e6, f7, g7, h7
+White: King on g1, Queen on d1, Bishop on d3, Knight on f3, Knight on c3, Rook on a1, Rook on h1, pawns on d4, e4, f2, g2, h2
+Black: King on g8, Bishop on e7, Knight on c6, Knight on d7, Rook on a8, Rook on f8, pawns on d6, e6, f7, g7, h7
 ```
 
 **Phase 1: Recognize the weakness**
 - Black's knight on d7 blocks the queen's defense of h7
-- White's bishop on b3 aims at f7
+- White's bishop on d3 aims at h7
 - White's knight on f3 can reach g5
 
 **Phase 2: Open lines**
@@ -119,7 +120,7 @@ Black: O-O, Be7, Nc6, Nd7, Ra8, Rf8, pawns on d5, e6, f7, g7, h7
 - 1...dxe5 2. dxe5 (opening the d-file)
 
 **Phase 3: Sacrifice and deliver**
-- 2...Ndxe5 3. Bxh7+! Kxh7 4. Qh5+ Kg8 5. Qh7#
+- 2...Ndxe5 3. Bxh7+! Kxh7 4. Ng5+ Kg8 5. Qh5 Nd7 6. Qh7#
 
 **Key teaching point:** Every successful king attack follows a pattern: identify weakness → open lines → sacrifice → follow through. Skipping any step leads to failed attacks and lost material.
 
@@ -134,26 +135,26 @@ Black: O-O, Be7, Nc6, Nd7, Ra8, Rf8, pawns on d5, e6, f7, g7, h7
 
 **Position 1 (Greek Gift available):**
 ```
-White: Qd1, Bc4, Nf3, Ng5, Rd1
-Black: O-O, Nc6, Be7, pawns on d5, e6, f7, g7, h7
+White: King on g1, Queen on d1, Bishop on d3, Knight on f3, Rook on f1
+Black: King on g8, Knight on c6, Bishop on e7, Rook on f8, pawns on d5, e6, f7, g7, h7
 
-Hint: Look at Bxh7+ and Ng5+.
+Hint: Look at (Bxh7+ and Ng5+).
 Solution: 1. Bxh7+! Kxh7 2. Ng5+ Kg8 3. Qh5 Re8 4. Qh7+ Kf8 5. Qh8#
 ```
 
 **Position 2 (Rook lift needed):**
 ```
-White: Qd2, Bg5, Nf3, Rd1, Ra1
-Black: O-O, Be7, Nc6, pawns on d5, e6, f7, g6, h7
+White: King on g1, Queen on d2, Bishop on g5, Knight on f3, Rook on d1, Rook on a1
+Black: King on g8, Knight on f6, Bishop on e7, Knight on c6, Rook on f8, pawns on d5, e6, f7, g6, h7
 
 Hint: The g-pawn has moved — is h7 weak?
-Solution: 1. Bxf6 Bxf6 2. Qh6! (threatening Qg7#) 2...Re8 3. Ng5! Bxg5 4. Qxg5+ Kf8 5. Qh6+ Kg8 6. Qxh7#
+Solution: 1. Bxf6 Bxf6 2. Qh6! (threatening Ng5 and Qxh7#) 2...Re8 3. Ng5! (threatening Qxh7+) 3...Be7 4. Qxh7+ Kf8 5. Qh8#
 ```
 
 **Position 3 (No attack — too solid):**
 ```
-White: Qd1, Be2, Nf3, O-O
-Black: O-O, Be7, Nf6, d5, pawns on f7, g6, h7, Nc6
+White: King on g1, Queen on d1, Bishop on e2, Knight on f3
+Black: King on g8, Bishop on e7, Knight on f6, Knight on c6, pawns on d5, f7, g6, h7
 
 Answer: No immediate sacrifice works. Black's kingside is solid.
 ```

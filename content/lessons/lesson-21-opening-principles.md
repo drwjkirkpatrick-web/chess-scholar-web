@@ -110,7 +110,7 @@ Game 2: Bad Opening
 3.Ra1 Nf6
 4.h3 Be7
 5.Rh2 0-0
-6.Ra1 d5
+6.Rh1 d5
 ```
 
 [Checklist for students:]

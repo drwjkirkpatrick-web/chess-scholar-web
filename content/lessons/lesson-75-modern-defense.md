@@ -65,7 +65,7 @@ After **1.e4 g6 2.d4 Bg7 3.Nc3 d6 4.f4 a6 5.Nf3 b5 6.Bd3 Bb7 7.O-O Nd7**, we rea
 ```
 White: King on g1, Queen on d1, Rooks on a1/f1, Knights on c3/f3,
        Bishops on c1/d3, pawns on a2/b2/c2/d4/e4/f4/g2/h2.
-Black: King on e8, Queen on d8, Rooks on a8/e8, Knights on b8/d7,
+Black: King on e8, Queen on d8, Rooks on a8/h8, Knights on b8/d7,
        Bishops on b7/g7, pawns on a6/b5/c7/d6/e7/f7/g6/h7.
 ```
 

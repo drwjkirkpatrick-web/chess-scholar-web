@@ -69,10 +69,12 @@ After months of preparation, a player reaches their "prepared position" — a ta
 ```
 
 ```
-White: King on g1, Queen on d8 (exchanged), Rooks on a1/f1, Knights on f3,
-       Bishops on c1/f1, pawns on a2/b2/c2/e5/f2/g2/h2.
-Black: King on d8, Queen on d8 (exchanged), Rooks on a8/h8, Knights on c6/f5,
-       Bishops on c8/f8, pawns on a7/b7/c6/e7/f7/g7/h7.
+White: King on g1, Rooks on a1/f1, Knights on b1/f3,
+       Bishop on c1, pawns on a2/b2/c2/e5/f2/g2/h2.
+Black: King on d8, Rooks on a8/h8, Knights on f5,
+       Bishops on c8/f8, pawns on a7/b7/c7/c6/f7/g7/h7.
+(Both queens have already been exchanged — this is exactly the simplified
+endgame Kramnik had analyzed at home.)
 ```
 
 **What makes this position special:** Kramnik had analyzed this endgame extensively and knew it was drawish with best play. By steering the game here, he neutralized Kasparov's opening advantage and forced him to play for a win from equal positions — a psychological and strategic triumph. This is the power of targeted preparation.

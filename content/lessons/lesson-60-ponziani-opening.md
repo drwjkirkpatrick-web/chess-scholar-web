@@ -61,7 +61,7 @@ The Ponziani Opening arises after 1.e4 e5 2.Nf3 Nc6 3.c3. White supports the d2-
 5 | . . . . p . . .
 4 | . . . . P . . .
 3 | . . P . . N . .
-2 | P P P P . P P P
+2 | P P . P . P P P
 1 | R N B Q K B . R
     a b c d e f g h
 

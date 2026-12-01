@@ -77,12 +77,20 @@ Explain: *Today we learn the most important special move in chess: castling. It 
 ```
 Starting position (White only):
 King on e1, Rook on h1, Rook on a1.
+```
 
-King-side castle: 1. 0-0
-Result: King on g1, Rook on f1.
+**King-side castle:** play 1. 0-0. The King slides from e1 to g1, and the Rook jumps from h1 to f1.
 
-Queen-side castle: 1. 0-0-0
-Result: King on c1, Rook on d1.
+```
+After the King-side castle (1. 0-0):
+White King on g1, White Rook on f1.
+```
+
+**Queen-side castle:** play 1. 0-0-0. The King slides from e1 to c1, and the Rook jumps from a1 to d1.
+
+```
+After the Queen-side castle (1. 0-0-0):
+White King on c1, White Rook on d1.
 ```
 
 **The four conditions that must ALL be true:**

@@ -77,62 +77,36 @@ White Queen on d1. Black King on g8, pawns f7, g7, h7.
 The King is surrounded by its own pieces and cannot move. A Knight delivers checkmate — the only piece that can check without being captured by the surrounding pieces.
 
 ```
-White Knight on f7. Black King on h8, Black Rook on g8, Black pawn on h7, Black pawn on g7.
-1.Nf7-g6#? From g6, Knight attacks h8? g6 to h8 is +2,+2. No.
-
-Correct smothered mate:
-White Knight on g5. Black King on h8, Black Rook on g8, Black pawn on h7.
-1.Nf7#? From f7, Knight attacks h8? f7 to h8 is +2,+1. Yes! The Knight on f7 checks h8. The King on h8 is surrounded by g8 (Rook), h7 (pawn), g7 (pawn if present). The King cannot capture the Knight on f7 (f7 to h8 is a Knight move, not a King move). The King has no escape squares. SMOTHERED MATE!
+White Knight on g5, White King on g1. Black King on h8, Black Rook on g8, Black pawns g7, h7.
+1.Nf7# — the Knight leaps to f7, checking h8 from a square no Black piece can reach. The Black King is smothered by its own army: g8 is held by the Rook, and g7 and h7 by pawns. Checkmate.
 ```
 
-Actually, the classic smothered mate requires the King to be truly surrounded:
+The classic smothered mate boxes the King in with its own pieces, and the Knight can jump in from different directions:
 
 ```
-White Knight on e7. Black King on h8, Black Rook on g8, Black Bishop on f8, Black pawn on h7.
-1.Ng6#? From g6, Knight attacks h8? g6 to h8 is +2,+2. No.
-
-White Knight on f7. Black King on h8, Black Rook on g8, Black Bishop on f8, Black pawn on h7.
-1.Ng5#? From g5, Knight attacks h7, f7, e6, e4, f3, h3. Not h8.
-
-Correct: White Knight on g6. Black King on h8, Black Rook on g8, Black Bishop on f8, Black pawn on h7.
-1.Nf8#? From f8, Knight attacks h7, g6, e6, d7, d9(offboard). Not h8.
-
-The standard smothered mate is:
-White Knight on e7. Black King on h8, Black Rook on g8, Black pawn on g7, Black pawn on h7.
-1.Nf7#? From f7, Knight attacks h8? f7 to h8 is +2,+1. Yes! Knight on f7 checks h8. The King on h8 cannot move: g8 (Rook), g7 (pawn), h7 (pawn). The King cannot capture f7 (too far). SMOTHERED MATE!
+White Knight on e5, White King on g1. Black King on h8, Black Rook on g8, Black Bishop on f8, Black pawns g7, h7.
+1.Nf7# — from e5 the Knight jumps to f7 and checks h8. The King has no escape: g8 is held by the Rook, and g7 and h7 by pawns. Checkmate.
 ```
 
 **Pattern 3: Corner Mate**
 The King is trapped in the corner by its own pieces or the edge of the board. A Queen or Rook delivers mate along the edge.
 
 ```
-White Queen on b6. Black King on a8, Black pawn on a7, Black pawn on b7.
-1.Qb8#? From b6 to b8: Queen moves up the b-file. From b8, Queen attacks a8 (adjacent horizontal). Check! The King on a8 cannot move: a7 (blocked by pawn), b7 (blocked by pawn), b8 (occupied by Queen). The King cannot capture b8 (Queen is protected? If protected, yes). If the Queen on b8 is protected by a piece on b6? No, she moved from b6. Is she protected by something else? Let's say White Rook on b1. Then Qb8# is mate because the King has no escape and cannot capture the protected Queen.
+White: Queen on b6, King on c7.
+Black: King on a8, pawn on a7.
+1.Qb8# — the Queen steps to b8, protected by her King. The black King cannot capture (b8 is protected), cannot move to b7 (the Queen attacks it along the b-file), and a7 is blocked by its own pawn. Checkmate.
 ```
 
 **Pattern 4: Corridor Mate**
 The King is trapped on an open file or rank with no escape squares. A Rook or Queen delivers mate along the corridor.
 
 ```
-White Rook on a1. Black King on a8, Black pawns b7, c7.
-Wait, the King on a8 needs to be trapped. If pawns on b7 and a7, the King on a8 is trapped.
-1.Ra8#? From a1 to a8. But a8 is occupied by the King. Can't move there.
+White: Rook on e1, King on g1.
+Black: King on g8, pawns f7, g7, h7.
 
-Correct corridor mate:
-White Rook on h1. Black King on h8, Black pawns g7, h7.
-1.Rh8#? Occupied by King.
+1.Re8# — the Rook slides up the open e-file to the EMPTY square e8 and checks along the 8th rank. The King cannot escape: f8 and h8 are both attacked by the Rook, and f7, g7, h7 are blocked by its own pawns. Checkmate — the classic back-rank (corridor) mate.
 
-White Rook on e1. Black King on e8, Black pawns d7, e7, f7.
-1.Re8#? Occupied.
-
-The corridor mate requires the attacker to ALREADY be on the same file/rank with the King trapped in between, or to move to an empty square.
-
-Standard corridor:
-White Queen on h6. Black King on g8, Black pawns f7, g7, h7.
-1.Qg7#? Occupied by pawn.
-
-White Queen on h4. Black King on g8, Black pawns f7, g7, h7.
-1.Qh8#? Occupied by nothing? If h8 is empty, Qh8# checks g8? h8 to g8 is -1,0. Adjacent horizontal. Yes! The Queen on h8 attacks g8. The King cannot escape: h7 (blocked by pawn), g7 (blocked by pawn), f7 (blocked by pawn), f8 (attacked by Queen on h8 along the 8th rank). Checkmate!
+The corridor mate always lands on an EMPTY square behind the King's pawn wall — never on the King's own square.
 ```
 
 **Key teaching point:** Mate-in-1 patterns are about GEOMETRY, not calculation. Train your eye to see: Is the King trapped? Can I deliver check to the only square the King is on? Are all escape squares blocked or attacked?
@@ -144,14 +118,14 @@ Walk through hands-on activities. Students follow along on their boards.
 **Position 1 — Back-Rank:** White Queen on d1. Black King on g8, pawns f7, g7, h7.
 *Solution: Qd8#*
 
-**Position 2 — Smothered:** White Knight on e7. Black King on h8, Rook on g8, pawns g7, h7.
+**Position 2 — Smothered:** White Knight on e5. Black King on h8, Rook on g8, pawns g7, h7.
 *Solution: Nf7#*
 
-**Position 3 — Corner:** White Queen on b6. Black King on a8, pawns a7, b7. White Rook on b1.
-*Solution: Qb8#*
+**Position 3 — Corner:** White Queen on e5, White Bishop on h2. Black King on a8, pawns a7, b7.
+*Solution: Qb8# — the Queen takes the long diagonal to b8, protected by the Bishop.*
 
-**Position 4 — Corridor:** White Queen on h4. Black King on g8, pawns f7, g7, h7.
-*Solution: Qh8#*
+**Position 4 — Corridor:** White Queen on a4. Black King on g8, pawns f7, g7, h7.
+*Solution: Qa8#*
 
 **Position 5 — No Mate:** White Queen on d1. Black King on g8, pawns f7, g7, h6.
 *No mate — the King can escape to h7 after Qd8+.*
@@ -187,10 +161,8 @@ Walk through hands-on activities. Students follow along on their boards.
 **Diagram 7:** White Rook on a1. Black King on c8, pawns b7, c7, d7.
 *Solution: Ra8#*
 
-**Diagram 8:** White Knight on e5. Black King on h8, Rook on g8, pawn on h7.
-*Solution: Nf7# (Knight from e5 to f7 checks h8).*
-
-Wait — e5 to f7 is +1,+2. Yes, Knight move. From f7: attacks h8, h6, g5, e5, d6, d8, e9(offboard), g9(offboard). h8 IS attacked. Yes! Nf7# is smothered mate.
+**Diagram 8:** White Knight on e5. Black King on h8, Rook on g8, pawns g7, h7.
+*Solution: Nf7# (the Knight jumps to f7 and checks h8; the King is smothered by its own Rook and pawns).*
 
 [Student checklist:]
 - [ ] I found the mate in Diagrams 1-4

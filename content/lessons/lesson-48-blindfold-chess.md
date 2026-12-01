@@ -87,8 +87,8 @@ Example exercise:
 
 ```
 Exercise: White Knight on f3, Black Bishop on c5. Eyes closed.
-Question: What is the shortest sequence for the Knight to attack the Bishop?
-Answer: Nf3-g5-e4-d3-c5 (5 moves) or Nf3-d4-b3-c5 (4 moves) or Nf3-d4-f5-d6-c4 attacking c5? No, Nf3-g1-e2-d4-c6+? No. Actually Nf3-d4-b3-c5 is 4 moves. Nf3-g5-e4-d6-c4? Not c5. Best: Nf3-d4-b3-c5.
+Question: What is the fewest moves for the Knight to reach a square where it attacks the Bishop?
+Answer: Two moves — for example Nf3-d4-b3 (the Knight on b3 attacks c5) or Nf3-e5-d3 (the Knight on d3 attacks c5). To CAPTURE the Bishop takes three moves, e.g. Nf3-d4-b3-c5.
 ```
 
 **Key teaching point:** *Visualization is not magic — it is geometry plus memory. The Bishop doesn't remember every square; he knows the diagonal pattern. You don't memorize the board; you learn its language.*

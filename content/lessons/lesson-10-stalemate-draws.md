@@ -69,31 +69,29 @@ Explain: *Today we learn that chess is not always about winning. Sometimes the s
 
 ```
 Position 1:
-White King on a8. White Queen on b7.
-Black King on a6.
+White King on b6. White Queen on c7.
+Black King on a8.
 ```
 
-Black to move. The Black King is not in check (Queen on b7 does not attack a6). Where can the Black King go?
-- a5? Controlled by Queen on b7 (diagonal). *No.*
-- b5? Controlled by Queen on b7 (file). *No.*
-- b6? Controlled by Queen on b7 (diagonal). *No.*
-- a7? Controlled by Queen on b7 (rank). *No.*
-- b7? Controlled by Queen. *No.*
-- a6? Already there. *No.*
+Black to move. The Black King is not in check (Queen on c7 does not attack a8). Where can the Black King go?
+- a7? Controlled by the Queen on c7 (rank) — and by the White King on b6. *No.*
+- b7? Controlled by the Queen on c7 (rank) — and by the White King on b6. *No.*
+- b8? Controlled by the Queen on c7 (diagonal). *No.*
+- a8? Already there. *No.*
 
 The Black King has no legal moves and is not in check. **STALEMATE — DRAW!**
 
-**Key teaching point:** White had a winning position (Queen + King vs. King) but played Qb7, accidentally stalemating Black. When you are ahead, you must be careful not to stalemate your opponent!
+**Key teaching point:** White had a winning position (Queen + King vs. King) but played Qc7, accidentally stalemating Black. When you are ahead, you must be careful not to stalemate your opponent!
 
 **Demonstration of NOT stalemate:**
 
 ```
 Position 2:
-White King on a8. White Queen on b6.
-Black King on a6.
+White King on b6. White Queen on d7.
+Black King on a8.
 ```
 
-Black to move. The Black King is not in check. But now b5 is NOT controlled by the Queen (Queen on b6 controls b5 along the file!). The Black King can move to b5. This is NOT stalemate — the game continues.
+Black to move. The Black King is not in check. But now b8 is NOT controlled by the Queen (the Queen on d7 does not attack b8, and neither does the White King on b6). The Black King can move to b8. This is NOT stalemate — the game continues.
 
 **Key teaching point:** To avoid stalemate when you are winning, always give the losing King a "flight square" — a square to move to — until you are ready to deliver checkmate.
 
@@ -124,17 +122,17 @@ No matter what White does, the Bishop cannot checkmate the Black King alone. The
 **Demonstration:**
 
 ```
-Position repeats because both players keep checking each other:
-1. Qe2+ Kh8  2. Qh5+ Kg8  3. Qe2+ Kh8  4. Qh5+ Kg8  5. Qe2+ Kh8
+White keeps checking the Black King, and the Black King keeps escaping back to the same squares:
+1. Qh5+ Kg8  2. Qf7+ Kh8  3. Qh5+ Kg8  4. Qf7+ Kh8  5. Qh5+ Kg8
 ```
 
-The position after moves 1, 3, and 5 is identical (White Queen on e2, Black King on h8, White to move). White can claim a draw by threefold repetition.
+The position after moves 1, 3, and 5 is identical (White Queen on h5, Black King on g8, White to move). Either player can claim a draw by threefold repetition — here it lets the losing side escape with half a point.
 
 **Key teaching point:** Threefold repetition usually happens when one player is chasing the enemy King with checks and the other keeps escaping back to the same square. It is a way to escape a losing position.
 
-**4. The 50-Move Rule:** If **50 consecutive moves** occur with no Pawn move and no capture, either player can claim a draw.
+**4. The 50-Move Rule:** If **50 moves by each player** occur with no Pawn move and no capture, either player can claim a draw.
 
-**Demonstration:** Explain that in a very long endgame, if neither side makes progress (no Pawns move, no pieces are captured), the game is declared a draw after 50 moves. Players often use score sheets to count.
+**Demonstration:** Explain that in a very long endgame, if neither side makes progress (no Pawns move, no pieces are captured), either player can claim a draw after 50 such moves. Players often use score sheets to count.
 
 **Key teaching point:** The 50-move rule prevents games from going on forever when neither player can make progress.
 
@@ -150,12 +148,12 @@ Students work in pairs.
 
 ```
 Position 1:
-White King e1. White Queen b6. Black King a6. Black to move.
+White King e1. White Queen b6. Black King a8. Black to move.
 → Stalemate! Queen controls all escape squares. DRAW.
 
 Position 2:
 White King e1. White Queen b6. Black King a5. Black to move.
-→ NOT stalemate. King can move to a4, b4, b5. Game continues.
+→ NOT stalemate. The King is in check from the Queen (diagonal), but it can escape to a4 — or even capture the Queen on b6, which is undefended! Game continues.
 
 Position 3:
 White King e1. White Bishop c1. Black King e8.
@@ -171,12 +169,13 @@ White King e1. White Knight g1. Black King e8.
 
 Position 6:
 White King e1. White Queen d1. Black King e8. Black Rook e2. White to move.
-White plays Qxe2+. Black plays Ke8. White plays Qe2+?? (repeats). 
-After Qd1+ Ke8 Qe2+ Ke8 three times → Threefold repetition! DRAW.
+White plays Qxe2+ (Queen captures the Rook and gives check). The Black King steps aside to d8. Then the players repeat: 2. Qd1+ Ke8  3. Qe2+ Kd8  4. Qd1+ Ke8  5. Qe2+ Kd8. 
+The position after moves 1, 3, and 5 is identical (White Queen on e2, Black King on d8, White to move)
+→ Threefold repetition! DRAW.
 
 Position 7:
 White King e1. White Queen e2. Black King e8. Black Rook e7. White to move.
-→ Game continues. White can capture the Rook or deliver check.
+→ Game continues. White can play Qxe7+ — capturing the Rook and delivering check with the same move.
 ```
 
 [Checklist for students:]
@@ -191,7 +190,7 @@ White King e1. White Queen e2. Black King e8. Black Rook e7. White to move.
 **Challenge:** Set up this position:
 
 ```
-White: King on h1, Queen on g2.
+White: King on h1, Queen on g1.
 Black: King on h3, Pawn on g3.
 ```
 
@@ -201,15 +200,15 @@ Let me make a proper stalemate puzzle:
 
 ```
 Revised Position:
-White: King on a8, Queen on b7.
-Black: King on a6. No other pieces.
+White: King on b6, Queen on c7.
+Black: King on a8. No other pieces.
 ```
 
-**Task:** It is Black to move. Verify that this is stalemate. Now imagine you are White with Queen + King vs. lone King. You want to WIN, not draw. Move the Queen from b7 to a DIFFERENT square so that next move you can deliver checkmate. 
+**Task:** It is Black to move. Verify that this is stalemate. Now imagine you are White with Queen + King vs. lone King. You want to WIN, not draw. Move the Queen from c7 to a DIFFERENT square so that next move you can deliver checkmate. 
 
-**Hint:** Put the Queen one knight's move away from the enemy King, controlling escape squares but leaving the King a "temporary" escape square that leads into a mating net.
+**Hint:** Keep your King close — on b6 it controls a7 and b7. Use your Queen to take away the King's other squares, leaving it a "temporary" escape square that leads right into a mating net.
 
-**One solution:** Queen to b6. Now the Black King on a6 is in check from Qb6 (Queen attacks a6 along the rank). Black must move. The King can go to a5 or b5 (if safe). After Ka5, White plays Qb5# (Queen on b5 attacks a5, a6, a4, b4, c4, c5, c6, b6). The King has no escape. CHECKMATE.
+**One solution:** Queen to d7. The Black King on a8 is not in check — no stalemate this time! Black must move: a7 and b7 are controlled by the White King on b6, so the only legal move is Kb8. After Kb8, White plays Qd8# (the Queen on d8 attacks b8 along the rank, and a8 would still be on the Queen's line; a7, b7 and c7 are covered by the White King; c8 is covered by the Queen). The King has no escape. CHECKMATE.
 
 ||| Position / Criterion | Success Metric |
 |||------------------------|------------------|

@@ -87,11 +87,11 @@ White has the initiative:
 9.h3 Na5
 10.Bc2 c5
 11.d4
+```
 
 White played d4 — a central break that forces Black to react.
 Black must decide: take on d4, push ...cxd4, or defend?
 White is calling the shots.
-```
 
 **Space Without Initiative = Danger**
 
