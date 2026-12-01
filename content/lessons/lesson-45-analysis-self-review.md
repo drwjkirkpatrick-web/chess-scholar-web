@@ -56,7 +56,10 @@ By the end of this lesson, the learner should be able to:
 ```
 Student's perception: "I have a strong attack."
 Engine evaluation: -2.3 (Black is much better)
-FEN: r2q1rk1/ppp2ppp/2n1pn2/1B1p4/3P1b2/2P2N2/PP1N1PPP/R2Q1RK1 w - - 0 1
+```
+
+```
+r2q1rk1/ppp2ppp/2n1pn2/1B1p4/3P1b2/2P2N2/PP1N1PPP/R2Q1RK1 w - - 0 1
 ```
 
 - *Why do we misjudge our own positions?* — *We see our threats and ignore our opponent's; we remember our plan and don't update when the position changes.*
@@ -94,12 +97,12 @@ Example analysis of a critical moment:
 
 ```
 Game: Student vs Opponent
-Move 18: Student played Bxf7+?
-Engine says: 18.Rad1 is +1.2; 18.Bxf7+ is 0.0
+Move 26: Student played Qd1?
+Engine says: 26.g3! defends the Knight and keeps the game together; after 26.Qd1? Black wins a piece.
 
-Student thought: "I'm winning a pawn."
-Truth: After 18...Kxf7 19.Qh5+ Kg8, White has no follow-up. The Bishop is traded for a pawn and White's initiative evaporates.
-Lesson: "Don't capture without a plan. Ask: what happens next?"
+Student thought: "I need to untangle my Queen."
+Truth: After 25...Nxd5 the d8-h4 diagonal opened, and the Knight on h4 was left hanging. The Student retreated the Queen but never re-checked the long diagonal: 26...Qxh4! simply takes the Knight, and White has no compensation.
+Lesson: "Before every move, scan what your opponent's LAST move changed. The diagonal opened — and nobody looked."
 ```
 
 **Key teaching point:** *The engine tells you WHAT is best. Your brain must figure out WHY. If you skip the "why," you learn nothing.*
@@ -108,15 +111,16 @@ Lesson: "Don't capture without a plan. Ask: what happens next?"
 
 Provide a PGN of a short student-level game (8-15 moves of theory, then a decisive mistake). Students analyze in pairs:
 
-```
+```pgn
 [Event "Practice Game"]
 [White "Student"]
 [Black "Opponent"]
+[Result "0-1"]
 
-1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Ba4 Nf6 5.O-O Be7 6.Re1 b5 7.Bb3 d6 8.c3 O-O 9.h3 Nb8 10.d4 Nbd7 11.Nbd2 Bb7 12.Bc2 Re8 13.Nf1 Bf8 14.Ng3 g6 15.Bg5 h6 16.Bd2 Bg7 17.Qc1 Kh7 18.b3 Rc8 19.Bb1 c5 20.d5 c4 21.b4 Nxe4 22.Bxe4 f5 23.Bc2 Nf6 24.Nh4 Kh8 25.f3 Nxd5 26.Qd1 Ne3 27.Bxe3 Rxe3 28.Qd2 Qe7 29.Rf1 Rce8 30.Rf2 d5 31.Nf3 d4 32.cxd4 exd4 33.Nxd4 Bxd4 34.Qxd4 R8e5 35.Rd1 Qc5 36.Qxc5 Rxc5 37.Rd6 Kg7 38.Rxa6 Rc7 39.Rd2 Bd5 40.Rd6 Be6 41.Rd4 Rd7 42.Rxd7+ Bxd7 43.Rxd7+ Kh8 44.Rd6 Rxc2 45.Rxg6 Rxa2 46.Rxh6+ Kg7 47.Rb6 Rb2 48.Rxb5 Rxb4 49.Rxb4 cxb4 50.h4 b3 51.Kf2 b2 52.Ke3 b1=Q 53.Kd4 Qb5 54.Kc3 Qc5+ 55.Kb3 Qd4 56.Ka3 Qc4 57.Kb2 f4 58.Ka3 Qc2 59.Bb1 Qxb1 60.g4 Qa2# 0-1
+1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Ba4 Nf6 5.O-O Be7 6.Re1 b5 7.Bb3 d6 8.c3 O-O 9.h3 Nb8 10.d4 Nbd7 11.Nbd2 Bb7 12.Bc2 Re8 13.Nf1 Bf8 14.Ng3 g6 15.Bg5 h6 16.Bd2 Bg7 17.Qc1 Kh7 18.b3 Rc8 19.Bb1 c5 20.d5 c4 21.b4 Nxe4 22.Bxe4 f5 23.Bc2 Nf6 24.Nh4 Kh8 25.f3 Nxd5 26.Qd1 Qxh4 0-1
 ```
 
-Walk through moves 20-26 together. Identify: 20.d5? (closes the center prematurely), 21.b4? (weakens c4), 22.Bxe4? (opens the f-file for Black), 26.Qd2?? (loses to ...Ne3).
+Walk through moves 20-26 together. Identify: 20.d5? (closes the center prematurely), 21.b4? (weakens c4), 22.Bxe4? (opens the f-file for Black), 24.Nh4? (the Knight heads for f5 but drifts off the diagonal), 26.Qd1?? (misses that 26.g3! was needed — the h4-Knight hangs to 26...Qxh4!).
 
 [Checklist for students:]
 - [ ] I replayed the game on a physical board before opening the engine
