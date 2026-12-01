@@ -253,9 +253,9 @@ function parsePositionDescription(body) {
       const colorMatches = [];
       const cm = [...sentence.matchAll(COLOR_WORD_RE)];
       if (cm.length) lastColor = cm[0][1].toLowerCase() === 'white' ? 'w' : 'b';
-      // token order matters: compact tokens ("Ra1") and squares ("e2") before
+      // token order matters: compact tokens ("Ra1", "Pd5") and squares ("e2") before
       // bare letters, or "e2" tokenizes as the word "e" + digit "2"
-      const tokens = sentence.match(/[KQRBN][a-h][1-8]|[a-h][1-8]|\(|\)|[A-Za-z']+|\d+/g) || [];
+      const tokens = sentence.match(/[KQRBPN][a-h][1-8]|[a-h][1-8]|\(|\)|[A-Za-z']+|\d+/g) || [];
       let parenDepth = 0;
       let parenHasSquare = false;
       let parenText = '';
@@ -298,8 +298,8 @@ function parsePositionDescription(body) {
           }
           continue;
         }
-        if (/^[KQRBN]$/.test(tok[0]) && /^[a-h][1-8]$/.test(tok.slice(1))) {
-          // compact token "Ra1" — piece letter carries its own color
+        if (/^[KQRBPN]$/.test(tok[0]) && /^[a-h][1-8]$/.test(tok.slice(1))) {
+          // compact token "Ra1" / "Pd5" — piece letter carries its own color
           if (!lastColor) continue;
           const letter = lastColor === 'w' ? tok[0] : tok[0].toLowerCase();
           const sq = tok.slice(1);

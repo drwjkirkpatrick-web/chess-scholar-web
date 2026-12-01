@@ -103,14 +103,15 @@ Black: Ke6
 Draw an imaginary square from the pawn to the promotion square. If the enemy king is inside or can enter the square on its turn, it can catch the pawn.
 
 ```
+Position 1 — the Black King is INSIDE the square:
 White: Kh5, Pd5
 Black: Kf6
+The square of the d5 pawn, drawn toward the Black King, runs d5-d8-h8-h5. The king on f6 is inside it — even with the pawn to move, Black can catch it: 1.d6 Kf7 2.d7 Ke7 3.d8=Q+ Kxd8.
 
-The square of the d5 pawn: d5-d8-a8-a5-d5.
-The king on f6 is INSIDE the square.
-Black can catch the pawn.
-
-If the king were on h8 (outside the square), Black could not catch it.
+Position 2 — the Black King is OUTSIDE the square:
+White: Kh5, Pd5
+Black: Kh8
+The king on h8 sits on the far corner of the square — one tempo too far away. With the pawn to move, Black cannot catch it: 1.d6 Kg7 2.d7 Kf7 3.d8=Q and the new Queen decides the game.
 ```
 
 **The Rule with Kings Already Blocking:** If the defending king is directly in front of the pawn (on the same file), the square rule changes — the king must also control the promotion square.
