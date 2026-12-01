@@ -84,7 +84,7 @@ White Rook on h1. Black King on h8, Black Knight on h5.
 
     a   b   c   d   e   f   g   h
 8 |   |   |   |   |   |   |   | k |
-7 |   |   |   |   |   |   |   | p |
+7 |   |   |   |   |   |   |   |   |
 6 |   |   |   |   |   |   |   |   |
 5 |   |   |   |   |   |   |   | n |
 4 |   |   |   |   |   |   |   |   |
@@ -93,32 +93,23 @@ White Rook on h1. Black King on h8, Black Knight on h5.
 1 |   |   |   |   |   |   |   | R |
 ```
 
-White plays **1.Rh5+!** The Rook gives check to the King on h8 by moving to h5? No — the Rook is already on h1. Actually, the Rook on h1 ALREADY attacks h8 through h7, h6, h5. But h5 is occupied by the Knight, which blocks the check. This is a PIN on the Knight!
-
-For a SKEWER, the more valuable piece must be in FRONT. So let us set up:
-
-**White Rook on h1. Black King on h5, Black Queen on h8.**
-The King (more valuable) is in front of the Queen. The Rook on h1 attacks h5. But again, the position would have the King in check already.
-
-To create a skewer from a legal position, we remove a blocker:
-**White Rook on a1. Black King on a5, Black Queen on a8, Black pawn on a7.**
-White plays **1.Rxa7+!** The Rook captures the pawn on a7. Now the Rook is on a7, checking the King on a5? a7 to a5 is the same file, 2 squares. Yes! The King is in check. The King must move (e.g., Kb6). Then White plays **2.Rxa8**, capturing the Queen.
+Careful — look at the geometry: the Knight on h5 sits BETWEEN the Rook and the King. That makes this a PIN (Lesson 12), not a skewer — the Knight shields the King. In a SKEWER, the more valuable piece must be in FRONT, with the spoils BEHIND it. Here is a true rook skewer:
 
 ```
+White Rook on e1. Black King on a5, Black Queen on a8.
+
     a   b   c   d   e   f   g   h
 8 | q |   |   |   |   |   |   |   |
-7 | p |   |   |   |   |   |   |   |
+7 |   |   |   |   |   |   |   |   |
 6 |   |   |   |   |   |   |   |   |
 5 | k |   |   |   |   |   |   |   |
 4 |   |   |   |   |   |   |   |   |
 3 |   |   |   |   |   |   |   |   |
 2 |   |   |   |   |   |   |   |   |
-1 | R |   |   |   |   |   |   |   |
+1 |   |   |   |   | R |   |   |   |
 ```
 
-**1.Rxa7+ Kb6 2.Rxa8** wins the Queen.
-
-In this sequence, the Rook removes the blocking pawn, checks the King (front piece), and then captures the Queen (back piece). This demonstrates the skewer pattern: attack the front piece, and when it moves, win the back piece.
+White plays **1.Ra1+!** — the Rook lands on the open a-file and checks the King. The King must step aside (say **1...Kb6**), and White plays **2.Rxa8**, winning the Queen. The King — the front piece that must move — shielded the Queen; that is the skewer pattern: attack the front piece, and when it moves, win the piece behind it.
 
 **Bishop Skewer on the Diagonal:**
 
