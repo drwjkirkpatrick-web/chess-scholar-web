@@ -89,7 +89,7 @@ White Bishop on c4 pins Black Knight on f7 to Black King on g8:
 1 |   |   |   |   |   |   |   |   |
 ```
 
-Wait — Bishop on c4 attacks along the c4-d5-e6-f7-g8 diagonal. The Knight on f7 is in the way, and behind it is the King on g8. If the Knight moves, the Bishop on c4 gives check to the King. This is an absolute pin!
+Bishop on c4 attacks along the c4-d5-e6-f7-g8 diagonal. The Knight on f7 is in the way, and behind it is the King on g8. If the Knight moves, the Bishop on c4 gives check to the King. This is an absolute pin!
 
 **Relative Pin Example:**
 
@@ -122,9 +122,7 @@ The Knight on a5 could legally move, but doing so would expose the Queen on a8 t
 Walk through hands-on activities. Students follow along on their boards.
 
 **Position 1:** White Bishop on g5. Black Knight on f6, Black Queen on d8. Is the Knight pinned?
-*No — the Bishop on g5 attacks along the h4-d8 diagonal. The Knight on f6 is NOT on that diagonal. Wait, let me check: g5 to d8 is g5-f6-e7-d8? No, that's -1,+1 which is diagonal! g5-f6-e7-d8... yes! g5 to f6 is down-right? No: g5 to f6 is -1,+1 (left 1, up 1). f6 to e7 is -1,+1. e7 to d8 is -1,+1. So the diagonal is g5-f6-e7-d8. The Knight on f6 IS on the diagonal! And behind it is the Queen on d8. So the Knight is pinned to the Queen — a relative pin!*
-
-Actually, from g5: the diagonal going up-left is h6, f6? No. Let's use coordinates: a=1, b=2, c=3, d=4, e=5, f=6, g=7, h=8. g5 is (7,5). Diagonal up-left (decreasing x, increasing y): (6,6)=f6, (5,7)=e7, (4,8)=d8. Yes! g5-f6-e7-d8 is a diagonal. So Bishop on g5 pins Knight on f6 to Queen on d8.
+*Yes — a relative pin! The Bishop on g5 attacks along the g5-f6-e7-d8 diagonal. The Knight on f6 sits on that diagonal, and behind it is the Queen on d8. The Knight can legally move, but moving it would expose the Queen to Bxd8.*
 
 ```
     a   b   c   d   e   f   g   h
@@ -182,20 +180,10 @@ Actually, from g5: the diagonal going up-left is h6, f6? No. Let's use coordinat
 **Diagram 2:** White Rook on h1. Black Bishop on h6, Black Queen on h8. Absolute or relative?
 *Relative pin. The Bishop can legally move, but moving it exposes the Queen to Rxh8.*
 
-**Diagram 3:** White Pawn on d4. Black Bishop on c5, Black Rook on b6. Is there a pin?
-*No pin. The pawn on d4 does not attack c5 (pawns capture diagonally forward). White pawn on e4 attacks d5 and f5. A White pawn on b4 would attack c5, but from b4 a pawn attacks a5 and c5. If the pawn were on b4 and the Bishop on c5 with Rook on b6, then b4xc5 would be a capture, not a pin. For a pawn pin: White pawn on g4, Black Knight on f5, Black Queen on h6? No, g4 attacks f5 and h5. If Black Queen on h6, that's not on h5. 
+**Bonus question:** White Pawn on d4. Black Bishop on c5, Black Rook on b6. Is there a pin?
+*No — and pawns NEVER pin! A pin needs the pinning piece to attack THROUGH the front piece to the piece behind it. A Pawn's attack reaches exactly ONE diagonal square, so it can never "see" anything behind the piece in front of it. Pawns cannot pin — but they are the greatest forkers in chess (see Lesson 11).*
 
-Actually: White pawn on e5, Black Knight on d6, Black Queen on c7? e5 attacks d6 and f6. The Knight on d6 is attacked. If the Queen on c7 is behind the Knight along the diagonal? e5-d6-c7 is a diagonal! But pawns don't pin along diagonals they already attack — the pawn on e5 attacks d6. If the Queen is on c7, then e5xd6 exposes the Queen? No, the pawn captures en passant or regular. This is confusing.
-
-Let me use a simpler pawn pin: White pawn on g5, Black Knight on h6, Black Queen on h7? No, g5 attacks f6 and h6. The Knight on h6 is attacked by the pawn. If the King on h8 is behind the Knight: the pawn on g5 attacks h6. The King on h8 is two squares behind on the h-file, not diagonal. 
-
-For a pawn pin, the pawn must attack the pinned piece diagonally, and the target must be on the same diagonal behind it. White pawn on d4 attacks c5. If Black Bishop on c5 and Black King on b6? d4-c5-b6 is a diagonal! The pawn on d4 attacks c5. If the Bishop is on c5 and the King on b6, then d4xc5 would expose... no, the pawn can't "look through" the Bishop. Wait — pawns DON'T attack through pieces. A pin requires the pinning piece to attack THROUGH the pinned piece to the target. The pawn on d4 attacks c5. If there's a Bishop on c5, the pawn is already attacking it. But for a pin, there needs to be something behind. 
-
-Actually, pawns CAN pin: if a pawn attacks a square, and an enemy piece sits on that square, and behind that piece (on the same diagonal) is the enemy King or Queen. But pawns only attack one square diagonally in front. So the "behind" piece would need to be further along that diagonal. From d4, the pawn attacks c5. Further along c5-b6-a7. If Black Knight on c5 and Black King on b6: the pawn on d4 attacks c5. If the Knight moves, does the pawn attack b6? No — the pawn on d4 only attacks c5, not b6. So the pawn cannot "see through" to the King. Pawns do NOT create pins in the traditional sense because they have a range of 1.
-
-However, there is a special case: if the pinned piece moves, the pawn could capture the piece behind on a later move? No, that's not a pin. Let me correct this: **Pawns cannot pin.** I should remove Diagram 3 and replace it.
-
-**Diagram 3 (corrected):** White Queen on d3. Black Knight on d5, Black Rook on d8. Is this a pin?
+**Diagram 3:** White Queen on d3. Black Knight on d5, Black Rook on d8. Is this a pin?
 *Relative pin along the d-file. The Queen on d3 pins the Knight on d5 to the Rook on d8.*
 
 **Diagram 4:** White Bishop on c4. Black Knight on d5, Black King on e6. Is this a pin?
