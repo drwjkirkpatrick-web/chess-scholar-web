@@ -172,67 +172,162 @@ function mapToPlacement(board) {
   return rows.join('/');
 }
 
-const DESC_PIECE_WORD = {
-  king: 'K', queen: 'Q', rook: 'R', bishop: 'B', knight: 'N', pawn: 'P',
-};
-
 /**
  * Position descriptions in plain prose fences, e.g.:
  *   "White Pawn on e2. Black Pawns on d3 and f3."
  *   "White pieces on their starting squares: Ra1, Nb1, Bc1, Qd1, Ke1, Bf1, Ng1, Rh1"
- *   "Starting position:\nWhite Pawns: a2 b2 c2 d2 e2 f2 g2 h2\nBlack Pawns: a7 ..."
- * Carries the last mentioned color forward ("... , pawns f7, g7, h7").
- * Sentences are atomic: a conflicting sentence is skipped (these fences often
- * narrate several candidate positions with analysis mixed in).
- * Returns { placement, caption } for a free-setup board, or null.
+ *   "White: King on e1, Queen on d1, Rooks on a1/h1, Knights on b1/g1, Bishops on c1/f1"
+ * Handles several piece words per sentence ("King on e8, Pawns on f7, g7, h7"),
+ * color switches mid-sentence, slash/comma square lists, and analysis text
+ * (verbs like "attacks", "controls", "can capture" terminate piece claims so
+ * narrated move targets never become pieces).
+ * A fence may narrate several positions ("Position 1: ... Position 2: ...") —
+ * each becomes its own board. Returns an array of { placement, caption, count }
+ * (one entry per position that yielded at least 2 placed pieces), or null.
  */
-function parsePositionDescription(body) {
-  if (/^\s*\d+\./.test(body)) return null; // that's a move list
-  const board = {};
-  let lastColor = null;
-  const sentences = body.split(/[.\n]/);
-  for (const raw of sentences) {
-    const s = raw.trim();
-    if (!s) continue;
-    if (/^\d+\./.test(s)) continue; // move-notation analysis line
-    const cm = s.match(/\b(white|black)\b/i);
-    if (cm) lastColor = cm[1].toLowerCase() === 'white' ? 'w' : 'b';
-    if (!lastColor) continue;
-    // compact tokens: Ra1, Nb1, Qd1 ... (piece letter + square)
-    let rest = s;
-    const compacts = [...s.matchAll(/([KQRBN])([a-h][1-8])\b/g)];
-    rest = rest.replace(/([KQRBN])([a-h][1-8])\b/g, ' ');
-    // loose squares for word-form piece mentions: "Pawns on d3 and f3"
-    const wm = s.match(/(kings?|queens?|rooks?|bishops?|knights?|pawns?)/i);
-    const loose = [...rest.matchAll(/\b([a-h][1-8])\b/g)].map((x) => x[1]);
-    const pieceWord = wm ? DESC_PIECE_WORD[wm[1].toLowerCase().replace(/s$/, '')] : null;
+const PIECE_WORD_RE = /\b(kings?|queens?|rooks?|bishops?|knights?|pawns?)\b/gi;
+const COLOR_WORD_RE = /\b(white|black)\b/gi;
+const SQUARE_RE = /\b([a-h][1-8])\b/g;
+const COMPACT_RE = /\b([KQRBN])([a-h][1-8])\b/g;
+// words allowed between a piece word and its squares; anything else ends the claim
+const DESC_FILLERS = new Set([
+  'on', 'at', 'of', 'the', 'a', 'an', 'is', 'are', 'was', 'were', 'has', 'have',
+  'had', 'with', 'to', 'and', 'or', 'sits', 'sit', 'stands', 'stand', 'located',
+  'placed', 'still', 'now', 'then', 'only', 'just', 'their', 'his', 'her', 'its',
+  's', '2',
+]);
 
-    // all-or-nothing per sentence: conflicting sentences are analysis, not the setup
-    const additions = [];
-    let conflict = false;
-    for (const c of compacts) {
-      const piece = lastColor === 'w' ? c[1] : c[1].toLowerCase();
-      if (board[c[2]] && board[c[2]] !== piece) conflict = true;
-      additions.push([c[2], piece]);
-    }
-    if (pieceWord) {
-      for (const sq of loose) {
-        const piece = lastColor === 'w' ? pieceWord : pieceWord.toLowerCase();
-        if (board[sq] && board[sq] !== piece) conflict = true;
-        additions.push([sq, piece]);
-      }
-    }
-    if (!conflict) {
-      for (const [sq, piece] of additions) board[sq] = piece;
+function stripMoveNotation(text) {
+  return text.split('\n').map((line) => {
+    // truncate at the first numbered move ("1. Kd4", "2.Qxe2", "1...Ra6"):
+    // everything from there on is a move sequence or its narration, never a
+    // placement. The move number must be followed by a SAN token — a plain
+    // "e1." at sentence end is punctuation, not a move number.
+    const num = line.search(/\d+\.{1,3}\s*(?:[KQRBN][a-h]?x?[a-h]?[1-8]|[a-h]x?[a-h]?[1-8]|[O0]-[O0])/);
+    const head = num === -1 ? line : line.slice(0, num);
+    return head
+      .replace(/\b\d+\.{1,3}\s*([KQRBN]?[a-h]?x?[a-h]?[1-8](?:=?[QRBN])?|[O0]-[O0](?:-[O0])?)[+#]?\b/g, ' ')
+      .replace(/\b([KQRBN][a-h]?x?[a-h]?[1-8])[+#!]\b/g, ' ')
+      .replace(/\b[a-h][1-8]\s*[-–]\s*[a-h][1-8]\b/g, ' ');
+  }).join('\n');
+}
+
+function parsePositionDescription(body) {
+  if (/^\s*\d+\./.test(body)) return null;
+  // Split into position segments at "Position N" / "Drill Position N" marker lines
+  const segments = [];
+  const lines = body.split('\n');
+  let current = { header: null, lines: [] };
+  for (const line of lines) {
+    const isMarker = /^[ \t]*(?:drill|practice|puzzle|example|setup|challenge|candidate|final|revised)?[ \t]*position[ \t]*\d+/i.test(line)
+      || /^[ \t]*(?:drill|practice|puzzle|example|setup|challenge|candidate|final|revised)[ \t]*(?:position)?[ \t]*\d+/i.test(line);
+    if (isMarker) {
+      if (current.header || current.lines.some((l) => l.trim())) segments.push(current);
+      current = { header: line.trim(), lines: [] };
+    } else {
+      current.lines.push(line);
     }
   }
-  const count = Object.keys(board).length;
-  if (count < 2) return null;
-  const caption = body.trim().replace(/\s+/g, ' ');
-  return {
-    placement: mapToPlacement(board),
-    caption: caption.length > 220 ? `${caption.slice(0, 217)}...` : caption,
-  };
+  segments.push(current);
+  if (segments.length === 1 && !segments[0].header) {
+    segments[0] = { header: null, lines: body.split('\n') };
+  }
+
+  const results = [];
+  for (const seg of segments) {
+    const segText = (seg.header ? `${seg.header}\n` : '') + seg.lines.join('\n');
+    const board = {};
+    let lastColor = null;
+    // strip move notation BEFORE sentence-splitting: a sentence split on "."
+    // would orphan "2. Kb2" into a bare "Kb2" that parses as a placement claim
+    const strippedText = stripMoveNotation(segText);
+    for (const rawSentence of strippedText.split(/[.\n]/)) {
+      const sentence = rawSentence.trim();
+      if (!sentence) continue;
+      if (/^\d/.test(sentence)) continue; // move-notation analysis line
+      const claims = []; // [square, pieceLetter]
+      const claimMap = {}; // square -> piece, for within-sentence conflicts
+      let piece = null;
+      let conflict = false;
+      let lastClaimIdx = -1;
+      const colorMatches = [];
+      const cm = [...sentence.matchAll(COLOR_WORD_RE)];
+      if (cm.length) lastColor = cm[0][1].toLowerCase() === 'white' ? 'w' : 'b';
+      // token order matters: compact tokens ("Ra1") and squares ("e2") before
+      // bare letters, or "e2" tokenizes as the word "e" + digit "2"
+      const tokens = sentence.match(/[KQRBN][a-h][1-8]|[a-h][1-8]|\(|\)|[A-Za-z']+|\d+/g) || [];
+      let parenDepth = 0;
+      let parenHasSquare = false;
+      let parenText = '';
+      for (const tok of tokens) {
+        if (tok === '(') { parenDepth += 1; parenText = ''; continue; }
+        if (tok === ')') {
+          parenDepth -= 1;
+          if (parenDepth === 0) {
+            if (parenHasSquare) piece = null; // "(behind d4-e5 chain)" — annotation squares are not pieces
+            if (/exchang|captur|gone|missing|removed|off the board|promot/i.test(parenText) && lastClaimIdx >= 0) {
+              // "Queen on d8 (exchanged)" — the claimed piece is not on the board
+              const removed = claims.splice(lastClaimIdx, 1)[0];
+              if (removed) delete claimMap[removed[0]];
+              lastClaimIdx = -1;
+              piece = null;
+            }
+            parenHasSquare = false;
+            parenText = '';
+          }
+          continue;
+        }
+        if (parenDepth > 0) {
+          parenText += `${tok} `;
+          if (/^[a-h][1-8]$/.test(tok)) parenHasSquare = true;
+          continue;
+        }
+        const lower = tok.toLowerCase();
+        if (lower === 'white' || lower === 'black') {
+          lastColor = lower === 'white' ? 'w' : 'b';
+          continue;
+        }
+        if (/^[a-h][1-8]$/.test(tok)) {
+          if (piece && lastColor) {
+            const letter = lastColor === 'w' ? piece : piece.toLowerCase();
+            if (claimMap[tok] && claimMap[tok] !== letter) conflict = true; // "King on e8, Rooks on a8/e8"
+            if (board[tok] && board[tok] !== letter) conflict = true;
+            claimMap[tok] = letter;
+            claims.push([tok, letter]);
+            lastClaimIdx = claims.length - 1;
+          }
+          continue;
+        }
+        if (/^[KQRBN]$/.test(tok[0]) && /^[a-h][1-8]$/.test(tok.slice(1))) {
+          // compact token "Ra1" — piece letter carries its own color
+          if (!lastColor) continue;
+          const letter = lastColor === 'w' ? tok[0] : tok[0].toLowerCase();
+          const sq = tok.slice(1);
+          if (claimMap[sq] && claimMap[sq] !== letter) conflict = true;
+          if (board[sq] && board[sq] !== letter) conflict = true;
+          claimMap[sq] = letter;
+          claims.push([sq, letter]);
+          lastClaimIdx = claims.length - 1;
+          continue;
+        }
+        const pw = lower.replace(/s$/, '') === 'k' || lower.replace(/s$/, '') === 'kings' ? 'K'
+          : { king: 'K', queen: 'Q', rook: 'R', bishop: 'B', knight: 'N', pawn: 'P' }[lower.replace(/'/g, '').replace(/s$/, '')];
+        if (pw) { piece = pw; continue; }
+        if (DESC_FILLERS.has(lower) || /^\d+$/.test(tok)) continue; // keep current piece context
+        piece = null; // any other word (verb, "attacks", "controls"…) ends the claim
+      }
+      if (!conflict) {
+        for (const [sq, letter] of claims) board[sq] = letter;
+      }
+    }
+    const count = Object.keys(board).length;
+    if (count < 2) continue;
+    let caption = segText.replace(/\s+/g, ' ').trim();
+    if (caption.length > 220) caption = `${caption.slice(0, 217)}...`;
+    results.push({ placement: mapToPlacement(board), caption, count });
+  }
+  if (results.length === 0) return null;
+  return results;
 }
 
 /** Full 6-field FENs in inline code spans (prose teaching examples). */
@@ -323,15 +418,19 @@ export function getLessonContent(slug) {
           keepText = true; // diagram could not be parsed — keep the ASCII art
         }
       } else {
-        const desc = parsePositionDescription(body);
-        if (desc) {
-          board = { freePosition: desc.placement, caption: desc.caption };
-          keepText = true; // the description IS the notation — keep it under the board
+        // Bare move lists classify BEFORE prose position descriptions (the
+        // skill pipeline order): a mixed "prose + opening moves" fence must
+        // replay as a game board, not be mangled into a piece-placement board.
+        const res = parsePgn(body);
+        if (res && res.history.length >= 4) {
+          board = { pgn: body, caption: res.caption, moveCount: res.history.length };
+          keepText = true; // annotated move lists keep their commentary text
         } else {
-          const res = parsePgn(body);
-          if (res && res.history.length >= 4) {
-            board = { pgn: body, caption: res.caption, moveCount: res.history.length };
-            keepText = true; // annotated move lists keep their commentary text
+          const positions = parsePositionDescription(body);
+          if (positions) {
+            // one board per narrated position ("Position 1: … Position 2: …")
+            board = positions.map((p) => ({ freePosition: p.placement, caption: p.caption }));
+            keepText = true; // the description IS the notation — keep it under the board
           }
         }
       }
@@ -339,8 +438,10 @@ export function getLessonContent(slug) {
 
     if (board) {
       flushMd();
-      segments.push({ type: 'board', ...board, id: boardIdx });
-      boardIdx += 1;
+      for (const b of (Array.isArray(board) ? board : [board])) {
+        segments.push({ type: 'board', ...b, id: boardIdx });
+        boardIdx += 1;
+      }
     }
     if (!board || keepText) {
       mdBuffer += `${fenceText}\n\n`;
