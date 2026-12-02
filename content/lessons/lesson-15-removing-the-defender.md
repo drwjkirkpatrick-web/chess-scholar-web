@@ -92,7 +92,7 @@ White Queen on e2, White Knight on f3. Black Rook on e5, Black Knight on d6.
 
 The Knight on d6 defends the Rook on e5? d6 to e5 is +1,-1. That's a diagonal. The Knight on d6 does NOT move diagonally. So d6 does not defend e5.
 
-Let me fix: Black Knight on f6 defends the Rook on e5? f6 to e5 is -1,-1. That's a diagonal. Knights don't move diagonally. Not defended.
+Now check the defense candidates square by square: Black Knight on f6 defends the Rook on e5? f6 to e5 is -1,-1. That's a diagonal. Knights don't move diagonally. Not defended.
 
 Black Knight on d4 defends e5? d4 to e5 is +1,+1. No.
 
@@ -106,7 +106,7 @@ Black Bishop on b7 defends e5? b7 to e5 is +3,-2. Not a diagonal.
 
 Black Bishop on c7 defends e5? c7 to e5 is +2,-2. Diagonal! Yes.
 
-Let me use a Knight defender:
+Now try a Knight defender:
 ```
 White Queen on e2. Black Rook on e5, Black Knight on c6.
 The Knight on c6 attacks e5, e7, d8, b8, a7, a5, b4, d4. e5 IS defended by the Knight.
@@ -141,18 +141,14 @@ White Queen on h5. Black King on g8, Black Rook on f8 (defending g8), Black Quee
 The Rook on f8 defends the King on g8 (adjacent square). The Rook also defends e8? No, f8 to e8 is adjacent horizontal. The Rook on f8 defends e8.
 ```
 
-White plays **1.Qh8+!** The Queen sacrifices on h8. The Rook on f8 MUST capture: **1...Rxh8** (deflected from defending e8 and g8). Now White plays **2.Qxe8#**? No, the Queen was sacrificed on h8.
+**Example — Deflect the Defender:**
 
-Better deflection:
-White Rook on e1. Black King on g8, Black Rook on f8 (defending g8), Black Queen on c8.
-White plays **1.Re8!** The Rook attacks f8 (defender) and c8 (Queen). The Rook on f8 must choose. If Rxe8, the Queen on c8 is lost? No, after Rxe8, White doesn't have a follow-up on c8 unless another piece attacks it.
+```
+White: King on g1, Queen on d1, Bishop on f4, Rook on e1.
+Black: King on g8, Queen on d6, Rook on d8.
+```
 
-Simpler: White Bishop on a3. Black King on g7, Black Queen on d6 (defending e7? No).
-
-Let's use: White Knight on e4. Black Rook on c5 (defending c7 and a5), Black Queen on c7.
-The Rook on c5 defends c7. White plays Nd6! The Knight on d6 attacks c7 (Queen), e7, f7, b7, a8, b5, c4, e4. c7 is attacked. The Rook on c5 can capture the Knight on d6? c5 to d6 is +1,+1, not a Rook move. So the Rook cannot capture. The Rook can move to c7 to defend: Rxc7. Then White plays Nxa5 or Nxb7, winning material. Or the Queen on c7 can move. But White wins the exchange of attacking the defender.
-
-Actually, this is more of a deflection (the defender is forced to abandon one post).
+The Rook on d8 defends the Queen on d6 along the open d-file. White plays **1.Re8+!** — the Rook lands on the eighth rank with check, and the defender must abandon the Queen to answer it: **1...Rxe8** (grabbing the Rook — but leaving the d-file). The Queen is now undefended: **2.Bxd6!** wins her. White has traded Rook for Queen — a fine bargain.
 
 **Key teaching point:** Removing the defender is about recognizing that chess pieces have jobs. If you fire the guard, the vault is open.
 
@@ -165,38 +161,18 @@ White Bishop on b5. Black Rook on e5, Black Knight on c6.
 **1.Bxc6 bxc6 2.Qxe5** wins the Rook.
 
 **Position 2 — Deflect the Defender:**
-White Queen on d1. Black King on g8, Black Rook on f8 (defending g8), Black Bishop on c5.
-White plays **1.Qd8+!** The Queen on d8 attacks f8 (Rook) on the 8th rank. The Rook on f8 MUST capture: **1...Rxd8**. The Rook is deflected from g8. Now White has no immediate follow-up... this requires a supporting piece.
-
-Let's add White Rook on e1. After 1.Qd8+ Rxd8, White plays **2.Re8#**? e8 to g8 is +2,0. The Rook on e8 attacks g8. Check! But the King on g8 can go to h7. Not mate.
-
-Better supporting piece: White Bishop on c4. After 1.Qd8+ Rxd8, the Bishop on c4 doesn't attack anything on the 8th rank.
-
-Standard deflection to remove the back-rank defender:
-White Queen on h5, White Rook on e1. Black King on g8, Black Rook on f8 (defending g8), Black Bishop on e8.
-**1.Qh8+! Rxh8** (deflected). **2.Rxe8+** Rook from e1 to e8, checking g8? e8 to g8 is +2,0. The Rook attacks g8. But the King can go to f7 or h7. Not mate.
-
-I'll use a simpler, guaranteed material-winning example:
-
-**Position 2:** White Knight on e4. Black Rook on c5, Black Queen on c7. The Rook on c5 defends c7.
-White plays **1.Nd6!** The Knight on d6 attacks c7 (Queen) and b7 and e8 and f7 and f5 and e4 and c4 and b5 and a8 and a7. c7 is attacked. The Rook on c5 must choose: defend c7 with Rxc7 (losing the Rook for the Knight), or abandon c7 and lose the Queen. Either way, White wins material.
+Set up the deflection example from the concept introduction: White Queen d1, Bishop f4, Rook e1; Black Queen d6, Rook d8, King g8.
+Play **1.Re8+! Rxe8 2.Bxd6** on your board and count the material: White gave a Rook and won a Queen.
 
 **Position 3 — Block the Defender:**
-White Rook on e1. Black Rook on e8 (defending d8? No), Black Queen on d8.
-The Rook on e8 defends d8? e8 to d8 is adjacent horizontal. Yes.
-White plays **1.Re8+!** The Rook captures the defender on e8? But it's the same square. 
-
-If White has a Knight on c6: **1.Ne7+!** The Knight on e7 checks c8, d8, f8, g8, g6, f6, d6, c8. d8 is attacked from e7? e7 to d8 is -1,+1. Yes! The Knight on e7 gives check to the King? No King on d8. The Knight on e7 attacks d8. If the Queen is on d8, it's attacked. The Rook on e8 defends d8? e8 to d8 is adjacent. Yes. So the Rook on e8 defends the Queen on d8. White plays Ne7+, blocking the Rook's defense of d8? The Knight on e7 sits between e8 and d8? e8-e7-d8. Yes! The Knight on e7 blocks the Rook's view of d8. The Queen on d8 is now undefended. White can capture it.
-
-But Ne7+ also gives check to the King? If the King is on g8, e7 to g8 is +1,+1. No, Knight doesn't move diagonally.
-
-**Position 3 (corrected):** White Knight on c6. Black Rook on e8, Black Queen on d8, Black King on g8.
-White plays **1.Ne7+!** The Knight on e7 blocks the Rook on e8 from defending d8. The Knight also checks the King on g8? e7 to g8 is +1,+1. No. But the Knight attacks f5, d5, c6, c8, d8, f8, g5. d8 IS attacked. The Queen on d8 is attacked and now undefended. White wins the Queen.
+White: Knight on e6, Bishop on b6.
+Black: Rook on e8, Queen on c8, King on g8.
+The Rook on e8 defends the Queen on c8 along the open 8th rank. White plays **1.Nd8!** — the Knight steps BETWEEN defender and target. And the Knight is protected by the Bishop: if 1...Rxd8 or 1...Qxd8, White wins material back with **2.Bxd8** — so Black must retreat the Queen and watch the line stay cut.
 
 [Checklist for students:]
 - [ ] I set up Position 1 and executed Bxc6 followed by Qxe5
-- [ ] I set up Position 2 and explained why Nd6 wins material
-- [ ] I set up Position 3 and saw how Ne7 blocks the defender's line
+- [ ] I set up Position 2 and played the deflection Re8+ / Bxd6
+- [ ] I set up Position 3 and stepped the Knight in between (Nd8!)
 - [ ] I can explain the three ways to remove a defender: capture, deflect, block
 - [ ] I found an undefended piece on my board after removing its defender
 
@@ -211,38 +187,16 @@ White plays **1.Ne7+!** The Knight on e7 blocks the Rook on e8 from defending d8
 || Diagram 3: Block defender | Correctly identifies blocking move |
 || Diagram 4: Combined tactic | Identifies defender and calculates the win |
 
-**Diagram 1:** White Bishop on g5. Black Knight on f6, Black Rook on d8. The Knight on f6 defends the Rook? f6 to d8 is -2,+2. No.
+**Diagram 1 (Capture):** White: Knight on f3, Queen on d6, King on g1. Black: Bishop on e5, Queen on c7, King on a8.
+*The Bishop on e5 is the Queen's only defender — and because the White Queen sits on the c7-e5 diagonal at d6, Black cannot even recapture on e5. **1.Nxe5!** removes the defender and attacks the Queen at the same time. Black must rescue her, and White keeps the extra Bishop.*
 
-**Diagram 1 (corrected):** White Bishop on g5. Black Knight on f6, Black Queen on d8. The Knight on f6 does not defend d8.
+**Diagram 2 (Deflect):** White: Queen on d1, Bishop on f4, Rook on e1, King on g1. Black: Queen on d6, Rook on d8, King on g8.
+*The Rook on d8 is the Queen's only defender. **1.Re8+!** deflects it with check — 1...Rxe8 leaves the d-file — and **2.Bxd6** wins the Queen. Rook for Queen: a great trade.*
 
-Use: White Knight on f3. Black Bishop on e5, Black Queen on c7. The Bishop on e5 defends c7? e5 to c7 is -2,+2. Diagonal! Yes.
-White plays **1.Nxe5!** Captures the defender. Black recaptures ...Nxe5 or ...Qxe5 or ...dxe5. Then White plays Qxc7, winning the Queen.
+**Diagram 3 (Block):** White: Knight on e6, Bishop on b6, King on h1. Black: Rook on e8, Queen on c8, King on g8.
+*The Rook on e8 defends the Queen on c8 along the 8th rank. **1.Nd8!** blocks that line — and the Knight is protected by the Bishop on b6, so either recapture (1...Rxd8 or 1...Qxd8) loses material to 2.Bxd8. Black must give ground.*
 
-**Diagram 2:** White Rook on e1. Black King on g8, Black Rook on f8 (defending g8), Black Knight on e8.
-White plays **1.Qh8+!** Forcing Rxh8. The Rook is deflected. Then White plays Rxe8+, winning the Knight.
-
-Wait — after Qh8+ Rxh8, White plays Rxe8+. The Rook on e1 moves to e8, capturing the Knight. Check? e8 to g8 is +2,0. The Rook attacks g8. The King must move. White won a Knight for a Queen? No, White lost the Queen. Not good.
-
-Better: White Rook on e1. Black Rook on f8 (defending e8? No, f8 to e8 is adjacent horizontal. Yes). Black Queen on e8.
-White plays **1.Re8+!** Rook captures Queen on e8. The Rook on f8 must recapture: Rxe8. The Rook is deflected from defending... nothing else.
-
-Actually, deflection often sets up ANOTHER tactic. Let me simplify:
-**Diagram 2:** White Queen on d1. Black King on g8, Black Rook on f8 (defending g8 and e8), Black Bishop on e8.
-White plays **1.Qd8+!** The Queen on d8 attacks f8 (Rook). The Rook must take: Rxd8. Deflected from e8. Now White plays Bxe8 or Rxe8, winning the Bishop.
-
-**Diagram 3:** White Knight on c6. Black Rook on e8, Black Queen on d8.
-White plays **1.Ne7+!** Blocks the Rook's defense of d8. Wins the Queen.
-
-**Diagram 4:** White Queen on h5, White Rook on e1. Black King on g8, Black Rook on f8, Black Bishop on e8.
-**1.Qh8+! Rxh8 2.Rxe8+** winning the Bishop. (Even though White lost a Queen, this demonstrates the deflection pattern. In a real game, White would need compensation.)
-
-Actually, let me make Diagram 4 a win for White:
-White Queen on h5, White Rook on e1, White Bishop on c4. Black King on g8, Black Rook on f8, Black Queen on e8.
-**1.Qh8+! Rxh8 2.Rxe8+** The Rook on e8 attacks g8? e8 to g8 is +2,0. Check! The King moves. **3.Bxe8** White wins the Queen. But White gave up a Queen for a Rook and Queen? Qh8 was captured. So White lost Queen, won Queen and Rook? Net: won a Rook.
-
-This is too complex. Let me simplify Diagram 4:
-White Bishop on c4, White Knight on f3. Black Rook on e5, Black Knight on d6.
-The Knight on d6 defends e5. White plays Nxd6. If Black recaptures, White plays Bxe5.
+**Diagram 4 (Combined):** Revisit the Diagram 2 position and calculate the whole tactic before touching the pieces: identify the defender (Rook d8), find the checking deflection (1.Re8+!), see that 1...Rxe8 abandons the d-file, and finish with 2.Bxd6, winning the Queen. Being able to state every step — not just the first move — is what "calculating" means.
 
 [Student checklist:]
 - [ ] I solved Diagram 1 by capturing the defender
