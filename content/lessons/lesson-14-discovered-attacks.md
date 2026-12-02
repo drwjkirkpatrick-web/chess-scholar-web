@@ -108,34 +108,25 @@ Double check! The King must move — no blocking or capturing is possible.
 
 Walk through hands-on activities. Students follow along on their boards.
 
-**Position 1:** White Bishop on c4, White pawn on d4. Black King on g8, Black Rook on d8, Black Knight on f6.
-White plays **1.d4-d5!** The pawn advances, revealing the Bishop's attack on f7? No, c4 to f7 is c4-d5-e6-f7. The pawn on d5 is now ON the diagonal, not off it. This reveals nothing.
-
-Correct position:
-**White Bishop on b2, White Knight on d4. Black King on g7, Black Queen on d6.**
-The Knight on d4 blocks the Bishop's diagonal b2-c3-d4-e5-f6-g7. White plays **1.Ne6+!** The Knight moves to e6, revealing the Bishop's attack on g7? b2 to g7 goes through c3, d4, e5, f6, g7. The Knight was on d4. Moving to e6 removes the Knight from the diagonal. From b2, the Bishop now sees g7 through c3, d4(now empty), e5, f6, g7? Wait, e6 is now occupied by the Knight. b2-c3-d4-e5-f6-g7. e6 is not on this diagonal. So moving Nd4-e6 DOES reveal the Bishop's attack on g7! And the Knight on e6 checks the King on g7? e6 to g7 is +2,+1. Yes! Double check! The King must move. Then White wins the Queen on d6? The Bishop on b2 attacks d6? b2-c3-d4-e5-f6-g7. d6 is not on this diagonal. The Knight on e6 attacks d6? e6 attacks d6? That's -1,-0, not a Knight move. e6 attacks c7, d8, f8, g7, g5, f4, d4, c5. d6 is not attacked.
-
-Let me fix: Black Queen on c5.
-Knight on e6 attacks c5? e6 to c5 is -2,-1. Yes! The Knight attacks c5. So after Ne6+, it's double check AND the Knight attacks the Queen on c5. The King moves. Then White wins the Queen with Nxc5.
+**Position 1 — Discovered Double Check:**
+**White Bishop on b2, White Knight on d4. Black King on g7, Black Queen on c5.**
+The Knight on d4 blocks the Bishop's long diagonal b2-c3-d4-e5-f6-g7. White plays **1.Ne6+!** — the Knight steps off the diagonal (revealing the Bishop's attack on g7) AND checks the King itself from e6. **Double check!** The King must move (say 1...Kg6), and then the Knight captures the Queen: **2.Nxc5**.
 
 ```
     a   b   c   d   e   f   g   h
 8 |   |   |   |   |   |   |   |   |
 7 |   |   |   |   |   |   | k |   |
-6 |   |   | q |   | N |   |   |   |
-5 |   |   |   |   |   |   |   |   |
-4 |   |   |   |   |   |   |   |   |
+6 |   |   |   |   |   |   |   |   |
+5 |   |   | q |   |   |   |   |   |
+4 |   |   |   | N |   |   |   |   |
 3 |   |   |   |   |   |   |   |   |
 2 |   | B |   |   |   |   |   |   |
 1 |   |   |   |   |   |   |   |   |
 ```
 
 **Position 2 — Discovered Attack Winning Material:**
-**White Queen on d1, White Knight on e3. Black Rook on a7, Black King on g8.**
-The Knight on e3 blocks the Queen's view along the d1-h5 diagonal? No, d1 to h5 is d1-e2-f3-g4-h5. The Knight on e3 is not on that diagonal.
-
-Correct: **White Queen on d1, White Bishop on e2. Black King on g8, Black Rook on h5.**
-d1 to h5 diagonal: e2, f3, g4, h5. The Bishop on e2 blocks the Queen's diagonal to h5. White plays **2.Bf3!** The Bishop moves to f3, revealing the Queen's attack on h5. The Queen on d1 captures the Rook on h5: Qxh5.
+**White Queen on d1, White Bishop on e2. Black King on g8, Black Rook on h5.**
+The Bishop on e2 blocks the Queen's path along the d1-e2-f3-g4-h5 diagonal. White plays **1.Bd3!** — the Bishop steps OFF that diagonal, revealing the Queen's attack on the h5 Rook. Black must move the Rook — and if any waiting move comes, **Qxh5** wins it.
 
 ```
     a   b   c   d   e   f   g   h
@@ -169,48 +160,17 @@ d1 to h5 diagonal: e2, f3, g4, h5. The Bishop on e2 blocks the Queen's diagonal 
 || Diagram 3: Double check | Explains why double check is so powerful |
 || Diagram 4: No discovery | Explains why no discovered attack exists |
 
-**Diagram 1:** White Queen on c2, White Knight on d4. Black King on g7, Black Queen on b6.
-*Solution: The Knight on d4 blocks the diagonal c2-d4-e5-f6-g7. White plays Ne6+! Double check (Queen on c2 attacks g7, Knight on e6 checks g7). The King must move. Then White wins the Queen on b6 with Nxb6 or Qxb6.*
+**Diagram 1:** White Queen on b2, White Knight on d4. Black King on g7, Black Rook on c5.
+*Solution: 1.Ne6+!! Double check — the Queen on b2 attacks g7 along the reopened b2-c3-d4-e5-f6-g7 diagonal, and the Knight on e6 checks the King too. The King must move, and White wins the Rook with 2.Nxc5.*
 
 **Diagram 2:** White Rook on e1, White Bishop on e3. Black Queen on e7, Black Knight on c5.
-*Solution: The Bishop on e3 blocks the Rook's attack on e7. White plays Bxc5! The Bishop captures the Knight, revealing Re7+. The Queen must move. White wins the Knight on c5.*
+*Solution: 1.Bxc5! The Bishop captures the Knight and — by leaving the e-file — reveals the Rook's attack on the e7 Queen. The Queen must flee, but White keeps the extra Knight. A discovered attack that simply wins material.*
 
-Wait — Bxc5 reveals Re7+. After Bxc5, the Rook on e1 attacks e7 (Queen). The Queen is in check? e1 to e7 is same file. The Rook on e1 attacks e7. After Bxc5, the Queen on e7 is attacked by the Rook. But it's not check (the Queen is not the King). So Black can respond to the threat on the Queen. But Black also lost a Knight. White is up material.
-
-Actually, this is just winning a Knight and revealing an attack. The Queen can escape. It's still a discovered attack.
-
-**Diagram 3:** White Queen on h2, White Knight on g4. Black King on h8, Black Rook on f8.
-*Solution: White plays Nf6! The Knight moves to f6, checking the King on h8? f6 to h8 is +2,+2? No, f6 to h8 is +2,+2, not a Knight move. Knight on f6 attacks e8, g8, h7, h5, g4, e4, d5, d7. h8 is not attacked. So no double check.*
-
-Correct: White Queen on h2, White Knight on g4. Black King on h8, Black Rook on f8.
-White plays Ne5! The Knight on e5 attacks f7, g6, g4, f3, d3, c4, c6, d7. Not h8.
-
-Let me use: White Queen on h2, White Knight on f3. Black King on h8, Black Rook on f8.
-f3 blocks h2-f8? h2-g3-f4-e5-d6-c7-b8 diagonal. f3 is not on that diagonal.
-
-White Queen on h5, White Knight on f4. Black King on h8, Black Rook on f8.
-h5 to f8 is not a diagonal or file or rank. No.
-
-White Queen on h6, White Knight on g4. Black King on h8, Black Rook on f8.
-h6 to h8 is same file. g4 is not on that file.
-
-White Queen on a2, White Knight on c3. Black King on h8, Black Rook on g8.
-a2 to h8 is not the same line.
-
-White Queen on e2, White Knight on f3. Black King on h8, Black Rook on g8.
-e2 to g8 diagonal: f3, g4, h5. The Knight on f3 blocks the Queen's diagonal to g8? e2-f3-g4-h5 is one diagonal. g8 is not on that diagonal.
-
-For a double check with Queen and Knight:
-White Queen on d1, White Knight on e2. Black King on g4.
-The Queen on d1 attacks g4 along d1-e2-f3-g4 diagonal. The Knight on e2 blocks. Move the Knight to f3: Nf3 is check from Knight. The Queen on d1 also attacks g4 through e2(now empty), f3(now occupied by Knight)... wait, the Knight on f3 blocks the Queen again.
-
-Move Knight to e3: Ne3 checks d5, f5, g4, g2, f1, d1, c2, c4. g4 IS attacked from e3! And the Queen on d1 attacks g4 through e2, f3. e3 is not on the d1-g4 diagonal. So moving Ne3 reveals the Queen's attack on g4? d1 to g4: e2, f3, g4. e3 is not on this diagonal. The Knight was on e2. After Ne3, e2 is empty. The Queen on d1 attacks g4 through e2, f3. g4 is attacked by the Queen! And the Knight on e3 attacks g4. Double check! Yes!
-
-**Diagram 3 (corrected):** White Queen on d1, White Knight on e2. Black King on g4.
-*Solution: 1.Ne3+! Double check. The Knight on e3 checks g4, and the Queen on d1 reveals her attack on g4 through the now-empty e2 square. The King must move — no blocking possible.*
+**Diagram 3:** White Queen on d1, White Knight on f3. Black King on g4, Black Rook on h8.
+*Solution: 1.Ne5!! Double check — the Queen on d1 attacks g4 along the reopened d1-e2-f3-g4 line, and the Knight from e5 checks g4 too. The King must move — no block or capture can answer two checks at once.*
 
 **Diagram 4:** White Rook on a1, White Bishop on b2. Black King on g7, Black Knight on c6.
-*No discovered attack — the Bishop on b2 and Rook on a1 are not on the same line as the King or Knight in a way that moving one reveals an attack from the other.*
+*No discovered attack — the Bishop on b2 already attacks the King on g7 along the open long diagonal (that is a plain check, not a discovery), and nothing stands between the Rook on a1 and any target on the a-file. Moving one piece uncovers nothing from the other.*
 
 [Student checklist:]
 - [ ] I identified the blocker and hidden attacker in Diagram 1
