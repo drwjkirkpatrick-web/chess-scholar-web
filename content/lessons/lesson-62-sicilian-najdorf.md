@@ -175,10 +175,10 @@ The move ...a6 is the Najdorf's signature. It does three things at once:
 2. **Prepares ...b5** — Black can expand on the queenside, gaining space and creating counterplay.
 3. **Keeps options open** — Black has not committed the e-pawn to e6 or e5 yet.
 
-```
+
 After 5...a6:
-White: Nb5 is impossible.
-Black: The b5 square is controlled; ...b5 is possible next.
+White: 
+Black: 
 ```
 
 **Key teaching point:** In the Najdorf, patience is a weapon. Black waits for White to reveal their plan, then reacts accordingly.

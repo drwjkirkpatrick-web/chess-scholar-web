@@ -84,23 +84,15 @@ Common plans:
 
 Once you have a plan, find the specific move that starts it. Do not play the plan in your head — play it on the board one move at a time.
 
+**Example Position:**
 ```
-Example Position:
-White: Kg1, Qd1, Ra1, Rf1, Bc1, Be2, Nb1, Nd4
-Pawns: a2, b2, c2, d3, e4, f2, g2, h2
-
-Black: Kg8, Qd8, Ra8, Rf8, Bc8, Be7, Nb8, Nd7
-Pawns: a7, b7, c7, d6, e7, f7, g7, h7
-
-Evaluation:
-- White has more space (e4 vs e7)
-- White has better development (knight on d4 vs d7)
-- Black's d6 pawn is slightly weak
-- Both kings are safe for now
-
-Plan for White: Pressure d6, prepare e4-e5 break to open the center
-First move: Re1 (prepares e5 and supports the center)
+White: Kg1, Qd1, Ra1, Rf1, Bc1, Be2, Nb1, Nd4, pawns on a2, b2, c2, d3, e4, f2, g2, h2
+Black: Kg8, Qd8, Ra8, Rf8, Bc8, Be7, Nb8, Nd7, pawns on a7, b7, c7, d6, f7, g7, h7
 ```
+
+FEN: `rnbq1rk1/pppnbppp/3p4/8/3N4/3P4/PPP1BPPP/RNBQ1RK1 w - - 0 1`
+*Evaluation: White has more space (e4 vs e7); better development (knight on d4 vs d7); Black's d6 pawn is slightly weak; both kings are safe for now.*
+*Plan for White: pressure d6, prepare the e4-e5 break to open the center. First move: Re1 (prepares e5 and supports the center).*
 
 **Key teaching point:** A plan does not need to be perfect. It needs to be clear. Even a plan that is only 60% correct gives your moves purpose, and purposeful moves create pressure.
 
@@ -109,12 +101,11 @@ First move: Re1 (prepares e5 and supports the center)
 Set up the following position and build a plan together:
 
 ```
-White: Kg1, Qd2, Ra1, Rf1, Bc1, Bg2, Ne2, Nf3
-Pawns: a2, b2, c2, d4, e5, f2, g2, h2
-
-Black: Kg8, Qd8, Ra8, Rf8, Bc8, Bg7, Ne8, Nf6
-Pawns: a7, b7, c7, d5, e6, f7, g7, h7
+White: Kg1, Qd2, Ra1, Rf1, Bc1, Bg2, Ne2, Nf3, pawns on a2, b2, c2, d4, e5, f2, h2
+Black: Kg8, Qd8, Ra8, Rf8, Bc8, Bg7, Ne8, Nf6, pawns on a7, b7, c7, d5, e6, f7, h7
 ```
+
+FEN: `r1bqnrk1/ppp2p1p/4p3/3pP3/3P4/5N2/PPPQPNBP/R1B2RK1 w - - 0 1`
 
 [Checklist for students:]
 - [ ] I evaluated space (White has more — e5 pawn vs e6)

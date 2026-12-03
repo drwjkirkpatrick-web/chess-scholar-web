@@ -79,10 +79,10 @@ A knight can jump to any color, but it is short-ranged. In open positions, the b
 3. They defend each other while attacking
 4. They do not block friendly pawns on their color
 
-```
+
 Open position favors bishops:
-White: Bishops on c4 and g5, pawns on a2, b2, c2, d3, e4, f2, g2, h2
-Black: Knights on d7 and f6, pawns on a7, b7, c7, d6, e7, f7, g7, h7
+White: Bc4, pawns on a2, b2, c2, d3, e4, f2, g2, h2
+Black: Nd7, pawns on a7, b7, c7, d6, e7, f7, g7, h7
 
 The bishops command the board from a distance.
 The knights struggle to find good squares.
@@ -101,7 +101,7 @@ The knights struggle to find good squares.
 
 Set up the following position and analyze together:
 
-```
+
 White: Ke1, Qd1, Ra1, Rh1, Bc4, Bg5, Nb1, Ng1
 Pawns: a2, b2, c2, d3, e4, f2, g2, h2
 

@@ -81,10 +81,9 @@ German for "attitude" or "set," this is the tendency to use a familiar solution 
 
 Example from psychology research:
 
+*Position: White to move. Most players immediately look for checks. But the winning move is a quiet prophylactic move that prevents Black's counterplay.*
 ```
-Position: White to move. Most players immediately look for checks.
-But the winning move is a quiet prophylactic move that prevents Black's counterplay.
-FEN: r1bq1rk1/ppp2ppp/2n1pn2/1B1p4/3P1b2/2P2N2/PP1N1PPP/R2Q1RK1 w - - 0 1
+FEN: `r1bq1rk1/ppp2ppp/2n1pn2/1B1p4/3P1b2/2P2N2/PP1N1PPP/R2Q1RK1 w - - 0 1`
 ```
 
 **Key teaching point:** *Your mind is a piece on the board. If you don't manage it, it will manage you — and it is not a good player.*
@@ -99,9 +98,9 @@ Students play a 5-minute game. At move 10, the teacher announces that White (ran
 **Exercise 2 — Overconfidence Trap:**
 Show a winning position. Ask students to find "the fastest win." Many will choose a flashy sacrifice that backfires instead of the simple technical win.
 
-```
-White: Kg1, Qg4, Re1, Be3, Nf3, pawns a2,b2,c2,d4,e5,f2,g2,h2
-Black: Kg8, Qd7, Re8, Be7, Nf6, pawns a7,b7,c7,d6,e6,f7,g7,h7
+
+White: Kg1, Qg4, Re1, Be3, Nf3, pawns on a2, b2, c2, d4, e5, f2, g2, h2
+Black: Kg8, Qd7, Re8, Be7, Nf6, pawns on a7, b7, c7, d6, e6, f7, g7, h7
 
 Trap: 1.Qxg7+?? Kxg7 (White has no follow-up)
 Correct: 1.e6! wins material and opens lines.

@@ -104,17 +104,17 @@ If Black plays ...Nd7, White has traded a prisoner for a free piece
 
 Set up the following positions and classify each bishop:
 
+**Position 1 — French Defense (White side):**
 ```
-Position 1 — French Defense (White side):
-White: Ke1, Qd1, Ra1, Rh1, Bc1, Bf1, Nb1, Ng1
-Pawns: a2, b2, c2, d4, e5, f2, g2, h2
-Bishops: Bc1 is BAD (behind d4-e5 chain), Bf1 could become good if e6 pawn break
+White: Ke1, Qd1, Ra1, Rh1, Bc1, Bf1, Nb1, Ng1, pawns on a2, b2, c2, d4, e5, f2, g2, h2
+```
+*Bc1 is BAD (behind the d4-e5 chain); Bf1 could become good if the e6 pawn break opens its diagonal.*
 
-Position 2 — Sicilian Dragon (Black side):
-Black: Ke8, Qd8, Ra8, Rh8, Bc8, Bg7, Nb8, Nf6
-Pawns: a7, b7, c7, d6, e7, f7, g6, h7
-Bishops: Bg7 is GOOD (fianchettoed, open long diagonal), Bc8 is okay but cramped
+**Position 2 — Sicilian Dragon (Black side):**
 ```
+Black: Ke8, Qd8, Ra8, Rh8, Bc8, Bg7, Nb8, Nf6, pawns on a7, b7, c7, d6, e7, f7, g6, h7
+```
+*Bg7 is GOOD (fianchettoed, open long diagonal); Bc8 is okay but cramped.*
 
 [Checklist for students:]
 - [ ] I identified which pawn chain blocks each bishop

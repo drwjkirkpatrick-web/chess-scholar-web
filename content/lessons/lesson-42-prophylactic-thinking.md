@@ -74,12 +74,11 @@ Teach the three-step prophylactic method:
 
 Example position — Petrosian-style prophylaxis:
 
-```
-White: Kg1, Qd2, Re1, Be3, Nf3, Bg2, pawns a2,b2,c2,d4,e4,f2,g3,h2
-Black: Kg8, Qd8, Re8, Be7, Nf6, Bb7, pawns a7,b7,c6,d5,e6,f7,g7,h7
 
-Key move: a2-a4 (stopping ...b5, which would undermine White's c4-pawn and activate the Bb7)
+White: Kg1, Qd2, Re1, Be3, Nf3, Bg2, pawns on a2, b2, c2, d4, e4, f2, g3, h2
+Black: Kg8, Qd8, Re8, Be7, Nf6, Bb7, pawns on a7, c6, d5, e6, f7, g7, h7
 ```
+*Key move: a2-a4 (stopping ...b5, which would undermine White's c4-pawn and activate the Bb7). Note: Black's b-file has no pawn — the Bishop makes its home on b7.*
 
 This move does not attack, but it takes away Black's counterplay for the next 10 moves.
 

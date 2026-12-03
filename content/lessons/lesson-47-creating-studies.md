@@ -53,10 +53,10 @@ By the end of this lesson, the learner should be able to:
 
 **Hook:** Show the famous "Excelsior" problem by Sam Loyd (mate in 5, White to move). Ask: "What makes this a work of art, not just a puzzle?"
 
-```
+
 Loyd's Excelsior (simplified idea):
-White: Ke1, Qh5, pawns a2,b2,c2,d4,e2,f2,g2,h2
-Black: Ke8, Qd8, pawns a7,b7,c7,d7,e7,f7,g7,h7
+White: Ke1, Qh5, pawns on a2, b2, c2, d4, e2, f2, g2, h2
+Black: Ke8, Qd8, pawns on a7, b7, c7, d7, e7, f7, g7, h7
 Theme: A pawn advances from its starting square to promotion and delivers checkmate.
 ```
 
@@ -89,13 +89,13 @@ Teach the difference between:
 
 Example composition process:
 
-```
+
 Theme: Back-rank mate with a Queen sacrifice decoy.
 
 Step 1 — Key idea: Black's King is on g8, and the back rank is guarded by the Rook on f8.
 Step 2 — Key position:
-White: King on g1, Queen on b4, Rook on e1, Bishop on a4, pawns on f2, g2, h2
-Black: King on g8, Rook on f8, pawns on f7, g7, h7
+White: Kg1, Qb4, Re1, Ba4, pawns on f2, g2, h2
+Black: Kg8, Rf8, pawns on f7, g7, h7
 Step 3 — Solution: 1.Qxf8+! Kxf8 (the Queen is unprotected, so the King must take — and is decoyed onto the back rank) 2.Re8# (the Rook mates along the 8th rank, protected by the Bishop on a4).
 Step 4 — Test: Is there another key? 1.Re8+ fails at once to Rxe8 — the guard rook takes it. Only the sacrifice removes the guard.
 ```

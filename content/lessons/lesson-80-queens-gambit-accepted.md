@@ -62,11 +62,11 @@ The Queen's Gambit Accepted (1.d4 d5 2.c4 dxc4) is one of the oldest replies to 
 ### Key Position Diagram (The QGA Tabiya)
 After **1.d4 d5 2.c4 dxc4 3.Nf3 Nf6 4.e3 e6 5.Bxc4 c5 6.O-O a6 7.Bb3 Nc6**, we reach the main line QGA tabiya:
 
-```
-White: King on g1, Queen on d1, Rooks on a1/f1, Knights on f3/c3,
-       Bishops on c1/b3, pawns on a2/b2/c3/d4/e3/f2/g2/h2.
-Black: King on e8, Queen on d8, Rooks on a8/h8, Knights on c6/f6,
-       Bishops on c8/f8, pawns on a6/b7/c5/e6/f7/g7/h7.
+
+White: Kg1, Qd1, Ra1, Rf1, Nf3, Nc3, Bc1, Bb3, pawns on a2, b2, c3, d4, e3, f2, g2, h2
+
+Black: Ke8, Qd8, Ra8, Rh8, Nc6, Nf6, Bc8, Bf8, pawns on a6, b7, c5, e6, f7, g7, h7
+
 ```
 
 **What makes this position special:** Black has accepted the gambit and now has an extra pawn — but it's on c5, not c4. Wait: Black actually returned the pawn with ...c5! This is the key idea of the QGA. Black takes the pawn on c4, holds it for a few moves, and then returns it with ...c5 to open lines and complete development. White has better development; Black has a flexible pawn structure. The position is roughly equal but full of life.

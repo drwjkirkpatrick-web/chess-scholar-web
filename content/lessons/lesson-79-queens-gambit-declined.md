@@ -62,11 +62,11 @@ The Queen's Gambit (1.d4 d5 2.c4) is one of the oldest openings in chess. When W
 ### Key Position Diagram (The QGD Tabiya)
 After **1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.Bg5 Be7 5.e3 O-O 6.Nf3 Nbd7 7.Rc1 c6**, we reach the main line Orthodox QGD tabiya:
 
-```
-White: King on e1, Queen on d1, Rooks on c1/h1, Knights on c3/f3,
-       Bishops on c1/g5, pawns on a2/b2/c4/d4/e3/f2/g2/h2.
-Black: King on g8, Queen on d8, Rooks on a8/f8, Knights on d7/f6,
-       Bishops on c8/e7, pawns on a7/b7/c6/d5/e6/f7/g7/h7.
+
+White: Ke1, Qd1, Rc1, Rh1, Nc3, Nf3, Bc1, Bg5, pawns on a2, b2, c4, d4, e3, f2, g2, h2
+
+Black: Kg8, Qd8, Ra8, Rf8, Nd7, Nf6, Bc8, Be7, pawns on a7, b7, c6, d5, e6, f7, g7, h7
+
 ```
 
 **What makes this position special:** White has a space advantage and controls more of the center, but Black's position is rock-solid. The pawn on c6 supports d5 and prevents White from playing Nb5. Black's bishop on e7 guards the kingside, and the knight on d7 supports ...e5 or ...c5 breaks. The position is a strategic battlefield — there are no weak pawns to attack, so the fight is over squares, files, and piece activity.

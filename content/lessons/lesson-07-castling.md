@@ -170,9 +170,9 @@ White King e1 (already moved to e2 and back to e1 — counts as moved!), White R
 
 **Challenge:** Set up a position where White CAN castle king-side. Then change ONE thing to make it illegal. Then change it back. Repeat for queen-side. Can you create a position where BOTH king-side and queen-side are illegal for different reasons?
 
-```
+
 Starting position for challenge:
-White: King e1, Rooks a1 and h1, other pieces in standard starting positions.
+White: Ke1, Ra1
 Black: Standard starting position.
 ```
 

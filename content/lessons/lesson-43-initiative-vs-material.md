@@ -73,8 +73,8 @@ The "compensation formula" is not arithmetic — it is judgment. Use the engine 
 ```
 Tal vs Botvinnik, 1960 World Championship, Game 6
 Position after 16.Nxh7: White has sacrificed a Knight on h7
-FEN: r2q1rk1/pp1n1pp1/2p1p2p/3pP1B1/3P2Q1/2P5/P4PPP/1R3RK1 b - - 0 16
 ```
+FEN: `r2q1rk1/pp1n1pp1/2p1p2p/3pP1B1/3P2Q1/2P5/P4PPP/1R3RK1 b - - 0 16`
 
 Engine evaluation: roughly equal, but Black's king is permanently weakened. White has compensation in the form of:
 - Exposed black king (no safe shelter)
@@ -87,8 +87,8 @@ Contrast with a bad sacrifice:
 ```
 Bad sacrifice example:
 White plays Bxh7+ without follow-up. Black plays Kxh7, White has no threats.
-FEN: r1bq1rk1/pppp1pp1/2n2n1p/4p3/2B1P3/3P1N2/PPP2PPP/R1BQ1RK1 w - - 0 1
 ```
+FEN: `r1bq1rk1/pppp1pp1/2n2n1p/4p3/2B1P3/3P1N2/PPP2PPP/R1BQ1RK1 w - - 0 1`
 
 **Key teaching point:** *A sacrifice is only as good as the threats that follow it. The Queen doesn't ask "Can I be sacrificed?" She asks "If I leave, what takes my place?"*
 

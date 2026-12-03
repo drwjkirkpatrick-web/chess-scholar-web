@@ -53,12 +53,13 @@ By the end of this lesson, the learner should be able to:
 
 **Hook:** Set a clock for 3 minutes and give students a winning position with 5 moves to make. Count how many blunder the win under pressure.
 
-```
+
 Simple winning position:
-White: Ke1, Qd5, Rf1, pawns a2,b2,c2,d4,e4,f2,g2,h2
-Black: Ke8, Qe7, Rf8, pawns a7,b7,c7,d6,e6,f7,g7,h7
-White to move. Mate in 3 exists. You have 3 minutes.
 ```
+White: Ke1, Qd5, Rf1, pawns on a2, b2, c2, d4, e4, f2, g2, h2
+Black: Ke8, Qe7, Rf8, pawns on a7, b7, c7, d6, e6, f7, g7, h7
+```
+*White to move. Mate in 3 exists. You have 3 minutes.*
 
 - *What happened to your quality of moves as time ran low?* — *Moves became more rushed and less accurate.*
 - *Did you stop to check for opponent threats?* — *In time trouble, it's easy to play "hope chess" — making a move and hoping it works.*
@@ -96,10 +97,10 @@ Students play a series of micro-games with decreasing time controls:
 
 After each game, review with the clock visible: When did you use the most time? Was it worth it?
 
-```
+
 Sample position for Game 2 review (tactical decision):
-White: Kg1, Qd2, Re1, Be3, Nf3, Bc4, pawns a2,b2,c3,d4,e4,f2,g2,h2
-Black: Kg8, Qd8, Re8, Be7, Nf6, Bb7, pawns a7,b7,c6,d5,e6,f7,g7,h7
+White: Kg1, Qd2, Re1, Be3, Nf3, Bc4, pawns on a2, b2, c3, d4, e4, f2, g2, h2
+Black: Kg8, Qd8, Re8, Be7, Nf6, Bb7, pawns on a7, c6, d5, e6, f7, g7, h7
 ```
 
 [Checklist for students:]

@@ -64,11 +64,11 @@ The Legal Trap is one of the oldest and most famous opening traps, arising from 
 
 After **1.e4 e5 2.Nf3 Nc6 3.Bc4 d6 4.Nc3 Bg4 5.h3 Bh5 6.Nxe5?? Bxd1 7.Bxf7+ Ke7 8.Nd5#**, White is checkmated despite being a queen ahead!
 
-```
-White: King on e1, Rooks on a1/h1, Knights on c3/d5,
-       Bishops on c1/f7, pawns on a2/b2/c2/d2/e4/f2/g2/h3.
-Black: King on e7, Queen on d1 (captured!), Rooks on a8/h8, Knights on b8/c6,
-       Bishops on c8/e8, pawns on a7/b7/c7/d6/e5/f7/g7/h7.
+
+White: Ke1, Ra1, Rh1, Nc3, Nd5, Bc1, Bf7, pawns on a2, b2, c2, d2, e4, f2, g2, h3
+
+Black: Ke7, Qd1, Ra8, Rh8, Nb8, Nc6, Bc8, Be8, pawns on a7, b7, c7, d6, e5, f7, g7, h7
+
 ```
 
 **What makes this position special:** White took the queen on d1, believing it was a free piece. But Black's bishop on c8 and knight on c6 create a devastating mating attack. The Legal Trap teaches us that greed in the opening is often punished by development and activity. The queen is not always the most valuable thing on the board.
