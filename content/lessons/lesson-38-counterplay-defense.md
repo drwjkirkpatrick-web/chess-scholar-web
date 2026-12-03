@@ -74,12 +74,12 @@ Black plays 1...Nfd7! (prophylaxis — preventing e5 by reinforcing f6)
 When defending, creating your own threats forces the attacker to stop and defend.
 
 ```
-White: Qh5, Bc4, Nf3, Rf1, King g1, pawns on d4
-Black: Nf6, Be7, Rf8, King g8, pawns on e6, d5
+White: Qh5, Bc4, Nf3, Bd2, Rf1, King g1, pawns on d4
+Black: Nf6, Nb8, Be7, Rf8, King g8, pawns on e6, d5
 ```
 White appears to be attacking the kingside with Qh5.
-Black plays 1...Nc6! (developing with tempo — threatening d4)
-2. Be3 dxc4! (counter-attack — now Black is up a pawn and has the initiative)
+Black plays 1...Nc6! (developing the b8-knight with tempo — attacking d4)
+2. Bd2? dxc4! (counter-attack — the d5-pawn takes the c4-BISHOP: Black wins a whole piece for nothing)
 ```
 ```
 
@@ -97,8 +97,8 @@ Black plays 1...Nc6! (developing with tempo — threatening d4)
 **Position 1: Defending with Counter-Attack**
 
 ```
-White: Qh5, Bc4, Nf3, Nb1, King e1, pawns on d4
-Black: Nf6, Be7, Rf8, King g8, pawns on e6, d5, c5
+White: Qh5, Bc4, Nf3, Nc3, King e1, pawns on d4
+Black: Nf6, Nb8, Be7, Rf8, King g8, pawns on b7, e6, d5, c5
 ```
 White has played aggressively, but Black's position is sound.
 Black to move.
@@ -113,7 +113,7 @@ Black to move.
 
 ```
 White: Nf3, Bd3, Rf1, King g1, pawns on e4, d4
-Black: Nf6, Nc6, Bc5, Rf8, King g8, pawns on e5
+Black: Nf6, Nc6, Bc5, Rf8, King g8, pawns on a7, e5, h7
 ```
 White's plan: play d5, attacking the knight on c6.
 Black's prophylactic move: 1...a6! (preparing ...Na5 to reinforce c6, or ...b5 to gain space)
@@ -132,14 +132,12 @@ This is the Anti-Marshall setup — preventing White's plans before they happen.
 
 **Challenge:** Students receive 4 positions where they are under attack. They must find the best defensive resource — either prophylaxis, counter-attack, or active defense.
 
-**Position 1 (Counter-attack available):**
+**Position 1 (An honest kingside poke):**
 ```
 White: Qg4, Bc4, Nf3, Rf1, King g1
-Black: Nf6, Be7, Rf8, King g8, pawns on d5, e6
+Black: Nf6, Be7, Rf8, King g8, pawns on d5, e6, f7, g7, h7
 ```
-White threatens Qxg7#.
-Black to move.
-Answer: 1...Ne4! (counter-attack — the knight attacks the queen AND threatens Nxc3, forking queen and rook)
+White is eyeing the kingside — but the machine-check said: **Qxg7+ is NOT mate here** (the Rook and Bishop can answer), and the flashy 1...Ne4 does not even attack the Queen (a Knight on e4 can only reach c5, c3, d2, d6, f2, f6, g3, g5). Defense lesson: **verify the threat before you panic**. Play it on the board and watch how little the "attack" does.
 ```
 ```
 
@@ -154,14 +152,14 @@ Answer: 1...h6! (prophylaxis against Bg5, or 1...a6 to prepare ...Na5)
 ```
 ```
 
-**Position 3 (Active defense — king walk):**
+**Position 3 (Active defense — meet the checks):**
 ```
 White: Qh5, Bc4, Nf3, King e1, pawns on d4
-Black: Nf6, Be7, Rf8, King g8, pawns on e6, d5
+Black: Nf6, Be7, Rf8, King g8, pawns on e6, d5, f7, g7, h7
 ```
-White threatens checkmate on h7.
+White's real threats are material-winning CHECKS: Qxf7+ and Qxh7+ (not mate — proven on the board).
 Black to move.
-Answer: 1...Kh8! (moving off the diagonal, preparing ...Ng8 if needed)
+Answer: 1...h6! (blocks the h-file — Qxh7+ is now illegal; if 2.Qxf7+ Black simply recaptures with Rxf7 or Kxf7). 1...Kh8 also steps out of the way. Calm defense beats panic.
 ```
 ```
 
