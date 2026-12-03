@@ -151,17 +151,22 @@ It is possible to prepare too much. Some players memorize 20 moves of theory but
 ## Famous Game PGN
 
 ```pgn
-[Event "World Championship Match"]
-[Site "London"]
-[Date "2000.??.??"]
+[Event "Classical World Chess Championship"]
+[Site "London ENG"]
+[Date "2000.10.08"]
 [Round "1"]
 [White "Kasparov, Garry"]
 [Black "Kramnik, Vladimir"]
 [Result "1/2-1/2"]
 
-1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O Nxe4 5. d4 Nd6 6. Bxc6 dxc6 7. dxe5 Nf5 8. Qxd8+ Kxd8 9. Nc3 Ke8 10. h3 Be7 11. Bg5 Be6 12. Rad1 Bd5 13. Nxd5 cxd5 14. Rxd5 Rd8 15. Rxd8+ Kxd8 16. Rd1+ Ke8 17. Bxe7 Kxe7 18. Nd4 Nxd4 19. Rxd4 Rd8 20. Rxd8 Kxd8 21. Kf1 Ke7 22. Ke2 Ke6 23. Ke3 c5 24. c4 a6 25. a4 b6 26. b3 Ke7 27. g3 Ke6 28. Kf4 h6 29. h4 g6 30. Kg4 Ke7 31. Kf4 Ke6 32. Kg4 Ke7 33. Kf4 Ke6 34. Kg4
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O Nxe4 5. d4 Nd6 6. Bxc6 dxc6
+7. dxe5 Nf5 8. Qxd8+ Kxd8 9. Nc3 Bd7 10. b3 h6 11. Bb2 Kc8 12. h3 b6
+13. Rad1 Ne7 14. Ne2 Ng6 15. Ne1 h5 16. Nd3 c5 17. c4 a5 18. a4 h4
+19. Nc3 Be6 20. Nd5 Kb7 21. Ne3 Rh5 22. Bc3 Re8 23. Rd2 Kc8 24. f4
+Ne7 25. Nf2 Nf5 1/2-1/2
 ```
 
+**Provenance:** this is the authentic game score — Kasparov–Kramnik, Classical World Championship, London, game 1 (08.10.2000). The fenced diagram above is exactly the position after 8...Kxd8 (both queens gone — the Berlin endgame Kramnik had prepared). The draw after only 25 moves is the whole story: Kasparov, pressing with extra space and the better endgame structure, could not break Kramnik's wall.
 ---
 
 ## Practice Drills
