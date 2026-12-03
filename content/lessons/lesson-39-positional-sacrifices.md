@@ -59,13 +59,14 @@ Explain: *Today we study positional sacrifices — not the flashy checkmates, bu
 **1. The Exchange Sacrifice (Rook for Knight or Bishop)**
 
 ```
-White: Ra1, Nf3, Bg5, Qd2, pawns on e4, d4, c3, f2, g2, h2
-Black: Ra8, Nf6, Be7, Qd7, pawns on e5, d5, c6, f7, g7, h7
-
+White: Ra1, Nf3, Bg5, Qd2, King e1, pawns on e4, d4, c3, f2, g2, h2
+Black: Ra8, Nf6, Be7, Qd7, King e8, pawns on e5, d5, c6, f7, g7, h7
+```
 White plays 1. Rfd1! (preparing)
 Black plays 1...Rfd8
 White plays 2. Rxd5! (exchange sacrifice)
 2...cxd5 3. e5! (now White has initiative, open lines, and attack)
+```
 ```
 
 **Why it works:** The rook on d5 was passive; after the sacrifice, White's pieces become super-active. Black's doubled pawns on d5 are weak, and White has lasting compensation.
@@ -73,21 +74,23 @@ White plays 2. Rxd5! (exchange sacrifice)
 **2. Pawn Sacrifices for Initiative**
 
 ```
-White: e4, d4, Nf3, Bc4, O-O
-Black: e5, Nf6, Nc6, Bc5, O-O
-
+White: Nf3, Bc4, Rf1, King g1, pawns on e4, d4
+Black: Nf6, Nc6, Bc5, Rf8, King g8, pawns on e5
+```
 1. d4 exd4 2. c3! (the Danish Gambit — sacrificing pawns for rapid development)
 2...dxc3 3. Bc4 cxb2 4. Bxb2 (White has two bishops, open lines, and rapid development)
+```
 ```
 
 **3. Piece Sacrifices for Pawn Structure**
 
 ```
-White: Nf3, Bg5, e4, d4
-Black: Nf6, e6, Be7, O-O
-
+White: Nf3, Bg5, King e1, pawns on e4, d4
+Black: Nf6, Be7, Rf8, King g8, pawns on e6
+```
 White plays 1. e5! Nd5 2. Bxe7 Qxe7 3. Nbd2! (preparing Nc4, Nxd5, c4)
 White has given up the bishop pair but gained space and a target on d5.
+```
 ```
 
 **Key teaching point:** Positional sacrifices create "compensation" — lasting advantages that make up for lost material. Common forms of compensation: initiative, space, weakened enemy pawns, open lines, better piece activity, or a vulnerable king.
@@ -102,30 +105,30 @@ White has given up the bishop pair but gained space and a target on d5.
 **Position 1: Exchange Sacrifice**
 
 ```
-White: Ra1, Nf3, Bc4, Qd2, O-O, pawns on e4, d4, c3, f2, g2, h2
-Black: Ra8, Nf6, Bc5, Qd7, O-O, pawns on e5, d5, c6, f7, g7, h7
-
+White: Ra1, Nf3, Bc4, Qd2, Rf1, King g1, pawns on e4, d4, c3, f2, g2, h2
+Black: Ra8, Nf6, Bc5, Qd7, Rf8, King g8, pawns on e5, d5, c6, f7, g7, h7
+```
 White considers 1. Rxd5! cxd5 2. e5 Ne8 3. Nxd5 (attacking f6 and c7)
-
 Compensation analysis:
 - White has a strong knight on d5
 - Black has doubled, isolated pawns
 - White has open c- and e-files
 - Black's pieces are passive
 ```
+```
 
 **Position 2: Pawn Sacrifice for Initiative**
 
 ```
-White: e4, Nf3, Bc4, d3, O-O
-Black: e5, Nc6, Bc5, Nf6, O-O
-
+White: Nf3, Bc4, Rf1, King g1, pawns on e4, d3
+Black: Nc6, Bc5, Nf6, Rf8, King g8, pawns on e5
+```
 White considers 1. d4! exd4 2. Nxd4 Nxd4 3. Qxd4 (White has the center, better pieces, and Black must play passively)
-
 Compensation analysis:
 - White controls the center
 - Black's pieces are not well-coordinated
 - White has attacking chances on the kingside
+```
 ```
 
 **Key teaching point:** To evaluate a sacrifice, count the compensation, not just the material. Ask: "What do I gain? Space? Time? Weaknesses to attack? Better pieces?" If the answer is clear and lasting, the sacrifice may be correct.
@@ -141,32 +144,32 @@ Compensation analysis:
 
 **Position 1 (Good exchange sacrifice):**
 ```
-White: Rd1, Nf3, Bg5, Qd2, e4, d4
-Black: Rd8, Nf6, Be7, Qd7, e5, d5
-
+White: Rd1, Nf3, Bg5, Qd2, King e1, pawns on e4, d4
+Black: Rd8, Nf6, Be7, Qd7, King e8, pawns on e5, d5
+```
 White plays 1. Rxd5!?
-
 Answer: Yes. After 1...cxd5 2. e5, White has strong initiative.
+```
 ```
 
 **Position 2 (Bad sacrifice — no compensation):**
 ```
-White: Bc4, Nf3, O-O, e4, d3
-Black: Be7, Nf6, O-O, e5, d5
-
+White: Bc4, Nf3, Rf1, King g1, pawns on e4, d3
+Black: Be7, Nf6, Rf8, King g8, pawns on e5, d5
+```
 White plays 1. Nxe5? Nxe5 2. d4
-
 Answer: No. Black simply recaptures and has an extra piece with no weaknesses.
+```
 ```
 
 **Position 3 (Pawn sacrifice for initiative — good):**
 ```
-White: e4, d4, Nf3, Bc4, O-O
-Black: e5, Nf6, Nc6, Bc5, O-O
-
+White: Nf3, Bc4, Rf1, King g1, pawns on e4, d4
+Black: Nf6, Nc6, Bc5, Rf8, King g8, pawns on e5
+```
 White plays 1. dxe5 Nxe5 2. Nxe5 Bxd1 3. Bxf7+ Ke7 4. Bg5+ (perpetual check)
-
 Answer: Yes — White has drawn by force, which is better than losing.
+```
 ```
 
 ||| Position | Success Metric |

@@ -61,9 +61,9 @@ Explain: *Today we learn the transition to endgame — the art of trading pieces
 When you have a material advantage or a better position, trading pieces simplifies the game and removes counter-play.
 
 ```
-White: Qd1, Rf1, Bc4, Nf3, O-O, pawns on e4, d4, c3, f2, g2, h2
-Black: Qd8, Ra8, Be7, Nf6, O-O, pawns on e5, d5, c6, f7, g7, h7
-
+White: Qd1, Rf1, Bc4, Nf3, King g1, pawns on e4, d4, c3, f2, g2, h2
+Black: Qd8, Ra8, Be7, Nf6, Rf8, King g8, pawns on e5, d5, c6, f7, g7, h7
+```
 White is slightly better (more space, better development).
 White plays 1. exd5! cxd5 2. Bb3! (preparing to trade bishops)
 2...Be6 3. Bxe6 fxe6 (now Black has weak pawns on e6 and d5)
@@ -71,17 +71,19 @@ White plays 1. exd5! cxd5 2. Bb3! (preparing to trade bishops)
 4...Qd7 5. Qe5! (forcing trades)
 5...Qe8 6. Qxe8 Rxe8 7. Rfe1 (White has a winning endgame)
 ```
+```
 
 **The Principle: Keep Pieces When Behind**
 
 When you are behind, keep pieces on the board. Complicated middlegames give you chances to create counter-play.
 
 ```
+Black: Qd8, Rf8, Bc8, Nf6, King e8, pawns on e6, d5, c6, f7, g7, h7
+White: Qd1, Rf1, Be2, Nf3, King e1, pawns on e4, d4, c3, f2, g2, h2
+```
 Black to move, down a pawn:
-Black: Qd8, Rf8, Bc8, Nf6, pawns on e6, d5, c6, f7, g7, h7
-White: Qd1, Rf1, Be2, Nf3, pawns on e4, d4, c3, f2, g2, h2
-
 Black should NOT trade queens. Instead: 1...Qb6! (keeping tension, attacking b2 and d4)
+```
 ```
 
 **Which Pieces to Trade, Which to Keep:**
@@ -103,29 +105,28 @@ Black should NOT trade queens. Instead: 1...Qb6! (keeping tension, attacking b2 
 **Position 1: Trade or Keep?**
 
 ```
-White: Qd2, Rf1, Be2, Nf3, O-O, pawns on e4, d4, c3, f2, g2, h2
-Black: Qd8, Ra8, Be7, Nf6, O-O, pawns on e5, d5, c6, f7, g7, h7
-
+White: Qd2, Rf1, Be2, Nf3, King g1, pawns on e4, d4, c3, f2, g2, h2
+Black: Qd8, Ra8, Be7, Nf6, Rf8, King g8, pawns on e5, d5, c6, f7, g7, h7
+```
 White has a slight space advantage. Black's d5 pawn is isolated.
 White to move.
-
 Option A: 1. exd5 cxd5 2. dxe5 Nxe5 3. Nxe5 Qxe5 (trades, but Black's position is solid)
 Option B: 1. Rad1! (keeping tension, preparing to pressure d5)
-
 Answer: Option B. White's advantage is positional, not material. Trading now releases the tension and lets Black equalize.
+```
 ```
 
 **Position 2: Simplify to Win**
 
 ```
-White: Qc2, Rf1, Bg5, Nf3, O-O, pawns on e4, d4, c3, f2, g2, h2
-Black: Qd8, Ra8, Be7, Nf6, O-O, pawns on e5, d5, c6, f7, g7, h7
-
+White: Qc2, Rf1, Bg5, Nf3, King g1, pawns on e4, d4, c3, f2, g2, h2
+Black: Qd8, Ra8, Be7, Nf6, Rf8, King g8, pawns on e5, d5, c6, f7, g7, h7
+```
 White is up a pawn (extra pawn on c3 is actually a passer after dxc5).
 White to move.
-
 1. dxe5! Nxe5 2. Nxe5 Qxe5 3. Qxe5 (trading into a winning endgame)
 3...dxe4 4. Qxe4 (White is up a pawn in a simple endgame)
+```
 ```
 
 **Key teaching point:** The decision to trade depends on the type of advantage. Material advantage → trade. Positional advantage → keep tension. The art is recognizing which one you have.
@@ -141,32 +142,32 @@ White to move.
 
 **Position 1 (Material up — trade):**
 ```
-White: Qd1, Rf1, Be2, Nf3, O-O, pawns on e4, d4, c3, f2, g2, h2
-Black: Qd8, Ra8, Be7, Nf6, O-O, pawns on e5, d6, c6, f7, g7, h7
-
+White: Qd1, Rf1, Be2, Nf3, King g1, pawns on e4, d4, c3, f2, g2, h2
+Black: Qd8, Ra8, Be7, Nf6, Rf8, King g8, pawns on e5, d6, c6, f7, g7, h7
+```
 White is up a pawn (extra c-pawn will become a passer).
-
 Answer: Trade queens and minor pieces. Reach a rook endgame up a pawn.
+```
 ```
 
 **Position 2 (Positional advantage — keep):**
 ```
-White: Qd2, Rf1, Bc4, Nf3, O-O, pawns on e4, d4, c3, f2, g2, h2
-Black: Qd8, Ra8, Be7, Nf6, O-O, pawns on e5, d5, c6, f7, g7, h7
-
+White: Qd2, Rf1, Bc4, Nf3, King g1, pawns on e4, d4, c3, f2, g2, h2
+Black: Qd8, Ra8, Be7, Nf6, Rf8, King g8, pawns on e5, d5, c6, f7, g7, h7
+```
 White has better piece activity but no material edge.
-
 Answer: Keep pieces. Don't trade into a drawish endgame. Maintain pressure.
+```
 ```
 
 **Position 3 (Bishops vs Knights — endgame choice):**
 ```
-White: Bc4, Nf3, O-O, pawns on e4, d4, f2, g2, h2
-Black: Be7, Nf6, O-O, pawns on e5, d5, c6, f7, g7, h7
-
+White: Bc4, Nf3, Rf1, King g1, pawns on e4, d4, f2, g2, h2
+Black: Be7, Nf6, Rf8, King g8, pawns on e5, d5, c6, f7, g7, h7
+```
 White wants to reach an endgame. Should White trade bishops or knights?
-
 Answer: Trade knights. Keep the bishop — it controls both wings in an open position.
+```
 ```
 
 ||| Position | Success Metric |

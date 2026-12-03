@@ -61,11 +61,12 @@ Explain: *Today we learn to defend — and to counter-attack. The King is our gu
 Prophylaxis means asking: "What does my opponent want to do?" and then preventing it.
 
 ```
-White: Nf3, Bg5, e4, d4, O-O
-Black: Nf6, e6, Be7, O-O
-
+White: Nf3, Bg5, Rf1, King g1, pawns on e4, d4
+Black: Nf6, Be7, Rf8, King g8, pawns on e6
+```
 White wants to play e5, attacking the knight.
 Black plays 1...Nfd7! (prophylaxis — preventing e5 by reinforcing f6)
+```
 ```
 
 **Counter-Attack: Meeting Threat with Threat**
@@ -73,12 +74,13 @@ Black plays 1...Nfd7! (prophylaxis — preventing e5 by reinforcing f6)
 When defending, creating your own threats forces the attacker to stop and defend.
 
 ```
-White: Qh5, Bc4, Nf3, d4, O-O
-Black: Nf6, e6, Be7, O-O, d5
-
+White: Qh5, Bc4, Nf3, Rf1, King g1, pawns on d4
+Black: Nf6, Be7, Rf8, King g8, pawns on e6, d5
+```
 White appears to be attacking the kingside with Qh5.
 Black plays 1...Nc6! (developing with tempo — threatening d4)
 2. Be3 dxc4! (counter-attack — now Black is up a pawn and has the initiative)
+```
 ```
 
 **The Principle: Don't Just Defend — Strike Back**
@@ -95,28 +97,28 @@ Black plays 1...Nc6! (developing with tempo — threatening d4)
 **Position 1: Defending with Counter-Attack**
 
 ```
-White: Qh5, Bc4, Nf3, d4, Nb1-c3
-Black: Nf6, e6, Be7, O-O, d5, c5
-
+White: Qh5, Bc4, Nf3, Nb1, King e1, pawns on d4
+Black: Nf6, Be7, Rf8, King g8, pawns on e6, d5, c5
+```
 White has played aggressively, but Black's position is sound.
 Black to move.
-
 1...cxd4! (opening the c-file for counter-play)
 2. Nxd4 Nc6! (attacking the knight and developing with tempo)
 3. Nxc6 bxc6 (now Black has open b- and c-files for rooks)
 4. Bd3 Rb8! (counter-attack — the b-file is Black's weapon)
 ```
+```
 
 **Position 2: Prophylactic Thinking**
 
 ```
-White: e4, d4, Nf3, Bd3, O-O
-Black: e5, Nf6, Nc6, Bc5, O-O
-
+White: Nf3, Bd3, Rf1, King g1, pawns on e4, d4
+Black: Nf6, Nc6, Bc5, Rf8, King g8, pawns on e5
+```
 White's plan: play d5, attacking the knight on c6.
 Black's prophylactic move: 1...a6! (preparing ...Na5 to reinforce c6, or ...b5 to gain space)
-
 This is the Anti-Marshall setup — preventing White's plans before they happen.
+```
 ```
 
 **Key teaching point:** In both examples, the defender is not just reacting — they are shaping the game. Counter-attack and prophylaxis turn defense into a weapon.
@@ -132,35 +134,35 @@ This is the Anti-Marshall setup — preventing White's plans before they happen.
 
 **Position 1 (Counter-attack available):**
 ```
-White: Qg4, Bc4, Nf3, O-O
-Black: Nf6, d5, e6, Be7, O-O
-
+White: Qg4, Bc4, Nf3, Rf1, King g1
+Black: Nf6, Be7, Rf8, King g8, pawns on d5, e6
+```
 White threatens Qxg7#.
 Black to move.
-
 Answer: 1...Ne4! (counter-attack — the knight attacks the queen AND threatens Nxc3, forking queen and rook)
+```
 ```
 
 **Position 2 (Prophylaxis needed):**
 ```
-White: e4, d4, Nf3, Bg5, c3
-Black: e5, Nf6, Nc6, Bc5, O-O
-
+White: Nf3, Bg5, King e1, pawns on e4, d4, c3
+Black: Nf6, Nc6, Bc5, Rf8, King g8, pawns on e5
+```
 White plans to play d5, then dxc6, opening the center.
 Black to move.
-
 Answer: 1...h6! (prophylaxis against Bg5, or 1...a6 to prepare ...Na5)
+```
 ```
 
 **Position 3 (Active defense — king walk):**
 ```
-White: Qh5, Bc4, Nf3, d4
-Black: Nf6, e6, Be7, O-O, d5
-
+White: Qh5, Bc4, Nf3, King e1, pawns on d4
+Black: Nf6, Be7, Rf8, King g8, pawns on e6, d5
+```
 White threatens checkmate on h7.
 Black to move.
-
 Answer: 1...Kh8! (moving off the diagonal, preparing ...Ng8 if needed)
+```
 ```
 
 ||| Position | Success Metric |
