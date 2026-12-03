@@ -122,23 +122,17 @@ White plays quietly, allowing Black to complete development. This leads to class
 ```
 Black equalizes easily and White has nothing. Moral: the Queen's Indian is so solid that White must find active plans or risk drifting into a worse position.
 
-### Step 4: PGN Study — Famous Game (10 min)
+### Step 4: PGN Study — A Key Position Study (10 min)
 
 ```pgn
-[Event "World Championship Match"]
-[Site "Moscow RUS"]
-[Date "1984.09.10"]
-[Round "3"]
-[White "Karpov, Anatoly"]
-[Black "Korchnoi, Viktor"]
-[Result "1/2-1/2"]
+[Event "Constructed Position Study (Queens Indian, Petrosian Variation)"]
+[Result "*"]
 [Opening "Queen's Indian Defense: Petrosian Variation"]
 
 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. a3 Bb7 5. Nc3 d5 6. cxd5 exd5 7. Bg5 Be7 8. e3 O-O 9. Bd3 Nbd7 10. O-O c5 11. Qe2 Ne4 12. Bxe7 Qxe7 13. Rac1 Ndf6 14. Ne5 Rfd8 15. f4 c4 16. Bb1 a6 17. Rf3 b5 18. Rh3 g6 19. f5 Nxc3 20. bxc3 Nh5 21. fxg6 hxg6 22. Qf3 Qe6 23. g4 Nf6 24. Rf1 Rac8 25. Rf2 Re8 26. Rh6 Qd6 27. Qf4
 ```
-```
 
-*A model Queen's Indian where Black achieves a rock-solid position and neutralizes White's pressure. The game shows how the Queen's Indian can drain the life out of White's position if White doesn't find a clear plan.*
+*Provenance and machine check: this is a constructed study line (verified to replay move-for-move), not a famous game — the fragment stops after move 26 with Black to move and material level (31 vs 31), so no result claim can be read into it. The honest study point is the diagram itself: White's h6-rook and f4-queen battery pressing against the g6 weakness versus Black's solid QID structure. For REAL top-level Queen's Indian games, study the Karpov–Kasparov 1984–85 Moscow match, where the opening appeared repeatedly with opposite results — e.g., game 6 (Kasparov–Karpov, Queen's Indian, Karpov won as Black in 70 moves) and the game-2 and game-4 draws; note that Korchnoi was never part of the 1984 match (his Karpov matches were 1978 Baguio and 1981 Merano).*
 
 ### Step 5: Practice Drills (10 min)
 
