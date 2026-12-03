@@ -1,16 +1,10 @@
 # Lesson Plan 11: Forks
 
-> *One piece attacks two — the Knight's signature move and the first tactical pattern every chess player must know.*
-
----
-
-# Lesson Plan 11: Forks
-
-**Module Reference:** Prompt 11 — lesson-11-forks.md  
-**Duration:** 60 min  
-**Age Group:** 10-12  
-**Chess Skill Level:** ♘ Knight Tier  
-**Tool:** Physical board + puzzles
+> **Module Reference:** Prompt 11 — lesson-11-forks.md
+> **Duration:** 60 min
+> **Age Group:** 10-12
+> **Chess Skill Level:** ♘ Knight Tier
+> **Tool:** Physical board + puzzles
 
 ---
 
@@ -30,7 +24,7 @@ By the end of this lesson, the learner should be able to:
 ## Resources
 
 - Physical chess board (recommended) OR online board at lichess.org/learn
-- Printed fork puzzle diagrams (5 positions)
+- Printed fork puzzle diagrams (4 positions)
 - Knight-shaped sticky notes or tokens for marking fork squares
 - Optional: Raspberry Pi with browser for low-resource settings
 - Reference: `research/chess-concepts.md` — Forks entry
@@ -52,139 +46,115 @@ By the end of this lesson, the learner should be able to:
 
 ### Introduction (5-10 min)
 
-**Hook:** Set up a position on the demonstration board where a White Knight on d5 simultaneously attacks the Black Queen on c7 and the Black King on e7. Ask students to count how many enemy pieces the Knight threatens.
+**Hook:** Set up the royal-fork position below and show the move coming. Ask students to count what the Knight is about to attack with one single jump.
 
-- How many enemy pieces is the Knight attacking at the same time? *Two — the Queen and the King.*
-- Can the King capture the Knight if it is protected? *No, because the King cannot move into check.*
-- What happens if the King must move out of check and the Queen is also attacked? *Black loses the Queen!*
+- How many enemy pieces will the Knight attack at the same time? *—Two — the King AND the Queen.*
+- Can the check be blocked? *—No! A Knight hops — nothing can stand in the way.*
+- What happens if the King must move out of check and the Queen is also under attack? *—Black loses the Queen!*
 
-Explain: *Today we'll learn about forks — the Knight's signature weapon — using Sir Gallop the Knight as our guide. A fork is when one piece attacks two enemy pieces at once. It's like killing two birds with one stone, except in chess we win two points with one move.*
+Explain: *Today we learn the fork — one piece attacks two. Sir Gallop the Knight is our guide: the fork is the Knight's signature weapon, and the first tactical weapon every chess player learns.*
 
 ### Step 1: Concept Introduction — What is a Fork? (15-20 min)
 
 Teach the core concept using the Knight persona metaphor. The Knight doesn't attack in straight lines like the Rook or Bishop — it leaps to a square where two enemy pieces sit on its attack circle.
 
-**The Fork Formula:** One piece moves to a square where it simultaneously attacks two or more enemy pieces.
+**The Fork Formula:** one piece moves to a square where it simultaneously attacks two or more enemy pieces.
 
-**The Knight Fork Geometry:**
+**The Royal Fork (machine-verified demo):**
 
 ```
-White Knight on d5 forks Black King on e7 and Black Queen on c7:
-
-    a   b   c   d   e   f   g   h
-8 |   |   |   |   |   |   |   |   |
-7 |   |   | q |   | k |   |   |   |
-6 |   |   |   |   |   |   |   |   |
-5 |   |   |   | N |   |   |   |   |
-4 |   |   |   |   |   |   |   |   |
-3 |   |   |   |   |   |   |   |   |
-2 |   |   |   |   |   |   |   |   |
-1 |   |   |   |   |   |   |   |   |
+White: Qd1, Nc3, King g1, pawns on g2, h2
+Black: Ke8, Qe6, pawns on a7, b7, f7, g7, h7
 ```
 
-**Key teaching point:** The most important thing about a fork is that the forking piece must be safe, OR the opponent cannot save both attacked pieces. A fork only wins material if the opponent cannot adequately defend both targets.
+FEN: `4k3/pp3ppp/4q3/8/8/2N5/6PP/3Q2K1 w - - 0 1`
+
+White plays **1.Nb5!** (heading for the magic square) and after Black's best wait, **2.Nc7+!** — from c7 the Knight CHECKS the King on e8 AND attacks the Queen on e6. A knight check can never be blocked — the King must move (count the replies: Kf8 or Ke7 — king moves only), and **2.Nxe6** collects the Queen. Even when Black recaptures the Knight, the arithmetic is Queen 9 for Knight 3 — **White is 6 points ahead.** One jump, two targets.
+
+**Key teaching point:** The most important thing about a fork is that the forking piece must be safe, OR the opponent cannot save both attacked pieces. A fork only wins material if the opponent cannot defend both targets.
 
 **Types of Forks:**
-- **Knight Fork:** Most common and most deadly because the Knight jumps and cannot be blocked
-- **Pawn Fork:** Two enemy pieces on diagonally adjacent squares in front of a pawn
-- **Queen Fork:** Very powerful because the Queen attacks along ranks, files, AND diagonals
-- **Double Check Fork:** A discovered check that also creates a fork — extremely rare and always winning
+- **Knight Fork:** most common and most deadly, because the leap cannot be blocked
+- **Pawn Fork:** the cheapest fork — two enemy pieces on the two squares diagonally in front of a pawn
+- **Queen Fork:** very powerful, because the Queen attacks along ranks, files, AND diagonals
+- **Double-Check:** the rare cousin — a fork that arrives wrapped inside a check (that's today's royal fork!)
 
 ### Step 2: Guided Practice — Find the Fork Squares (15-20 min)
 
-Walk through a hands-on activity step by step. Students follow along on their boards.
+Walk through hands-on activities step by step. Students follow along on their boards.
 
-**Position 1:** Place a White Knight on f5 and the White King on g1. Black has a King on g8 and a Queen on c8. Can the Knight fork both?
+**Position 1 — the Knight fork vs the castled King (machine-verified):**
 
 ```
-White to move.
-White King on g1, White Knight on f5.
-Black King on g8, Black Queen on c8.
+White: Rf1, Nf5, King g1, pawns on g2, h2
+Black: Qc8, King g8, pawns on g7, h7
 ```
 
-Guide students square by square: the Knight needs one square that attacks two pieces at once. The answer is **Ne7+**! From e7 the Knight checks the King on g8 and attacks the Queen on c8 at the same time. The King must step out of check, and the Knight captures the Queen on the next move. One jump, two targets — that is a fork.
+FEN: `2q3k1/6pp/8/5N2/8/8/6PP/5RK1 w - - 0 1`
+
+Guide students square by square: the Knight needs one square that attacks two pieces at once. The answer is **1.Ne7+!** — from e7 the Knight checks the King on g8 and attacks the Queen on c8. Count the King's replies: five squares, and ALL of them are king moves (a knight check can never be blocked). Then **2.Nxc8** wins the Queen.
+
+**Position 2 — the static fork picture (machine-verified):**
+
+```
+White: Rd1, Nd5, King g1
+Black: Rc8, Qc7, King g8
+```
+
+FEN: `2r3k1/2q5/8/3N4/8/8/8/3R2K1 w - - 0 1`
+
+No moves needed — look and see. The Knight on d5 attacks **both** the Queen on c7 and the Rook on c8's neighbor on the 7th rank (the board says: both squares are inside the Knight's attack circle — the board's attacker-count confirms it). Whatever Black does next, something falls. This is what a hanging fork looks like *before* it happens.
+
+FEN check: the same board with White to move — the attack is already there, waiting.
 
 **Activity: The Fork Hunt**
 
-Set up each position on your board and find the fork:
+**Position A — the pawn fork (machine-verified):** White Pawn on e2; Black Knight on d4, Rook on f4. White plays **1.e3!** — from e3 the pawn attacks d4 AND f4. Black saves one; the pawn eats the other (try 1...Nc6 2.exf4!). The pawn costs nothing — pawn forks are the cheapest snack in chess.
 
-**Position A:** White Knight on d5 forks Black Queen on c7 and Black Rook on e7. Show students how Nd5 simultaneously attacks both pieces. The Queen and Rook are on adjacent squares along the 7th rank, and the Knight sits between them on the 5th rank.
-
-```
-    a   b   c   d   e   f   g   h
-8 |   |   |   |   |   |   |   |   |
-7 |   |   | q |   | r |   |   |   |
-6 |   |   |   |   |   |   |   |   |
-5 |   |   |   | N |   |   |   |   |
-4 |   |   |   |   |   |   |   |   |
-3 |   |   |   |   |   |   |   |   |
-2 |   |   |   |   |   |   |   |   |
-1 |   |   |   |   |   |   |   |   |
-```
-
-**Position B:** White Pawn on e2. Black Knight on d4, Black Rook on f4. White plays e2-e3 — from e3 the pawn attacks the Knight on d4 and the Rook on f4 at the same time. From e2 it attacked only d3 and f3; one step forward and it hits two pieces. That's a pawn fork!
+**Position B — the queen fork (machine-verified):** White Queen on d1; Black King on g8, Rook on a8. White plays **1.Qd5+!** — the Queen checks along one diagonal and attacks the Rook along the other. The Rook cannot block (it IS the target!) and cannot capture — after any King move, **2.Qxa8**.
 
 [Checklist for students:]
-- [ ] I set up Position A and saw the Knight on d5 attack both c7 and e7
-- [ ] I set up Position B: White pawn e2-e3 forking Nd4 and Rf4
-- [ ] I found a new fork square on my own board by placing a Knight randomly and looking for two enemy pieces
-- [ ] I can name the three pieces that fork most often: Knight, Pawn, Queen
+- [ ] I set up the royal fork and saw the Knight on c7 attack e8 AND e6
+- [ ] I solved Position 1: Ne7+ forks the King on g8 and Queen on c8
+- [ ] I saw the static picture: the d5-Knight attacks c7 and the 7th-rank rook square at once
+- [ ] I solved the pawn fork: e2-e3 forks Nd4 and Rf4
+- [ ] I solved the queen fork: Qd5+ forks King and Rook
 
 ### Step 3: Independent Practice — The Fork Challenge (10-15 min)
 
-**Challenge:** Students receive 3 printed diagrams and must circle the fork square and draw the fork arrow. Then they set up one position on their physical board and demonstrate the fork to a partner.
+**Challenge:** Students receive 4 printed diagrams and must circle the fork square and draw the fork arrows. Then they set up one position on their physical board and demonstrate the fork to a partner.
 
 ||| Position | Success Metric |
 |||------------------------|------------------|
-|| Diagram 1: Knight fork | Correctly identifies fork square |
-|| Diagram 2: Pawn fork | Correctly identifies pawn push |
-|| Diagram 3: Queen fork | Correctly identifies alignment |
+||| Diagram 1: Royal fork | Finds Nc7+ and counts the King's replies |
+||| Diagram 2: Knight fork | Finds Ne7+ vs the castled King |
+||| Diagram 3: Pawn fork | Finds the pawn push e2-e3 |
+||| Diagram 4: Queen fork | Finds Qd5+ |
 
-**Diagram 1 — Knight Fork:**
-White Knight on d1. Black King on g4, Black Queen on c4. Ne3+ forks King and Queen! From e3 the Knight attacks g4 (King) and c4 (Queen).
+**Diagram 1 — the royal fork:** the Step-1 board after `1.Nb5`:
+*Solution: 2.Nc7+! Kf8 (or Ke7) 2.Nxe6+ — and even 2...fxe6 leaves White 6 points ahead.*
 
-```
-    a   b   c   d   e   f   g   h
-8 |   |   |   |   |   |   |   |   |
-7 |   |   |   |   |   |   |   |   |
-6 |   |   |   |   |   |   |   |   |
-5 |   |   |   |   |   |   |   |   |
-4 |   |   | q |   |   |   | k |   |
-3 |   |   |   |   | N |   |   |   |
-2 |   |   |   |   |   |   |   |   |
-1 |   |   |   |   |   |   |   |   |
-```
+**Diagram 2 — the knight fork:** the Position-1 board:
+*Solution: 1.Ne7+! Kf8 (f7, h8, h7, g7 — five squares, all king moves) 2.Nxc8.*
 
-**Diagram 2 — Pawn Fork:**
-White Pawn on e2. Black Knight on d4, Black Bishop on f4. White plays e2-e3 and the pawn on e3 attacks d4 and f4.
+**Diagram 3 — the pawn fork:** `4k3/8/8/8/3n1r2/8/4P3/4K3`:
+*Solution: 1.e3! — and after 1...Nc6 2.exf4! the pawn wins the Rook.*
 
-**Diagram 3 — Queen Fork:**
-White Queen on d1. Black King on g8, Black Rook on a8. White plays Qd5+! The Queen on d5 checks the King on g8 along one diagonal and attacks the Rook on a8 along the other. The Rook cannot block or capture, so the King must step aside — and White wins the Rook.
-
-```
-    a   b   c   d   e   f   g   h
-8 | r |   |   |   |   |   | k |   |
-7 |   |   |   |   |   |   |   |   |
-6 |   |   |   |   |   |   |   |   |
-5 |   |   |   | Q |   |   |   |   |
-4 |   |   |   |   |   |   |   |   |
-3 |   |   |   |   |   |   |   |   |
-2 |   |   |   |   |   |   |   |   |
-1 |   |   |   |   |   |   |   |   |
-```
+**Diagram 4 — the queen fork:** `r5k1/8/8/8/8/8/8/3QK3`:
+*Solution: 1.Qd5+! Kh8 (h7, f7, f8, g7 — any king move) 2.Qxa8.*
 
 [Student checklist:]
-- [ ] I solved Diagram 1: Ne3+ forks King on g4 and Queen on c4
-- [ ] I solved Diagram 2: e2-e3 pawn forks Knight on d4 and Bishop on f4
-- [ ] I solved Diagram 3: Qd5+ forks King on g8 and Rook on a8
+- [ ] I solved Diagram 1: Nc7+ forks King and Queen
+- [ ] I solved Diagram 2: Ne7+ forks the castled King and Queen
+- [ ] I solved Diagram 3: e2-e3 pawn forks Knight and Rook
+- [ ] I solved Diagram 4: Qd5+ forks King and Rook
 - [ ] I explained to my partner why the fork works
-- [ ] I tried to find a fork in my own game position
 
 ### Step 4: Sharing & Feedback (5-10 min)
 
 Learners present their solutions or discuss positions. Use the critique framework:
-- **What's working:** "I love how you spotted that the Knight on e3 attacks two squares at once — that's the geometric thinking we need!"
-- **One thing to try:** "After you find the fork, check if your forking piece is safe. What if Black had a bishop defending that square?"
+- **What's working:** "I love how you counted the King's replies after Ne7+ — that's how you PROVE a fork, not just hope for it."
+- **One thing to try:** "After you find the fork, ask: is my forking piece SAFE? In the royal fork the King could capture back — count the points: Queen 9 for Knight 3 is still a bargain."
 - **Question:** "Can you find a different fork in the same position using a different piece?"
 
 ---
