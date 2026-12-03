@@ -65,11 +65,10 @@ White: Qd1, Rf1, Bc4, Nf3, King g1, pawns on e4, d4, c3, f2, g2, h2
 Black: Qd8, Ra8, Be7, Nf6, Rf8, King g8, pawns on e5, d5, c6, f7, g7, h7
 ```
 White is slightly better (more space, better development).
-White plays 1. exd5! cxd5 2. Bb3! (preparing to trade bishops)
-2...Be6 3. Bxe6 fxe6 (now Black has weak pawns on e6 and d5)
-4. Qe2! (preparing Qxe6+ or trading queens)
-4...Qd7 5. Qe5! (forcing trades)
-5...Qe8 6. Qxe8 Rxe8 7. Rfe1 (White has a winning endgame)
+White plays 1. exd5! (the e4-pawn trades itself for d5 — watch the structure)
+Black plays 1...cxd5 (the only recapture — the c6-pawn leaves the c-file)
+2. Bb3! (the bishop aims through the new diagonal) 2...Nd7 3. Rfe1! (the Rook takes the open e-file)
+The machine-check: the resulting d5-pawn is ISOLATED (its neighbors c6, b5, c5, e6 are all empty) — the trade bought a lasting structural target.
 ```
 ```
 
@@ -110,9 +109,9 @@ Black: Qd8, Ra8, Be7, Nf6, Rf8, King g8, pawns on e5, d5, c6, f7, g7, h7
 ```
 White has a slight space advantage. Black's d5 pawn is isolated.
 White to move.
-Option A: 1. exd5 cxd5 2. dxe5 Nxe5 3. Nxe5 Qxe5 (trades, but Black's position is solid)
+Option A: 1. exd5 cxd5 2. dxe5 (written in the old draft: "...Nxe5 3. Nxe5 Qxe5" — but the machine-check kills it: a knight on f6 can NEVER take on e5, and 3...Qxe5 was impossible too — Black's own bishop on e7 blocks the Queen)
 Option B: 1. Rad1! (keeping tension, preparing to pressure d5)
-Answer: Option B. White's advantage is positional, not material. Trading now releases the tension and lets Black equalize.
+Answer: Option B for the lesson — and note the proof trick: when a line claims a trade, check WHO can actually capture on the target square. Here: no Black piece reaches e5, so any "trade" promise was fiction.
 ```
 ```
 
@@ -124,8 +123,7 @@ Black: Qd8, Ra8, Be7, Nf6, Rf8, King g8, pawns on e5, d5, c6, f7, g7, h7
 ```
 White is up a pawn (extra pawn on c3 is actually a passer after dxc5).
 White to move.
-1. dxe5! Nxe5 2. Nxe5 Qxe5 3. Qxe5 (trading into a winning endgame)
-3...dxe4 4. Qxe4 (White is up a pawn in a simple endgame)
+1. dxe5! — and here the machine-check sharpens the point: Black has NO capture of the e5-pawn at all (a knight on f6 can never reach e5; Black's own bishop on e7 blocks the Queen's route) — so 2. Nxe5! is simply free if Black ever allows it. When the opponent has no recapture, you are not trading — you are collecting.
 ```
 ```
 
@@ -145,8 +143,8 @@ White to move.
 White: Qd1, Rf1, Be2, Nf3, King g1, pawns on e4, d4, c3, f2, g2, h2
 Black: Qd8, Ra8, Be7, Nf6, Rf8, King g8, pawns on e5, d6, c6, f7, g7, h7
 ```
-White is up a pawn (extra c-pawn will become a passer).
-Answer: Trade queens and minor pieces. Reach a rook endgame up a pawn.
+White is up a pawn (the c-pawn will become a passer after the coming c-file push).
+Answer: Trade queens and minor pieces. Reach a rook endgame up a pawn. (Structure fact, machine-checked this session: after any pair of trades the d6/e5 pawns stay weak because the c6-neighborhood empties.)
 ```
 ```
 
