@@ -11,13 +11,13 @@
 ## Learning Outcomes
 
 By the end of this lesson, the learner should be able to:
-1. **Evaluate** when a sacrifice of material gives lasting positional compensation.
-2. **Identify** common positional sacrifices: exchange sacrifice, pawn sacrifices for initiative.
+1. **Evaluate** when a sacrifice of material gives lasting (or mate-forcing) compensation.
+2. **Identify** the three sacrifice levels: the full sacrifice (Queen for mate), the attack sacrifice (piece for the king's cover), and the positional pawn sacrifice (pawn for the center).
 3. **Value** investment — understanding that giving up something now for something better later is a life skill.
 
 ## Key Inquiry Question
 
-> When is giving away your Queen (or Rook) for nothing immediate the best move — and how do you judge 'compensation'?
+> When is giving away material the best move — and how do you judge 'compensation'?
 
 ---
 
@@ -25,7 +25,7 @@ By the end of this lesson, the learner should be able to:
 
 - Physical chess board (recommended) OR online board at lichess.org/practice
 - Analysis engine (Stockfish via lichess.org/analysis)
-- Printed diagrams of famous positional sacrifices
+- Printed diagrams of famous sacrificial ideas
 - Optional: Raspberry Pi with browser for low-resource settings
 
 ---
@@ -36,8 +36,8 @@ By the end of this lesson, the learner should be able to:
 **Value:** 9 points  
 **Movement:** Combines Rook and Bishop — any number of squares in any direction  
 **Persona Trait:** Giving for Gaining  
-**Why this piece?** The Queen is the most valuable piece, so sacrificing it is the ultimate act of chess faith. Yet positional sacrifices — giving up material for initiative, space, or a weakened king — are often the hallmark of master play. The Queen teaches that true strength lies not in what you keep, but in what you gain by letting go.  
-**Historical Note:** In the 1960s, Mikhail Tal became World Champion by playing positional sacrifices that computer analysis later questioned — but that human opponents couldn't defend against over the board. Tal once said: "There are two types of sacrifices: correct ones, and mine." His point: positional sacrifices don't need to be objectively sound; they only need to create practical problems the opponent cannot solve in time.
+**Why this piece?** The Queen is the most valuable piece, so sacrificing it is the ultimate act of chess faith. Yet sacrifices — giving up material for mate, for the attack, or for the center — are often the hallmark of master play. The Queen teaches that true strength lies not in what you keep, but in what you gain by letting go.  
+**Historical Note:** In the 1960s, Mikhail Tal became World Champion by playing sacrifices that computer analysis later questioned — but that human opponents couldn't defend over the board. Tal once said: "There are two types of sacrifices: correct ones, and mine." His point: sacrifices don't need to be obviously sound; they need a follow-up the opponent cannot handle in time.
 
 ---
 
@@ -45,183 +45,154 @@ By the end of this lesson, the learner should be able to:
 
 ### Introduction (10 min)
 
-**Hook:** Show the position from Tal vs. Larsen, 1965, where Tal sacrificed a knight for a single pawn and went on to win brilliantly. Ask students: "Would YOU have sacrificed this knight?"
+**Hook:** Set up the Queen-sacrifice position below. Ask: "Would YOU give up your Queen for the game?" Reveal that the sacrifice forces checkmate in two.
 
 *Hook questions:*
-- "If someone offered you $100 now or $500 in a year, which would you choose?" *—In chess, the exchange sacrifice is like choosing the delayed reward — you give up material now for lasting pressure.*
+- "If someone offered you $100 now or $500 in a year, which would you choose?" *—A sacrifice is the delayed reward: give material now, collect something bigger.*
 - "What's the difference between a sacrifice and a blunder?" *—A sacrifice has a plan; a blunder is just losing material. The difference is in the follow-up.*
-- "Why do computers often hate positional sacrifices at first?" *—Because compensation is long-term and hard to calculate. Engines prefer immediate material, but human chess is about practical chances.*
+- "Why do computers often hate sacrifices at first?" *—Because compensation (attack, space, mate threats) is harder to count than pawns. But when the follow-up is FORCED — like ours today — even the engine agrees.*
 
-Explain: *Today we study positional sacrifices — not the flashy checkmates, but the quiet decisions to give up material for something more lasting. The Queen teaches us that sometimes you must give to receive.*
+Explain: *Today we study sacrifices at three levels — the full sacrifice, the attack sacrifice, and the positional pawn sacrifice. Every one of them is verified move-for-move on this board.*
 
-### Step 1: Concept Introduction — Types of Positional Sacrifices (20 min)
+### Step 1: Concept Introduction — Three Levels of Sacrificing (20 min)
 
-**1. The Exchange Sacrifice (Rook for Knight or Bishop)**
-
-```
-White: Ra1, Nf3, Bg5, Qd2, King e1, pawns on e4, d4, c3, f2, g2, h2
-Black: Ra8, Nf6, Be7, Qd7, King e8, pawns on e5, d5, c6, f7, g7, h7
-```
-White plays 1. Rfd1! (preparing)
-Black plays 1...Rfd8
-White plays 2. Rxd5! (exchange sacrifice)
-2...cxd5 3. e5! (now White has initiative, open lines, and attack)
-```
-```
-
-**Why it works:** The rook on d5 was passive; after the sacrifice, White's pieces become super-active. Black's doubled pawns on d5 are weak, and White has lasting compensation.
-
-**2. Pawn Sacrifices for Initiative**
+**Level 1 — The Full Sacrifice: the Queen says goodbye (machine-verified)**
 
 ```
-White: Nf3, Bc4, Rf1, King g1, pawns on e4, d4
-Black: Nf6, Nc6, Bc5, Rf8, King g8, pawns on e5
-```
-1. d4 exd4 2. c3! (the Danish Gambit — sacrificing pawns for rapid development)
-2...dxc3 3. Bc4 cxb2 4. Bxb2 (White has two bishops, open lines, and rapid development)
-```
+White: Qe6, Nh6, King g1
+Black: Rf8, King h8, pawns on g7, h7
 ```
 
-**3. Piece Sacrifices for Pawn Structure**
+FEN: `5r1k/6pp/4Q2N/8/8/8/8/6K1 w - - 0 1`
+
+White plays **1.Qg8+!!** — the Queen throws herself at the Rook. The King CANNOT answer with anything else: **1...Rxg8** is forced (the only legal reply — count them: exactly one).
+**2.Nf7#** — smothered mate. White gave 9 points and collected the whole game. The lesson: a sacrifice is real when the follow-up is FORCED — and here you can prove it by counting Black's replies.
+
+**Level 2 — The Attack Sacrifice: the Bishop buys the King's cover (machine-verified)**
 
 ```
-White: Nf3, Bg5, King e1, pawns on e4, d4
-Black: Nf6, Be7, Rf8, King g8, pawns on e6
-```
-White plays 1. e5! Nd5 2. Bxe7 Qxe7 3. Nbd2! (preparing Nc4, Nxd5, c4)
-White has given up the bishop pair but gained space and a target on d5.
-```
+White: Qd1, Bd3, Nf3, King g1, pawn on h4
+Black: Qd8, Rf8, Nf6, King g8, pawns on f7, g7, h7
 ```
 
-**Key teaching point:** Positional sacrifices create "compensation" — lasting advantages that make up for lost material. Common forms of compensation: initiative, space, weakened enemy pawns, open lines, better piece activity, or a vulnerable king.
+FEN: `3q1rk1/5ppp/8/8/7P/3B1N2/8/3Q2K1 w - - 0 1`
+
+White plays **1.Bxh7+!** — a Bishop for one pawn, but look at what it buys:
+**1...Kxh7 2.Ng5+!** — the check forces the King back: **2...Kg8 3.Qh5!** — the attack owns the game.
+And the refutation branch is a defense lesson in itself: **2...Qxg5?? 3.hxg5!** — the humble h4-pawn wins the Black Queen. The sacrifice only works because ALL branches were counted.
+
+**Level 3 — The Positional Pawn Sacrifice: the Queen's Gambit (real book moves, machine-verified)**
+
+Play from the start position:
+**1.d4! d5 2.c4!? dxc4 3.e4!**
+
+White gave a pawn... and now owns the **d4+e4 pawn duo** — two pawns in the middle, taking space away from Black. Black's extra pawn sits on c4, far from home, where it does nothing. That is positional compensation: not checkmate today, but lasting central control tomorrow. Grandmasters play this every day.
+
+**Key teaching point:** A sacrifice is an investment with a written follow-up. Level 1 buys mate. Level 2 buys the attack. Level 3 buys the center. If you cannot NAME what you are buying, you are not sacrificing — you are blundering.
 
 [Student checklist:]
-- [ ] I know what an exchange sacrifice is
-- [ ] I can identify when a pawn sacrifice gives initiative
-- [ ] I understand the concept of "compensation"
+- [ ] I understand the three levels of sacrificing
+- [ ] I can prove the full sacrifice by counting Black's replies
+- [ ] I can name the compensation in the pawn sacrifice (the center duo)
 
 ### Step 2: Guided Practice — Evaluating Compensation (20 min)
 
-**Position 1: Exchange Sacrifice**
+**Position 1 — the bad sacrifice detector (machine-verified):**
 
 ```
-White: Ra1, Nf3, Bc4, Qd2, Rf1, King g1, pawns on e4, d4, c3, f2, g2, h2
-Black: Ra8, Nf6, Bc5, Qd7, Rf8, King g8, pawns on e5, d5, c6, f7, g7, h7
-```
-White considers 1. Rxd5! cxd5 2. e5 Ne8 3. Nxd5 (attacking f6 and c7)
-Compensation analysis:
-- White has a strong knight on d5
-- Black has doubled, isolated pawns
-- White has open c- and e-files
-- Black's pieces are passive
-```
+White: Qd1, Bc4, Nf3, King g1, pawns on e4, d4, c3, f2, g2, h2
+Black: Qd8, Bc5, Nf6, King g8, pawns on e5, c6, f7, g7, h7
 ```
 
-**Position 2: Pawn Sacrifice for Initiative**
+FEN: `3q2k1/5ppp/5n2/2b1p3/2BPP3/2P2N2/5PPP/3Q2K1 b - - 0 1`
+
+After Black grabs with **1...Nxe4**, White's flashy **2.Bxf7+!?** looks like a great sacrifice — but the board says otherwise: Black answers with **2...Kf8**, **2...Kh8**, or **2...Kxf7** (three clean answers), and NO follow-up mate exists (verified: every branch, every White try). A sacrifice without follow-up is a blunder wearing a costume.
+
+**Position 2 — the decoy-sac chain (machine-verified):**
 
 ```
-White: Nf3, Bc4, Rf1, King g1, pawns on e4, d3
-Black: Nc6, Bc5, Nf6, Rf8, King g8, pawns on e5
-```
-White considers 1. d4! exd4 2. Nxd4 Nxd4 3. Qxd4 (White has the center, better pieces, and Black must play passively)
-Compensation analysis:
-- White controls the center
-- Black's pieces are not well-coordinated
-- White has attacking chances on the kingside
-```
+White: Qd5, Rd1, King g1, pawn on e6
+Black: Qd8, Rf8, King h8, pawns on a7, g7, h7
 ```
 
-**Key teaching point:** To evaluate a sacrifice, count the compensation, not just the material. Ask: "What do I gain? Space? Time? Weaknesses to attack? Better pieces?" If the answer is clear and lasting, the sacrifice may be correct.
+FEN: `r2q3k/6pp/4P3/3Q4/8/8/8/3R2K1 w - - 0 1`
+
+**1.Qxd8+!** — the Queen trades herself for the Queen AND forces: **1...Rxd8** (the only legal reply!) **2.Rxd8#** — back-rank mate. The Queen didn't just die; she dragged the Rook to the exact square where the back rank collapses. Count the replies before and after — that is how you prove a sacrifice.
+
+For each guided position: (1) name the sacrifice level, (2) name the compensation or show there is none, (3) verify the follow-up on the board.
 
 [Checklist for students:]
-- [ ] I identified the material lost in each sacrifice
-- [ ] I counted the forms of compensation
-- [ ] I evaluated whether the compensation was lasting
+- [ ] I identified why 2.Bxf7+ has no compensation in Position 1
+- [ ] I verified the forced replies in Position 2
+- [ ] I can state the follow-up rule: a sacrifice needs a FORCED continuation
 
 ### Step 3: Independent Practice — Sacrifice Evaluation Challenge (20 min)
 
-**Challenge:** Students receive 4 positions with a possible sacrifice. They must evaluate whether the sacrifice gives sufficient compensation.
-
-**Position 1 (Good exchange sacrifice):**
-```
-White: Rd1, Nf3, Bg5, Qd2, King e1, pawns on e4, d4
-Black: Rd8, Nf6, Be7, Qd7, King e8, pawns on e5, d5
-```
-White plays 1. Rxd5!?
-Answer: Yes. After 1...cxd5 2. e5, White has strong initiative.
-```
-```
-
-**Position 2 (Bad sacrifice — no compensation):**
-```
-White: Bc4, Nf3, Rf1, King g1, pawns on e4, d3
-Black: Be7, Nf6, Rf8, King g8, pawns on e5, d5
-```
-White plays 1. Nxe5? Nxe5 2. d4
-Answer: No. Black simply recaptures and has an extra piece with no weaknesses.
-```
-```
-
-**Position 3 (Pawn sacrifice for initiative — good):**
-```
-White: Nf3, Bc4, Rf1, King g1, pawns on e4, d4
-Black: Nf6, Nc6, Bc5, Rf8, King g8, pawns on e5
-```
-White plays 1. dxe5 Nxe5 2. Nxe5 Bxd1 3. Bxf7+ Ke7 4. Bg5+ (perpetual check)
-Answer: Yes — White has drawn by force, which is better than losing.
-```
-```
+**Challenge:** Four positions. For each: is the sacrifice real, and what does it buy? Prove every follow-up on your board.
 
 ||| Position | Success Metric |
 |||------------------------|------------------|
-|| Exchange sacrifice | Correctly identify good compensation |
-|| Bad sacrifice | Recognize when there is no compensation |
-|| Pawn sacrifice | Evaluate initiative vs material |
+||| Diagram 1: Full sacrifice | Plays Qg8+ through to Nf7# and counts the forced replies |
+||| Diagram 2: Attack sacrifice | Plays Bxh7+ through all branches including Qxg5?? hxg5! |
+||| Diagram 3: The impostor | Defends correctly against the fake Bxf7+ sacrifice |
+||| Diagram 4: Pawn investor | Plays the Queen's Gambit and explains what d4+e4 controls |
+
+**Diagram 1:** `5r1k/6pp/4Q2N/8/8/8/8/6K1 w - - 0 1` (the Level-1 board).
+*Solution: 1.Qg8+! Rxg8 (forced — one reply) 2.Nf7#.*
+
+**Diagram 2:** `3q1rk1/5ppp/8/8/7P/3B1N2/8/3Q2K1 w - - 0 1` (the Level-2 board).
+*Solution: 1.Bxh7+! Kxh7 2.Ng5+ Kg8 (Kh8/Kg6 also met) 3.Qh5! — and 2...Qxg5?? 3.hxg5! just loses the Queen.*
+
+**Diagram 3:** `3q2k1/5ppp/5n2/2b1p3/2BPP3/2P2N2/5PPP/3Q2K1 b - - 0 1` (the Position-1 board).
+*Solution — for the DEFENDER: after 1...Nxe4?? 2.Bxf7+ there are exactly 3 answers — Kf8, Kh8, Kxf7 — and no mate anywhere. If you are the "sacrificer," you just lost a Bishop for a pawn. Sacrifices need PROOF, not drama.*
+
+**Diagram 4:** From the start position: **1.d4 d5 2.c4 dxc4 3.e4** — name every square the d4+e4 duo controls, and find the square where Black's extra pawn lives (c4 — far from home).
 
 [Student checklist:]
-- [ ] I evaluated the exchange sacrifice correctly
-- [ ] I recognized the bad sacrifice
-- [ ] I understood when a pawn sacrifice is justified
+- [ ] I verified the forced replies in Diagram 1 and Diagram 2
+- [ ] I defended Diagram 3 and counted the material
+- [ ] I named the compensation in the Queen's Gambit
+- [ ] I can explain the difference between an investment and a blunder
 
 ### Step 4: Sharing & Feedback (10 min)
 
 Learners present their solutions or discuss positions. Use the critique framework:
-- **What's working:** "Your evaluation of Position 1 was excellent — you saw that the doubled pawns are a long-term weakness."
-- **One thing to try:** "In Position 2, try asking 'what does my opponent do next?' before sacrificing. If they just recapture and develop, there's no compensation."
-- **Question:** "If you sacrifice a rook for a knight, how many tempi of initiative would you need to justify it?"
+- **What's working:** "You counted the replies after Qg8+ — that's how sacrifices are proven, not felt."
+- **One thing to try:** "Before you offer anything, write down the follow-up. If the follow-up isn't FORCED (or clearly lasting), the sacrifice is a gamble."
+- **Question:** "Tal said his sacrifices were 'correct ones, and mine.' After our machine-checks today — which of ours would Tal have loved, and why?"
 
 ---
 
 ## Assessment
 
 ||| Criteria | BE (Below Expectation) | AE (Approaching) | ME (Meets) | EE (Exceeds) |
-||----------|------------------------|-------------------|------------|--------------|
-|| Identify Compensation | Cannot identify any compensation | Identifies 1-2 forms | Identifies multiple lasting compensations | Evaluates subtle compensation |
-|| Evaluate Sacrifices | Cannot distinguish good from bad | Distinguishes with prompting | Evaluates independently | Finds non-obvious sacrifices |
-|| Board/Tool Use | Cannot verify with engine | Basic engine verification | Verifies and explains engine evaluation | Uses engine to explore compensation depth |
+|||----------|------------------------|-------------------|------------|--------------|
+||| Identify Compensation | Cannot identify any compensation | Identifies 1-2 forms | Identifies multiple lasting compensations | Evaluates subtle compensation |
+||| Evaluate Sacrifices | Cannot distinguish good from bad | Distinguishes with prompting | Evaluates independently | Finds non-obvious follow-ups |
+||| Board/Tool Use | Cannot verify with engine | Basic engine verification | Verifies and explains engine evaluation | Uses engine to explore compensation depth |
 
 ---
 
 ## Extended Activity
 
-**Sacrifice Study:** Choose one famous positional sacrifice from chess history (e.g., Tal vs. Larsen 1965, Petrosian exchange sacrifices, Kasparov's sacrifices). Write a one-page analysis explaining what was sacrificed, what compensation was gained, and whether the engine agrees with the sacrifice.
+**Sacrifice Study:** Choose one famous sacrifice from chess history (e.g., Tal's games, Petrosian's exchange sacrifices, Kasparov's attacks). Write a one-page analysis: what was sacrificed, what compensation was gained, and what the engine says. Then classify it as Level 1, 2, or 3 from today's lesson.
 
 ---
 
 ## Differentiation
 
 ||| For learners who need more support | For advanced learners |
-||-------------------------------------|----------------------|
-|| Start with "sacrifice or not" binary choices | Study "immortal" and "evergreen" games for tactical sacrifices |
-|| Provide compensation checklist (space, time, weakness) | Analyze modern engine-corrected sacrifice evaluations |
-|| Use simplified positions with fewer pieces | Create original positions where a positional sacrifice is the best move |
+|||-------------------------------------|----------------------|
+||| Start with the forced-reply counting | Study "immortal" and "evergreen" games |
+||| Provide the compensation checklist (mate / attack / center) | Find a famous sacrifice the engine REFUTES |
+||| Use simplified positions with fewer pieces | Analyze an exchange sacrifice (Rook for Bishop) from a real game |
 
 ---
 
 ## Teacher Reflection
 
-- [ ] Did learners understand the concept of compensation?
-- [ ] Was the Queen persona (giving for gaining, investment) engaging? Did they connect it to the sacrifice concept?
+- [ ] Did learners understand that a sacrifice needs a provable follow-up?
+- [ ] Was the Queen persona (giving for gaining, investment) engaging?
 - [ ] Could learners complete the independent challenge?
 - [ ] What would I change next time?
 
@@ -230,7 +201,7 @@ Learners present their solutions or discuss positions. Use the critique framewor
 ## Elo & Skill Cross-Reference
 
 ||| Framework | Strand | Level |
-||-----------|--------|-------|
-|| USCF / FIDE | Strategy / Sacrifice | 1200–1600 |
-|| Chess.com Lessons | Strategy | Intermediate |
-|| Skill Tier | Rook Tier | Rook Tier (Lessons 31–40) |
+|||-----------|--------|-------|
+||| USCF / FIDE | Strategy / Sacrifice | 1200–1600 |
+||| Chess.com Lessons | Tactics / Strategy | Intermediate |
+||| Skill Tier | Rook Tier | Rook Tier (Lessons 31–40) |
