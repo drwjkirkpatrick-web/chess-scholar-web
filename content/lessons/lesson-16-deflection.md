@@ -55,9 +55,9 @@ By the end of this lesson, the learner should be able to:
 
 **Hook:** Place a Black Rook on c5. Place a Black Queen on c7 and a Black Bishop on a5. Ask students what the Rook is doing.
 
-- How many pieces is the Rook on c5 defending? *Two — the Queen on c7 and the Bishop on a5.*
-- What happens if White attacks the Queen on c7? *The Rook must move to c7 to defend it.*
-- What happens to the Bishop on a5 if the Rook moves to c7? *It becomes undefended!*
+- How many pieces is the Rook on c5 defending? *Two — the Queen on c7 (along the c-file) and the Bishop on a5 (along the 5th rank). We say the Rook is **overworked**.*
+- What happens if White trades a piece for the Queen on c7? *The Rook must recapture — and the moment it leaves the c-file, it can no longer do its other job.*
+- What happens to the Bishop on a5 once the Rook leaves the 5th rank? *It becomes undefended!*
 
 Explain: *Today we'll learn about deflection — when a piece is overworked, defending two things at once, and we force it to choose. Sir Leap the Knight is our guide — he lands on a square that attacks two targets, making the defender's job impossible.*
 
@@ -71,56 +71,56 @@ Defender D protects Target A and Target B → Attack Target A → Defender moves
 **The Overworked Defender:**
 A piece that defends two or more squares/pieces is overworked. It can only respond to one threat at a time.
 
-**Example — Knight Deflection:**
+**Example — Knight Deflection (capture the bigger shield):**
 
 ```
-White Knight on e4. Black Rook on c5, Black Queen on c7, Black Bishop on a5.
+White: King on g1, Rook on a1, Knight on b5.
+Black: King on h8, Rook on c5, Queen on c7, Bishop on a5.
 
     a   b   c   d   e   f   g   h
-8 |   |   |   |   |   |   |   |   |
+8 |   |   |   |   |   |   |   | k |
 7 |   |   | q |   |   |   |   |   |
 6 |   |   |   |   |   |   |   |   |
-5 | b |   | r |   |   |   |   |   |
-4 |   |   |   |   | N |   |   |   |
-3 |   |   |   |   |   |   |   |   |
-2 |   |   |   |   |   |   |   |   |
-1 |   |   |   |   |   |   |   |   |
-```
-
-The Rook on c5 defends c7 (Queen) along the c-file and a5 (Bishop) along the 5th rank.
-White plays **1.Nd6!** The Knight on d6 attacks c7 (Queen) and b7, c5, e5, f7, f5, e4, c4, b7. c7 IS attacked from d6. The Rook on c5 must choose:
-- Move to c7 to defend the Queen: Rxc7. Then White plays Nxa5, winning the Bishop.
-- Stay on c5: then White plays Nxc7, winning the Queen.
-
-Either way, White wins material.
-
-**Example — Queen Deflection:**
-
-```
-White Queen on d1. Black Queen on f7 (defending g7 and e8), Black King on g8, Black Rook on e8.
-The Black Queen on f7 defends g7 (King's escape square) and e8 (Rook).
-White plays 1.Qd8+! The Queen on d8 attacks f8, e8, c8, b8, a8, d7, d6, etc. e8 IS attacked from d8. The Black Queen on f7 must choose:
-- Capture on d8: Qxd8. Then White plays something attacking g7... but this is complex.
-```
-
-Simpler Queen deflection:
-White Queen on h5. Black King on g8, Black Rook on f8 (defending g8 and e8), Black Bishop on e8.
-The Rook on f8 defends g8 (adjacent) and e8 (adjacent horizontal).
-White plays **1.Qh8+!** The Queen on h8 attacks f8 (Rook). The Rook MUST capture: Rxh8. Deflected from e8. Then White plays **2.Rxe8+** (if White has a Rook on e1), winning the Bishop.
-
-```
-    a   b   c   d   e   f   g   h
-8 |   |   |   |   | b |   | k |   |
-7 |   |   |   |   |   |   | p |   |
-6 |   |   |   |   |   |   |   |   |
-5 |   |   |   |   |   |   |   | Q |
+5 | b | N | r |   |   |   |   |   |
 4 |   |   |   |   |   |   |   |   |
 3 |   |   |   |   |   |   |   |   |
 2 |   |   |   |   |   |   |   |   |
-1 |   |   |   |   | R |   |   |   |
+1 | R |   |   |   |   |   | K |   |
 ```
+FEN: `7k/2q5/8/bNr5/8/8/8/R5K1 w - - 0 1`
 
-**1.Qh8+ Rxh8 2.Rxe8+** wins the Bishop. Even though Black has the Queen on h8, White won a Bishop and exposed the King.
+The Rook on c5 defends the Queen on c7 (c-file) and the Bishop on a5 (5th rank).
+White plays **1.Nxc7!** — the Knight captures the Queen. The Rook must recapture, because a Knight is far too small a prize for a Queen:
+- 1...Rxc7: the Rook has left both the c-file and the 5th rank. Now **2.Rxa5** wins the Bishop.
+- If the Rook refuses to recapture, White simply **keeps the Queen** — a whole nine points for three.
+
+Either way, the Rook could not protect both friends when the Knight came hunting.
+
+**Example — Queen Deflection (with check):**
+
+```
+White Queen on e2, Knight on d7, Rook on a1, King on g1.
+Black King on h8, Rook on e8, Queen on e5, Bishop on a8.
+
+    a   b   c   d   e   f   g   h
+8 | b |   |   |   | r |   |   | k |
+7 |   |   |   | N |   |   |   |   |
+6 |   |   |   |   |   |   |   |   |
+5 |   |   |   |   | q |   |   |   |
+4 |   |   |   |   |   |   |   |   |
+3 |   |   |   |   |   |   |   |   |
+2 |   |   |   |   | Q |   |   |   |
+1 | R |   |   |   |   |   | K |   |
+```
+FEN: `b3r2k/3N4/8/4q3/8/8/4Q3/R5K1 w - - 0 1`
+
+The Rook on e8 defends two pieces: the Queen on e5 (e-file) and the Bishop on a8 (8th rank).
+White plays **1.Qxe5+!** — capturing the Queen **and giving check** (the e5–h8 diagonal points straight at the King; the quiet Knight on d7 guards the capture square, so the Queen is safe there).
+Black must answer the check. The only tries are 1...Rxe5, 1...Kg8, or 1...Kh7:
+- 1...Rxe5: the Rook takes back — and abandons the 8th rank. Now **2.Rxa8+** (check along the opened rank, thanks to Ra1) wins the Bishop.
+- 1...Kg8 or 1...Kh7: the Queen steps off the Rook's file with **2.Qf6**, staying safe — and White is a **whole Queen up**, because the Rook never dared leave e8.
+
+Traded Queens and a won Bishop: that is the price of an overworked Rook.
 
 **Key teaching point:** Deflection is most powerful when the defender is protecting something critical — like a mating square or a back-rank escape. Forcing the defender away often leads to immediate disaster for the opponent.
 
@@ -128,35 +128,24 @@ White plays **1.Qh8+!** The Queen on h8 attacks f8 (Rook). The Rook MUST capture
 
 Walk through hands-on activities. Students follow along on their boards.
 
-**Position 1:** White Knight on e4. Black Rook on c5, Black Queen on c7, Black Bishop on a5.
-**1.Nd6!** as above. White wins material.
+**Position 1:** White Knight on b5; Black Rook on c5, Queen on c7, Bishop on a5 (the Example 1 board).
+**1.Nxc7! Rxc7 2.Rxa5** — as above. White wins the Queen and the Bishop for the Knight.
 
-**Position 2:** White Queen on h5. Black King on g8, Black Rook on f8, Black Bishop on e8.
-**1.Qh8+ Rxh8 2.Rxe8+** as above.
+**Position 2:** White Queen on e2, Knight d7, Rook a1; Black King h8, Rook e8, Queen e5, Bishop a8 (the Example 2 board).
+**1.Qxe5+! Rxe5 2.Rxa8+** — as above. Queens traded, White wins the Bishop.
 
-**Position 3:** White Bishop on c4. Black King on g8, Black Knight on f6 (defending h7 and e8), Black Rook on e8.
-The Knight on f6 defends h7 (King's escape) and e8 (Rook)? f6 to e8 is +2,+2? No. f6 to e8 is +2,+2, not a Knight move. So f6 does not defend e8.
+**Position 3:** White King on g1, Knight on g5, Rook on h1; Black King on h8, Rook on f5, Queen on f7, Bishop on h5.
+The Rook on f5 defends two pieces: the Queen on f7 (f-file) and the Bishop on h5 (5th rank) — overworked.
+White plays **1.Nxf7+!** — check! The Knight wins the Queen:
+- 1...Rxf7: the Rook has left the 5th rank. **2.Rxh5** wins the Bishop.
+- 1...Kh7: **2.Rxh5+** still wins the Bishop (the Rook on h1 checks along the h-file).
+Either way: Queen and Bishop for the Knight.
 
-Correct: Black Knight on f6 defends h7 and g8. Black Rook on e8.
-White plays **1.Bxf7+!** The Bishop on f7 checks g8? f7 to g8 is +1,+1. Not a Bishop move (Bishops don't move one square). c4 to f7 is +3,+3. c4-d5-e6-f7. Yes! The Bishop on c4 attacks f7. From f7, the Bishop attacks g8? f7 to g8 is +1,+1. Not a Bishop move. The Bishop on f7 does NOT check g8.
-
-Better: White Queen on h6. Black King on g8, Black Knight on f6 (defending h7 and g8? f6 to g8 is +2,+2. No), Black Rook on e8.
-Actually, Knight on f6 attacks h7 and g8? f6 to h7 is +2,+1. Yes! f6 to g8 is +2,+2. No. So f6 defends h7 but not g8.
-
-Let me use: White Queen on h6. Black King on g8, Black Knight on g7 (defending h7 and f7? g7 to h7 is +1,0. Yes. g7 to f7 is -1,0. Yes). Black Rook on e8.
-White plays **1.Qh8+!** The Queen on h8 attacks g7. The Knight on g7 MUST capture: Nxh8. Deflected from h7 and f7. Then White plays something... but White lost the Queen.
-
-Simpler: White Rook on e1. Black King on g8, Black Knight on f6 (defending h7 and g8? No, f6 doesn't defend g8). Black Bishop on e8.
-White plays Re8+! Rook captures Bishop on e8. The Knight on f6 cannot capture (f6 to e8 is +2,+2, not a Knight move). The King must take: Kxe8. White lost a Rook for a Bishop. Not good.
-
-I'll stick with Positions 1 and 2 which are clean, and add:
-
-**Position 3:** White Knight on f3. Black Rook on d5 (defending d7 and b5), Black Queen on d7, Black Bishop on b5.
-White plays **1.Ne5!** The Knight on e5 attacks d7 (Queen) and f7, g6, g4, f3, d3, c4, c6, d7. d7 is attacked. The Rook on d5 must choose: Rxd7 (saving Queen but losing Rook to Knight) or stay and lose Queen. Either way, White wins.
+FEN: `7k/5q2/8/5rNb/8/8/8/6KR w - - 0 1`
 
 [Checklist for students:]
-- [ ] I set up Position 1 and saw how Nd6 forces the Rook to choose
-- [ ] I set up Position 2 and executed Qh8+ Rxh8 followed by Rxe8+
+- [ ] I set up Position 1 and saw how Nxc7 forces the Rook to choose
+- [ ] I set up Position 2 and executed Qxe5+ Rxe5 followed by Rxa8+
 - [ ] I set up Position 3 and calculated the material win
 - [ ] I can explain what an "overworked defender" is
 - [ ] I found an overworked defender in my own practice game
@@ -169,27 +158,23 @@ White plays **1.Ne5!** The Knight on e5 attacks d7 (Queen) and f7, g6, g4, f3, d
 |||------------------------|------------------|
 || Diagram 1: Knight deflection | Correctly identifies overworked defender and winning move |
 || Diagram 2: Queen deflection | Correctly identifies what the defender abandons |
-|| Diagram 3: Rook deflection | Correctly calculates the material win |
+|| Diagram 3: Knight deflection with check | Correctly calculates the material win |
 || Diagram 4: No deflection | Explains why no defender is overworked |
 
-**Diagram 1:** White Knight on e4. Black Rook on c5, Black Queen on c7, Black Bishop on a5.
-*Solution: 1.Nd6! attacks c7. Rook must choose. White wins material.*
+**Diagram 1:** White Knight on b5; Black Rook on c5, Queen on c7, Bishop on a5 (the Example 1 board).
+*Solution: 1.Nxc7! Rxc7 2.Rxa5 — White wins the Queen and the Bishop for the Knight.*
 
-**Diagram 2:** White Queen on h5. Black King on g8, Black Rook on f8, Black Bishop on e8.
-*Solution: 1.Qh8+ Rxh8 2.Rxe8+ (if White has Rook on e1). Rook deflected from e8.*
+**Diagram 2:** White Queen on e2, Knight d7, Rook a1; Black King h8, Rook e8, Queen e5, Bishop a8 (the Example 2 board).
+*Solution: 1.Qxe5+! Rxe5 2.Rxa8+ — Queens traded, White wins the Bishop. The Rook abandoned the 8th rank.*
 
-**Diagram 3:** White Bishop on c4. Black King on g8, Black Knight on e7 (defending c8 and g6? No).
+**Diagram 3:** White King g1, Knight g5, Rook h1; Black King h8, Rook f5, Queen f7, Bishop h5 (the Position 3 board).
+*Solution: 1.Nxf7+! After 1...Rxf7 2.Rxh5, or 1...Kh7 2.Rxh5+ — White wins Queen and Bishop for Knight.*
 
-**Diagram 3 (corrected):** White Queen on d1. Black King on g8, Black Rook on f8 (defending g8 and e8), Black Knight on e8.
-*Solution: 1.Qd8+! Rxh8? No, Qd8 attacks f8 (Rook). Rook must take: Rxd8. Deflected from e8. White plays Nxe8 or Bxe8.*
+**Diagram 4:** White Knight on c3; Black Rook on e5, Queen on e7, Bishop on a4.
+The Rook on e5 defends only the Queen on e7 — one job, not two. The Bishop on a4 is defended by nobody.
+*No overworked defender — no deflection exists here. (Capturing 1.Nxa4 is simply a free Bishop, but nothing was deflected.)*
 
-**Diagram 4:** White Knight on c3. Black Rook on e5, Black Queen on e7, Black Bishop on a5.
-The Rook on e5 defends e7. It does not defend a5 (e5 to a5 is -4,0, same rank, but the Rook DOES attack a5!). So the Rook defends BOTH e7 and a5. This IS an overworked defender!
-White plays Nd5! The Knight on d5 attacks e7 (Queen) and c7, b6, b4, c3, e3, f4, f6, e7. e7 is attacked. The Rook on e5 must choose: save e7 or lose it. If Rxe7, White plays Nxa5. If Rook stays, White plays Nxe7.
-
-Actually, let me make Diagram 4 have NO deflection:
-**Diagram 4:** White Knight on c3. Black Rook on e5, Black Queen on e7. The Rook only defends e7. Black Bishop on a4 (defended by Queen on e7? No, e7 to a4 is not same line).
-*No overworked defender — the Rook only defends one piece.*
+FEN: `7k/4q3/8/4r3/b7/2N5/8/6K1 w - - 0 1`
 
 [Student checklist:]
 - [ ] I identified the overworked defender in Diagram 1
