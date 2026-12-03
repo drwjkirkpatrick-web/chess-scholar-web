@@ -118,30 +118,31 @@ Evaluation: White has an extra pawn, equal piece activity. Slightly better for W
 **Drill 1: Candidate Move Selection**
 
 ```
-White: Qd1, Bc4, Nf3, O-O, pawns on e4, d4, c3, f2, g2, h2
-Black: Qd8, Bc5, Nf6, O-O, pawns on e5, d5, c6, f7, g7, h7
+White: Qd1, Bc4, Nf3, King g1, pawns on e4, d4, c3, f2, g2, h2
+Black: Qd8, Bc5, Nf6, King g8, pawns on e5, d5, c6, f7, g7, h7
+```
 
 White to move. List candidate moves:
 - 1. Nxe5 (capture on e5)
-- 1. exd5 (opening the center)
-- 1. Bg5 (pinning the knight)
-- 1. dxe5 (capturing in the center)
-```
+- 1. exd5 (capture, opening the center)
+- 1. Bxf7+ (sacrifice check)
+- 1. dxe5 (capture in the center)
 
 **Drill 2: Forcing Line Calculation**
 
 ```
-White: Qd1, Rd1, Bc4, Nf3, O-O, pawns on e4, d4, c3, f2, g2, h2
-Black: Qd8, Rd8, Bc5, Nf6, O-O, pawns on e5, d5, c6, f7, g7, h7
+White: Qd1, Rf1, Bc4, Nf3, King g1, pawns on e4, d4, c3, f2, g2, h2
+Black: Qd8, Rf8, Bc5, Nf6, King g8, pawns on e5, d5, c6, f7, g7, h7
+```
 
-Candidate: 1. e5!?
+Candidate: 1. exd5!
 
 Forcing line:
-1. e5 Ne4 (or Nd7)
-2. exd6 Nxd6 (if ...Nxd6)
-3. Bg5! (pinning the knight, threatening Bxf6)
-3...Be7 4. Bxf6 Bxf6 5. dxc6 (White has broken through)
-```
+1. exd5 cxd5 (Black must recapture)
+2. Bxd5 Nxd5 (the trade continues)
+3. Count the exchanges: they even out — but White's pieces sit better. Calculate the follow-up BEFORE promising "+1".
+
+Evaluation note: 2.Qxd5?? never works (the d4-pawn blocks the Queen's file) — always check the route, not just the capture.
 
 **Drill 3: Evaluation**
 
@@ -169,33 +170,33 @@ Evaluation: Better for White.
 
 **Position 1:**
 ```
-White: Qd1, Bc4, Nf3, O-O, pawns on e4, d4, c3, f2, g2, h2
-Black: Qd8, Be7, Nf6, O-O, pawns on e5, d5, c6, f7, g7, h7
-
-Candidate moves: Nxe5, exd5, Bg5, dxe5
-
-Best candidate: exd5! cxd5 2. Nxe5 Nxe5 3. Qxd5 (White wins a pawn)
+White: Qd1, Bc4, Nf3, King g1, pawns on e4, d4, c3, f2, g2, h2
+Black: Qd8, Be7, Nf6, King g8, pawns on e5, d5, c6, f7, g7, h7
 ```
+
+Candidate moves: Nxe5, exd5, Bxf7+, dxe5
+
+Best candidate: 1.exd5! cxd5 2. Nxe5! — the e5-pawn has NO defender, and Black's pawn on d5 can never capture backwards, so White wins a clean pawn. (If 2...Ne4?? 3.Bd3! hits the Knight while the extra pawn stays.)
 
 **Position 2:**
 ```
-White: Qd2, Bg5, Nf3, O-O, pawns on e4, d4, c3, f2, g2, h2
-Black: Qd8, Be7, Nf6, O-O, pawns on e5, d5, c6, f7, g7, h7
-
-Candidate moves: Bxf6, e5, dxe5, Qe2
-
-Best candidate: Bxf6! Bxf6 2. e5! Be7 3. exd6 Bxd6 4. Qxd5 (White has broken through)
+White: Qd2, Bg5, Nf3, King g1, pawns on e4, d4, c3, f2, g2, h2
+Black: Qd8, Be7, Nf6, King g8, pawns on e5, d5, c6, f7, g7, h7
 ```
+
+Candidate moves: Bxf6, exd5, dxe5, Qe2
+
+Best candidate: 1.Bxf6! Bxf6 (or 1...gxf6) 2. exd5 cxd5 3. Qe2 — material even, but White's Queen eyes e5 and the half-open files. Not every good calculation wins material — sometimes the evaluation is simply: my pieces are better placed.
 
 **Position 3:**
 ```
-White: Qd1, Rd1, Bc4, Nf3, O-O, pawns on e4, d4, c3, f2, g2, h2
-Black: Qd8, Rd8, Bc5, Nf6, O-O, pawns on e5, d5, c6, f7, g7, h7
-
-Candidate moves: e5, Nxe5, Bg5, dxe5
-
-Best candidate: e5! Ne4 2. exd6 Nxd6 3. Bg5 Be7 4. Bxf6 Bxf6 5. dxc6 (White's pieces are active)
+White: Qd1, Rf1, Bc4, Nf3, King g1, pawns on e4, d4, c3, f2, g2, h2
+Black: Qd8, Rf8, Bc5, Nf6, King g8, pawns on e5, d5, c6, f7, g7, h7
 ```
+
+Candidate moves: exd5, Nxe5, Bxf7+, dxe5
+
+Best candidate: 1.exd5! cxd5 2. Bxd5 Nxd5 — follow the trades all the way to the end before you evaluate: equal material, but White's Rook and Knight are more active. The one thing you must NOT write down: 2.Qxd5 — it is impossible (the d4-pawn blocks the file).
 
 ||| Position | Success Metric |
 |||------------------------|------------------|

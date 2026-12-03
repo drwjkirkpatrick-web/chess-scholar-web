@@ -61,8 +61,8 @@ Explain: *Today we learn the desperado — the art of making a doomed piece's fi
 **Example 1: Trapped Piece Takes Something**
 
 ```
-White: Bc4, Nf3, O-O
-Black: Be7, Nf6, O-O
+White: Bc4, Nf3, King g1
+Black: Be7, Nf6, King g8
 
 Black's knight on f6 is attacked by White's bishop and has no safe square.
 Instead of retreating (which loses the knight anyway), Black plays:
@@ -74,8 +74,8 @@ Instead of retreating (which loses the knight anyway), Black plays:
 **Example 2: Desperado in a Trap**
 
 ```
-White: Qd1, Bc4, Nf3
-Black: Qd8, Be7, Nf6
+White: King g1, Qd1, Bc4, Nf3
+Black: King g8, Qd8, Be7, Nf6
 
 White's bishop on c4 is trapped by ...d5.
 Instead of retreating, White plays:
@@ -87,8 +87,8 @@ Instead of retreating, White plays:
 **Example 3: Desperado in a Complicated Sequence**
 
 ```
-White: Qd1, Bc4, Nf3, Ng5
-Black: Qd8, Be7, Nf6
+White: King g1, Qd1, Bc4, Nf3, Ng5
+Black: King g8, Qd8, Be7, Nf6
 
 Black's knight on f6 is attacked by the bishop and the knight.
 Black plays 1...Nxe4! (desperado)
@@ -109,8 +109,8 @@ Black plays 1...Nxe4! (desperado)
 **Position 1:**
 
 ```
-White: Bc4, Nf3, O-O
-Black: Be7, Nf6, O-O
+White: Bc4, Nf3, King g1
+Black: Be7, Nf6, King g8
 
 White's bishop on c4 is trapped after ...d5.
 Students must find the desperado.
@@ -121,8 +121,8 @@ Answer: 1. Bxf7+! Kxf7 2. Nxe5+ (fork)
 **Position 2:**
 
 ```
-White: Qd1, Bc4, Nf3
-Black: Qd8, Be7, Nf6
+White: King g1, Qd1, Bc4, Nf3
+Black: King g8, Qd8, Be7, Nf6
 
 Black's knight on f6 is attacked by White's bishop and queen.
 Students find the desperado.
@@ -134,8 +134,8 @@ Answer: 1...Nxe4! (capturing the pawn before the knight falls)
 **Position 3:**
 
 ```
-White: Rd1, Bc4, Nf3
-Black: Rd8, Be7, Nf6
+White: King g1, Rd1, Bc4, Nf3
+Black: King g8, Rd8, Be7, Nf6
 
 White's rook on d1 is attacked by Black's queen.
 Students find the desperado.
@@ -155,8 +155,8 @@ Answer: 1. Rxd7! (desperado — the rook is doomed, so it takes a pawn first)
 
 **Position 1:**
 ```
-White: Bc4, Nf3, O-O
-Black: Be7, Nf6, O-O
+White: Bc4, Nf3, King g1
+Black: Be7, Nf6, King g8
 
 White's bishop is trapped.
 
@@ -165,8 +165,8 @@ Answer: 1. Bxf7+! Kxf7 2. Nxe5+
 
 **Position 2:**
 ```
-White: Qd1, Bc4, Nf3
-Black: Qd8, Be7, Nf6
+White: King g1, Qd1, Bc4, Nf3
+Black: King g8, Qd8, Be7, Nf6
 
 Black's knight is trapped.
 
@@ -175,8 +175,8 @@ Answer: 1...Nxe4! 2. Nxe4 d5
 
 **Position 3:**
 ```
-White: Rd1, Bc4, Nf3
-Black: Rd8, Be7, Nf6
+White: King g1, Rd1, Bc4, Nf3
+Black: King g8, Rd8, Be7, Nf6
 
 White's rook is trapped.
 
@@ -185,8 +185,8 @@ Answer: 1. Rxd7! Qxd7 2. Bxf7+
 
 **Position 4:**
 ```
-White: Qd1, Bc4, Nf3, Ng5
-Black: Qd8, Be7, Nf6
+White: King g1, Qd1, Bc4, Nf3, Ng5
+Black: King g8, Qd8, Be7, Nf6
 
 Black's knight is trapped by the bishop and knight.
 
@@ -195,8 +195,8 @@ Answer: 1...Nxe4! 2. Nxe4 d5 3. Bd3 dxe4
 
 **Position 5:**
 ```
-White: Bc4, Nf3, O-O
-Black: Be7, Nf6, O-O
+White: Bc4, Nf3, King g1
+Black: Be7, Nf6, King g8
 
 White's bishop is trapped.
 

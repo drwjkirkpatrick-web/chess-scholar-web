@@ -61,8 +61,8 @@ Explain: *Today we learn the zwischenzug — the Knight's signature tactical wea
 **Example 1: Check in the Middle**
 
 ```
-White: Qd1, Bc4, Nf3, O-O
-Black: Qd8, Be7, Nf6, O-O
+White: Qd1, Bc4, Nf3, King g1
+Black: Qd8, Be7, Nf6, King g8
 
 Black plays 1...Bxc4 (capturing the bishop)
 Expected: White recaptures with Qxc4.
@@ -74,8 +74,8 @@ Zwischenzug: 2. Bxf7+! (intermediate check!)
 **Example 2: Capture with Check**
 
 ```
-White: Qd1, Rd1, Bc4, Nf3
-Black: Qd8, Rd8, Be7, Nf6
+White: King g1, Qd1, Rf1, Bc4, Nf3
+Black: King g8, Qd8, Rf8, Be7, Nf6
 
 Black plays 1...Nxe4 (capturing the pawn)
 Expected: White recaptures with Nxe4.
@@ -87,8 +87,8 @@ Zwischenzug: 2. Qa4+! (intermediate check)
 **Example 3: Threat Before Recapture**
 
 ```
-White: Qd1, Bc4, Nf3, Ng5
-Black: Qd8, Be7, Nf6, O-O
+White: King g1, Qd1, Bc4, Nf3, Ng5
+Black: Qd8, Be7, Nf6, King g8
 
 Black plays 1...Nxd4 (capturing the pawn)
 Expected: White recaptures with Nxd4.
@@ -109,8 +109,8 @@ Zwischenzug: 2. Nxf7! (threatening Nh6+ and Qh5#)
 **Position 1:**
 
 ```
-White: Qd1, Bc4, Nf3, O-O, pawns on e4, d4, c3, f2, g2, h2
-Black: Qd8, Be7, Nf6, O-O, pawns on e5, d5, c6, f7, g7, h7
+White: Qd1, Bc4, Nf3, King g1, pawns on e4, d4, c3, f2, g2, h2
+Black: Qd8, Be7, Nf6, King g8, pawns on e5, d5, c6, f7, g7, h7
 
 Black plays 1...Bxc4 (capturing the bishop)
 
@@ -122,8 +122,8 @@ Answer: 2. Bxf7+! Kxf7 3. Qxc4+ (White wins a pawn and has the initiative)
 **Position 2:**
 
 ```
-White: Qd1, Rd1, Bg5, Nf3, O-O, pawns on e4, d4, c3, f2, g2, h2
-Black: Qd8, Rd8, Be7, Nf6, O-O, pawns on e5, d5, c6, f7, g7, h7
+White: Qd1, Rf1, Bg5, Nf3, King g1, pawns on e4, d4, c3, f2, g2, h2
+Black: Qd8, Rf8, Be7, Nf6, King g8, pawns on e5, d5, c6, f7, g7, h7
 
 Black plays 1...Nxe4 (capturing the pawn)
 
@@ -136,8 +136,8 @@ Or: 2. Bxf6! Bxf6 3. Nxe4 (White has the two bishops)
 **Position 3:**
 
 ```
-White: Qd1, Bc4, Nf3, Ng5, O-O, pawns on e4, d4, c3, f2, g2, h2
-Black: Qd8, Be7, Nf6, O-O, pawns on e5, d5, c6, f7, g7, h7
+White: Qd1, Bc4, Nf3, Ng5, King g1, pawns on e4, d4, c3, f2, g2, h2
+Black: Qd8, Be7, Nf6, King g8, pawns on e5, d5, c6, f7, g7, h7
 
 Black plays 1...Nxd4 (capturing the pawn)
 
@@ -157,8 +157,8 @@ Answer: 2. Nxf7! Kxf7 3. Qh5+ Kg8 4. Nxe4 (White has a decisive attack)
 
 **Position 1:**
 ```
-White: Qd1, Bc4, Nf3, O-O
-Black: Qd8, Be7, Nf6, O-O
+White: Qd1, Bc4, Nf3, King g1
+Black: Qd8, Be7, Nf6, King g8
 
 Black plays 1...Bxc4.
 
@@ -167,8 +167,8 @@ Answer: 2. Bxf7+! Kxf7 3. Qxc4+
 
 **Position 2:**
 ```
-White: Qd2, Bg5, Nf3, O-O
-Black: Qd8, Be7, Nf6, O-O
+White: Qd2, Bg5, Nf3, King g1
+Black: Qd8, Be7, Nf6, King g8
 
 Black plays 1...Nxe4.
 
@@ -177,8 +177,8 @@ Answer: 2. Bxf6! Bxf6 3. Nxe4 (or 2. Qe3!)
 
 **Position 3:**
 ```
-White: Qd1, Bc4, Nf3, Ng5, O-O
-Black: Qd8, Be7, Nf6, O-O
+White: Qd1, Bc4, Nf3, Ng5, King g1
+Black: Qd8, Be7, Nf6, King g8
 
 Black plays 1...Nxd4.
 
@@ -187,8 +187,8 @@ Answer: 2. Nxf7! Kxf7 3. Qh5+
 
 **Position 4:**
 ```
-White: Rd1, Bc4, Nf3, O-O
-Black: Rd8, Be7, Nf6, O-O
+White: Rd1, Bc4, Nf3, King g1
+Black: Rd8, Be7, Nf6, King g8
 
 Black plays 1...Bxc4.
 
@@ -197,8 +197,8 @@ Answer: 2. Bxf7+! Kxf7 3. Rd7+ (double attack)
 
 **Position 5:**
 ```
-White: Qd1, Bc4, Nf3, O-O
-Black: Qd8, Be7, Nf6, O-O
+White: Qd1, Bc4, Nf3, King g1
+Black: Qd8, Be7, Nf6, King g8
 
 Black plays 1...Nxe4.
 
