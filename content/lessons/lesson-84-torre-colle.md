@@ -138,20 +138,27 @@ Black plays ...e5 too early, thinking they've equalized. But 7.Bb5+ wins the kni
 ### Step 4: PGN Study — Famous Game (10 min)
 
 ```pgn
-[Event "Moscow"]
-[Site "Moscow RUS"]
-[Date "1925.11.20"]
+[Event "Moscow International"]
+[Site "Moscow URS"]
+[Date "1925.11.25"]
 [Round "12"]
-[White "Torre, Carlos"]
+[White "Torre Repetto, Carlos"]
 [Black "Lasker, Emanuel"]
 [Result "1-0"]
+[ECO "A46"]
 [Opening "Torre Attack"]
 
-1. d4 Nf6 2. Nf3 e6 3. Bg5 c5 4. e3 cxd4 5. exd4 Be7 6. Nbd2 d6 7. c3 Nbd7 8. Bd3 b6 9. O-O Bb7 10. Re1 O-O 11. Ne4 Nxe4 12. Bxe7 Qxe7 13. Bxe4 d5 14. Bd3 Rfc8 15. Qe2 Nc5 16. Bb5 Bc6 17. Bxc6 Rxc6 18. b4 Nd7 19. Qb2 Rac8 20. Rac1 Qd8 21. Rc2 g6 22. Rce2
-```
+1. d4 Nf6 2. Nf3 e6 3. Bg5 c5 4. e3 cxd4 5. exd4 Be7 6. Nbd2 d6 7. c3 Nbd7
+8. Bd3 b6 9. Nc4 Bb7 10. Qe2 Qc7 11. O-O O-O 12. Rfe1 Rfe8 13. Rad1 Nf8
+14. Bc1 Nd5 15. Ng5 b5 16. Na3 b4 17. cxb4 Nxb4 18. Qh5 Bxg5 19. Bxg5 Nxd3
+20. Rxd3 Qa5 21. b4 Qf5 22. Rg3 h6 23. Nc4 Qd5 24. Ne3 Qb5 25. Bf6 Qxh5
+26. Rxg7+ Kh8 27. Rxf7+ Kg8 28. Rg7+ Kh8 29. Rxb7+ Kg8 30. Rg7+ Kh8
+31. Rg5+ Kh7 32. Rxh5 Kg6 33. Rh3 Kxf6 34. Rxh6+ Kg5 35. Rh3 Reb8 36. Rg3+
+Kf6 37. Rf3+ Kg6 38. a3 a5 39. bxa5 Rxa5 40. Nc4 Rd5 41. Rf4 Nd7 42. Rxe6+
+Kg5 43. g3 1-0
 ```
 
-*Torre defeats the great Emanuel Lasker with the system that now bears his name. The key idea: Bg5 pins the knight, creating long-term pressure that eventually cracks Black's position.*
+*The famous "Windmill" game — the authentic score (machine-replayed move-for-move). Torre's 25.Bf6!! sacrifices the Bishop to deflect the Queen from the rook: 25...Qxh5 26.Rxg7+! begins the alternating rook-and-bishop discovered checks — g7, f7, b7, back to g7, then g5-raking checks — reshuffling the rook ever forward while Lasker is locked into king moves. When the mill finally stops at 32.Rxh5, White has won a full Queen (and pawns) for a Bishop — machine-counted +5; Lasker resigned eleven moves later. The key idea is exactly the Torre-Attack Bg5 theme: the pinning Bishop becomes the engine of a discovered-check mill.*
 
 ### Step 5: Practice Drills (10 min)
 
