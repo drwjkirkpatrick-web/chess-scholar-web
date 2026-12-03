@@ -124,6 +124,18 @@ export default function LessonBoard({ fen, freePosition, pgn, caption, moveCount
   const position = isSetup ? freePos : game.fen();
   const lastMove = isReplay && step > 0 ? moves[step - 1] : null;
 
+  const resetBoard = () => {
+    if (isReplay) {
+      replayTo(0);
+      return;
+    }
+    if (isSetup) {
+      setFreePos(placementToObject(freePosition));
+      return;
+    }
+    setGame(makeChess(fen));
+  };
+
   return (
     <figure className="my-8 flex flex-col items-center">
       <div ref={wrapRef} className="w-full max-w-[480px] mx-auto">
@@ -187,13 +199,32 @@ export default function LessonBoard({ fen, freePosition, pgn, caption, moveCount
           >
             ⏭
           </button>
+          <button
+            type="button"
+            onClick={resetBoard}
+            className="board-btn"
+            aria-label="Reset the board"
+            title="Reset the board"
+          >
+            ⟳
+          </button>
         </div>
       )}
 
       {!isReplay && (
-        <p className="text-xs text-chess-barkLight/70 mt-2 text-center">
-          {isSetup ? 'Drag pieces to explore the diagram' : 'Drag pieces to explore the position'}
-        </p>
+        <div className="flex flex-col items-center gap-1 mt-2">
+          <button
+            type="button"
+            onClick={resetBoard}
+            className="board-btn"
+            aria-label="Reset the board"
+          >
+            ⟳ Reset board
+          </button>
+          <p className="text-xs text-chess-barkLight/70 text-center">
+            {isSetup ? 'Drag pieces to explore the diagram' : 'Drag pieces to explore the position'}
+          </p>
+        </div>
       )}
 
       {caption && (
