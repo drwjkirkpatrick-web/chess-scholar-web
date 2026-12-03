@@ -97,11 +97,11 @@ Example analysis of a critical moment:
 
 ```
 Game: Student vs Opponent
-Move 26: Student played Qd1?
-Engine says: 26.g3! defends the Knight and keeps the game together; after 26.Qd1? Black wins a piece.
+Moves 24-26: Student played Nh4?, f3?, then Qd1?
+Engine says: 24.Nh4? was already the losing idea — no White piece can ever defend h4 (26.g3 is impossible: the g3-knight itself stands on that square!). After 25...Nxd5! the d8-h4 diagonal opened: 26...Qxh4! wins the Knight, and no White capture answers.
 
 Student thought: "I need to untangle my Queen."
-Truth: After 25...Nxd5 the d8-h4 diagonal opened, and the Knight on h4 was left hanging. The Student retreated the Queen but never re-checked the long diagonal: 26...Qxh4! simply takes the Knight, and White has no compensation.
+Truth: After 25...Nxd5 the d8-h4 diagonal opened, and the Knight on h4 was left hanging with no defender anywhere. 26...Qxh4! simply takes the Knight — the machine-check confirms no White move reaches h4.
 Lesson: "Before every move, scan what your opponent's LAST move changed. The diagonal opened — and nobody looked."
 ```
 
