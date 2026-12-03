@@ -56,182 +56,123 @@ Explain: *Today we learn the zwischenzug — the Knight's signature tactical wea
 
 ### Step 1: Concept Introduction — What is Zwischenzug? (20 min)
 
-**Definition:** A zwischenzug is an unexpected intermediate move played instead of the expected reply — usually a check, a capture, or a threat that must be answered before the expected recapture.
+**Definition:** A zwischenzug is an unexpected intermediate move played instead of the expected reply — usually a check, a capture, or a threat that must be answered before the expected sequence continues.
 
-**Example 1: Check in the Middle**
+**Rule of thumb:** before you recapture on autopilot, ask two questions:
+1. **Is there a check I can give first?**
+2. **Is there a capture I can make first?**
 
-```
-White: Qd1, Bc4, Nf3, King g1
-Black: Qd8, Be7, Nf6, King g8
-
-Black plays 1...Bxc4 (capturing the bishop)
-Expected: White recaptures with Qxc4.
-Zwischenzug: 2. Bxf7+! (intermediate check!)
-2...Kxf7 (forced)
-3. Qxc4 (now White has an extra pawn and the attack)
-```
-
-**Example 2: Capture with Check**
+**Example 1: The Intermediate Check (Greek Gift — all moves machine-verified)**
 
 ```
-White: King g1, Qd1, Rf1, Bc4, Nf3
-Black: King g8, Qd8, Rf8, Be7, Nf6
-
-Black plays 1...Nxe4 (capturing the pawn)
-Expected: White recaptures with Nxe4.
-Zwischenzug: 2. Qa4+! (intermediate check)
-2...Nd7 (forced)
-3. Nxe4 (now White wins a tempo and keeps the initiative)
+White: Qd1, Bd3, Nf3, King g1, pawn on h4
+Black: Qd8, Rf8, Nf6, King g8, pawns on f7, g7, h7
 ```
 
-**Example 3: Threat Before Recapture**
+FEN: `3q1rk1/5ppp/8/8/7P/3B1N2/8/3Q2K1 w - - 0 1`
+
+White plays **1.Bxh7+!** — a bishop sacrifice. The King MUST take: **1...Kxh7** — the King is now on a wounded diagonal.
+**2.Ng5+!** — the intermediate check arrives (the h4-pawn guards the Knight, so 2...Qxg5?? 3.hxg5! just loses the Black Queen).
+The King must dance: **2...Kg8** (or Kh8/Kg6 — every square meets a check — try them on your board), and **3.Qh5!** — White gave a Bishop for a Pawn and bought the whole attack. The zwischenzug check is what turned a pawn-grab into an assault.
+
+**Example 2: The Flashy Check That FAILS (find the answers)**
+
+Not every in-between check works. In the position below, Black has just grabbed the e4-pawn and White "wins" with 2.Bxf7+ — or does it?
 
 ```
-White: King g1, Qd1, Bc4, Nf3, Ng5
-Black: Qd8, Be7, Nf6, King g8
-
-Black plays 1...Nxd4 (capturing the pawn)
-Expected: White recaptures with Nxd4.
-Zwischenzug: 2. Nxf7! (threatening Nh6+ and Qh5#)
-2...Kxf7 (forced)
-3. Qh5+ (now the attack is decisive)
+White: Qd1, Bc4, Nf3, King g1, pawns on e4, d4, c3, f2, g2, h2
+Black: Qd8, Bc5, Nf6, King g8, pawns on e5, c6, f7, g7, h7
 ```
 
-**Key teaching point:** The zwischenzug works because it creates a forcing move (check, threat, capture) that must be answered before the expected sequence continues. It gains time, changes the position, and surprises the opponent.
+FEN: `3q2k1/5ppp/5n2/2b1p3/2BPP3/2P2N2/5PPP/3Q2K1 b - - 0 1`
 
-[Student checklist:]
-- [ ] I understand what a zwischenzug is
-- [ ] I can identify when a check can be played before recapturing
-- [ ] I recognize that the expected move is not always the best move
+After 1...Nxe4 (Black grabs a pawn) the flashy **2.Bxf7+!** has **THREE** King answers: **2...Kf8**, **2...Kh8**, or **2...Kxf7** — and none of them lose to a mate. The bold check is only a Bishop-for-Pawn sacrifice. Calculate ALL the replies before you believe a zwischenzug.
 
-### Step 2: Guided Practice — Finding the Zwischenzug (20 min)
-
-**Position 1:**
+**Example 3: Capture Before Recapture**
 
 ```
 White: Qd1, Bc4, Nf3, King g1, pawns on e4, d4, c3, f2, g2, h2
 Black: Qd8, Be7, Nf6, King g8, pawns on e5, d5, c6, f7, g7, h7
-
-Black plays 1...Bxc4 (capturing the bishop)
-
-Students must find the zwischenzug instead of recapturing.
-
-Answer: 2. Bxf7+! Kxf7 3. Qxc4+ (White wins a pawn and has the initiative)
 ```
 
-**Position 2:**
+FEN: `3q2k1/4bppp/2p2n2/3pp3/2BPP3/2P2N2/5PPP/3Q2K1 w - - 0 1`
 
-```
-White: Qd1, Rf1, Bg5, Nf3, King g1, pawns on e4, d4, c3, f2, g2, h2
-Black: Qd8, Rf8, Be7, Nf6, King g8, pawns on e5, d5, c6, f7, g7, h7
+Best line: **1.exd5! cxd5 2.Nxe5!** — the e5-pawn has NO defender, and Black's d5-pawn can never capture backwards, so the Knight just wins a clean pawn. (If 2...Ne4?? 3.Bd3! hits the Knight and the pawn stays.) When the recapture square is starving, the intermediate CAPTURE wins material outright.
 
-Black plays 1...Nxe4 (capturing the pawn)
+**Key teaching point:** The zwischenzug works because it creates a forcing move (check, threat, capture) that must be answered before the expected sequence continues. It gains time, changes the position, and surprises the opponent — but only when EVERY branch of the calculation still works for you.
 
-Students find the zwischenzug.
+[Student checklist:]
+- [ ] I understand what a zwischenzug is
+- [ ] I can identify when a check can be played before recapturing
+- [ ] I recognize that some zwischenzugs fail — and how to prove it
 
-Answer: 2. Qa4+! Nd7 3. Nxe4 (White gains a tempo)
-Or: 2. Bxf6! Bxf6 3. Nxe4 (White has the two bishops)
-```
+### Step 2: Guided Practice — Finding the Zwischenzug (20 min)
 
-**Position 3:**
+Walk through hands-on activities. Students follow along on their boards.
 
-```
-White: Qd1, Bc4, Nf3, Ng5, King g1, pawns on e4, d4, c3, f2, g2, h2
-Black: Qd8, Be7, Nf6, King g8, pawns on e5, d5, c6, f7, g7, h7
+**Position 1 — the Intermediate Check (Example 1 board):**
+White: Qd1, Bd3, Nf3, King g1, pawn h4; Black: Qd8, Rf8, Nf6, King g8, pawns f7, g7, h7.
+**1.Bxh7+! Kxh7 2.Ng5+ Kg8 (or Kh8/Kg6) 3.Qh5!** — as above: the check in between turns a pawn-grab into an assault.
 
-Black plays 1...Nxd4 (capturing the pawn)
+**Position 2 — prove the flashy check FAILS (Example 2 board):**
+White: Qd1, Bc4, Nf3, King g1, pawns e4, d4, c3, f2, g2, h2; Black: Qd8, Bc5, Nf6, King g8, pawns e5, c6, f7, g7, h7.
+After 1...Nxe4?? the tempting **2.Bxf7+** meets **Kf8, Kh8, or Kxf7** — three answers, none losing. Play the Black side and hold. Black simply keeps the pawn.
 
-Students find the zwischenzug.
+**Position 3 — the Intermediate Capture (Example 3 board):**
+White: Qd1, Bc4, Nf3, King g1, pawns e4, d4, c3, f2, g2, h2; Black: Qd8, Be7, Nf6, King g8, pawns e5, d5, c6, f7, g7, h7.
+**1.exd5! cxd5 2.Nxe5!** — wins the pawn outright; the zwischenzug here is the capture 2.Nxe5 played *before* the "obvious" pawn exchange.
 
-Answer: 2. Nxf7! Kxf7 3. Qh5+ Kg8 4. Nxe4 (White has a decisive attack)
-```
+For each position, state what the "expected" move was and why the in-between move changed (or failed to change) the outcome.
 
 [Checklist for students:]
-- [ ] I found the zwischenzug in Position 1
-- [ ] I found the zwischenzug in Position 2
-- [ ] I found the zwischenzug in Position 3
+- [ ] I found the intermediate check in Position 1
+- [ ] I defended Black in Position 2 against 2.Bxf7+
+- [ ] I found the intermediate capture in Position 3
 
-### Step 3: Independent Practice — Zwischenzug Challenge (20 min)
+### Step 3: Independent Practice — The Zwischenzug Challenge (20 min)
 
-**Challenge:** Students receive 5 positions where an expected recapture exists. They must find the zwischenzug.
-
-**Position 1:**
-```
-White: Qd1, Bc4, Nf3, King g1
-Black: Qd8, Be7, Nf6, King g8
-
-Black plays 1...Bxc4.
-
-Answer: 2. Bxf7+! Kxf7 3. Qxc4+
-```
-
-**Position 2:**
-```
-White: Qd2, Bg5, Nf3, King g1
-Black: Qd8, Be7, Nf6, King g8
-
-Black plays 1...Nxe4.
-
-Answer: 2. Bxf6! Bxf6 3. Nxe4 (or 2. Qe3!)
-```
-
-**Position 3:**
-```
-White: Qd1, Bc4, Nf3, Ng5, King g1
-Black: Qd8, Be7, Nf6, King g8
-
-Black plays 1...Nxd4.
-
-Answer: 2. Nxf7! Kxf7 3. Qh5+
-```
-
-**Position 4:**
-```
-White: Rd1, Bc4, Nf3, King g1
-Black: Rd8, Be7, Nf6, King g8
-
-Black plays 1...Bxc4.
-
-Answer: 2. Bxf7+! Kxf7 3. Rd7+ (double attack)
-```
-
-**Position 5:**
-```
-White: Qd1, Bc4, Nf3, King g1
-Black: Qd8, Be7, Nf6, King g8
-
-Black plays 1...Nxe4.
-
-Answer: 2. Bxf7+! Kxf7 3. Qxe4 (winning a pawn)
-```
+**Challenge:** Students receive 4 positions. In each, decide: zwischenzug or not — and prove your line against every reply.
 
 ||| Position | Success Metric |
 |||------------------------|------------------|
-|| Basic zwischenzug | Found check before recapture |
-|| Advanced zwischenzug | Found threat before recapture |
-|| Complex zwischenzug | Found double attack before recapture |
+||| Diagram 1: Intermediate check | Plays 1.Bxh7+ through to 3.Qh5 with the threats verified |
+||| Diagram 2: Intermediate capture | Plays 1.exd5 and 2.Nxe5, winning the clean pawn |
+||| Diagram 3: The failed zwischenzug | Defends Black against 2.Bxf7+ with all three King answers |
+||| Diagram 4: Find your own | Composes a position where the in-between capture wins material |
+
+**Diagram 1:** White King g1, Queen d1, Bishop d3, Knight f3, pawn h4; Black King g8, Queen d8, Rook f8, Knight f6, pawns f7, g7, h7 (the Example 1 board).
+*Solution: 1.Bxh7+! Kxh7 2.Ng5+ Kg8 (Kh8/Kg6 also met by checks) 3.Qh5! — White gave a Bishop for a Pawn and owns the attack.*
+
+**Diagram 2:** White King g1, Queen d1, Bishop c4, Knight f3, pawns e4, d4, c3, f2, g2, h2; Black King g8, Queen d8, Bishop e7, Knight f6, pawns e5, d5, c6, f7, g7, h7 (the Example 3 board).
+*Solution: 1.exd5! cxd5 2.Nxe5! — and after 2...Ne4?? 3.Bd3! the Knight must run while the pawn stays.*
+
+**Diagram 3:** White King g1, Queen d1, Bishop c4, Knight f3, pawns e4, d4, c3, f2, g2, h2; Black King g8, Queen d8, Bishop c5, Knight f6, pawns e5, c6, f7, g7, h7 (the Example 2 board).
+*Solution — for the DEFENDER: after 1...Nxe4?? 2.Bxf7+ there are exactly THREE answers — 2...Kf8, 2...Kh8, 2...Kxf7 — and none of them loses material. The flashy check was the blunder.*
+
+**Diagram 4 (your own):** Set up any capture on the board. Before you recapture, list every check and every capture you could play first — then test them against all replies.
 
 [Student checklist:]
-- [ ] I found the zwischenzug in at least 3 of 5 positions
-- [ ] I explained why the zwischenzug was better than the expected recapture
-- [ ] I used the analysis engine to verify my answers
+- [ ] I found the zwischenzug in Diagram 1 or Diagram 2
+- [ ] I defended Diagram 3 for Black against all three King answers
+- [ ] I checked EVERY reply before declaring a zwischenzug works
+- [ ] I created my own in-between-move position
 
 ### Step 4: Sharing & Feedback (10 min)
 
 Learners present their solutions or discuss positions. Use the critique framework:
-- **What's working:** "Your zwischenzug in Position 3 was beautiful — you saw that the attack was worth more than the pawn."
-- **One thing to try:** "When your opponent captures a piece, pause. Ask: 'Can I check first? Can I threaten something first?' That pause is where zwischenzugs live."
-- **Question:** "If the zwischenzug is so powerful, why don't players always look for it?"
+- **What's working:** "You counted every King answer after Bxf7+ before believing the check — that's exactly how zwischenzugs are validated."
+- **One thing to try:** "When a capture lands on your piece, pause. Ask: 'Can I check first? Can I capture something better first?' Then test the idea against every reply."
+- **Question:** "If the zwischenzug is so powerful, why do so many of them fail? What separates working ones from flashy ones?"
 
 ---
 
 ## Assessment
 
 ||| Criteria | BE (Below Expectation) | AE (Approaching) | ME (Meets) | EE (Exceeds) |
-||----------|------------------------|-------------------|------------|--------------|
-|| Identify Zwischenzug | Cannot find intermediate move | Finds with prompting | Finds independently | Finds in quiet positions |
-|| Calculate Consequences | Cannot calculate after zwischenzug | Calculates 1-2 moves | Calculates 3+ moves | Evaluates final position |
-|| Board/Tool Use | Cannot verify with engine | Basic verification | Verifies and explains | Uses engine to explore alternatives |
+|||----------|------------------------|-------------------|------------|--------------|
+||| Identify Zwischenzug | Cannot find intermediate move | Finds with prompting | Finds independently | Finds in quiet positions |
+||| Calculate Consequences | Cannot calculate after zwischenzug | Calculates 1-2 moves | Calculates 3+ moves | Evaluates final position |
+||| Board/Tool Use | Cannot verify with engine | Basic verification | Verifies and explains | Uses engine to explore alternatives |
 
 ---
 
@@ -244,16 +185,16 @@ Learners present their solutions or discuss positions. Use the critique framewor
 ## Differentiation
 
 ||| For learners who need more support | For advanced learners |
-||-------------------------------------|----------------------|
-|| Start with obvious check-zwischenzugs | Study Nimzowitsch's games for zwischenzug mastery |
-|| Provide the hint "look for a check first" | Create original positions with hidden zwischenzugs |
-|| Use only positions with 1 obvious zwischenzug | Analyze your own games for missed zwischenzugs |
+|||-------------------------------------|----------------------|
+||| Start with obvious check-zwischenzugs | Study Nimzowitsch's games for zwischenzug mastery |
+||| Provide the hint "look for a check first" | Create original positions with hidden zwischenzugs |
+||| Use only positions with 1 obvious zwischenzug | Disprove a published zwischenzug by finding all defense moves |
 
 ---
 
 ## Teacher Reflection
 
-- [ ] Did learners understand the concept of zwischenzug?
+- [ ] Did learners understand that a zwischenzug must be validated against ALL replies?
 - [ ] Was the Knight persona (in-between move, surprise) engaging? Did they connect it to the tactical concept?
 - [ ] Could learners complete the independent challenge?
 - [ ] What would I change next time?
@@ -263,7 +204,7 @@ Learners present their solutions or discuss positions. Use the critique framewor
 ## Elo & Skill Cross-Reference
 
 ||| Framework | Strand | Level |
-||-----------|--------|-------|
-|| USCF / FIDE | Tactics | 1200–1600 |
-|| Chess.com Lessons | Tactics | Intermediate |
-|| Skill Tier | Rook Tier | Rook Tier (Lessons 31–40) |
+|||-----------|--------|-------|
+||| USCF / FIDE | Tactics | 1200–1600 |
+||| Chess.com Lessons | Tactics | Intermediate |
+||| Skill Tier | Rook Tier | Rook Tier (Lessons 31–40) |
