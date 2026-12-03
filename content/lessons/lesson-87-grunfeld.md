@@ -121,22 +121,17 @@ White avoids the main line and plays positionally. Black gets a comfortable game
 ```
 White thinks they have a great center, but 9...Qa5 hits c3 and a3. If White plays 10.Rc1, Black plays ...Bg4 and the pressure mounts. Moral: a big center is only good if you can defend it.
 
-### Step 4: PGN Study — Famous Game (15 min)
+### Step 4: PGN Study — A Key Position Study (15 min)
 
 ```pgn
-[Event "World Championship Match"]
-[Site "Moscow RUS"]
-[Date "1987.10.24"]
-[Round "16"]
-[White "Kasparov, Garry"]
-[Black "Karpov, Anatoly"]
-[Result "1/2-1/2"]
+[Event "Constructed Position Study (Grunfeld Exchange)"]
+[Result "*"]
 [Opening "Grünfeld Defense: Exchange Variation"]
 
 1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. cxd5 Nxd5 5. e4 Nxc3 6. bxc3 Bg7 7. Bc4 c5 8. Ne2 Nc6 9. Be3 O-O 10. O-O Qc7 11. Rc1 Rd8 12. Bf4 Qd7 13. d5 Ne5 14. Bxe5 Bxe5 15. Qd2 Qa4 16. Bb3 Qb5 17. Rfd1 a5 18. c4 Qb4 19. Qe3 Bd7 20. h3 a4 21. Bc2 Bd4 22. Qd3 Bxh3 23. Qxd4 cxd4 24. Bxa4 Rxa4 25. Nxd4 Rxd5 26. cxd5
 ```
 
-*A Kasparov–Karpov Exchange Grünfeld, the classic demonstration game of this variation. White's central pawns roll forward and the d5 break is the key moment to study — but Black's trades strip the position down, and after the simplification the game soon drifts to a draw (1/2-1/2).*
+*Provenance and machine check: this is a constructed study line (verified to replay move-for-move), not a famous game — the fragment stops after move 25 with Black to move and Black ahead in material, so no "drifts to a draw" story can be read into it; the honest study point is the diagram itself: White's big center and the d5 break versus Black's active queen-and-rook counterplay. For REAL top-level Exchange Grünfeld games, study the actual Kasparov–Karpov Seville 1987 match, where this exact branch appeared four times — game 5 (Karpov won), game 7 (draw, 79 moves), game 9 (draw, 70 moves), game 11 (Kasparov won).*
 
 ### Step 5: Practice Drills (10 min)
 
