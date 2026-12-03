@@ -73,7 +73,7 @@ FEN: `3q1rk1/5ppp/8/8/7P/3B1N2/8/3Q2K1 w - - 0 1`
 
 White plays **1.Bxh7+!** — a bishop sacrifice. The King MUST take: **1...Kxh7** — the King is now on a wounded diagonal.
 **2.Ng5+!** — the intermediate check arrives (the h4-pawn guards the Knight, so 2...Qxg5?? 3.hxg5! just loses the Black Queen).
-The King must dance: **2...Kg8** (or Kh8/Kg6 — every square meets a check — try them on your board), and **3.Qh5!** — White gave a Bishop for a Pawn and bought the whole attack. The zwischenzug check is what turned a pawn-grab into an assault.
+The King must dance: **2...Kg8 3.Qh5!** (against 2...Kh8 the same 3.Qh5+ even comes with check — try both on your board), and after the quiet **3.Qh5!** the attack decides. White gave a Bishop for a Pawn and bought the whole game. The zwischenzug check is what turned a pawn-grab into an assault.
 
 **Example 2: The Flashy Check That FAILS (find the answers)**
 
